@@ -1,0 +1,761 @@
+{
+ "formations": {
+  "mount-scopus-group": {
+   "name_en": "Mount Scopus Group",
+   "name_he": "חבורת הר הצופים",
+   "rank": "group",
+   "group": null,
+   "age": "Senonian (Coniacian) – Paleocene",
+   "age_ma": [
+    89.8,
+    56.0
+   ],
+   "lithology": "Soft white chalk, marl, chert, porcelanite, phosphorite and bituminous (oil-shale) marl; harder limestone/dolomite in the Zihor Fm. at the base.",
+   "thickness_m": "Typically 100–400 m; thin to absent on structural highs, thicker in synclines",
+   "fossils": "Oysters (Pycnodonte), fish teeth and vertebrate bones in phosphorites; planktonic foraminifera throughout; rare ammonites.",
+   "environment": "Pelagic to hemipelagic basin with upwelling (phosphorite, chert, organic-rich marl)",
+   "type_locality": "Mount Scopus, Jerusalem",
+   "notes": "Soft, light-coloured badlands and valleys between the hard Judea Group carbonates below and Avedat Group cliffs above. Includes (bottom-up) Zihor, Menuha, Mishash, Ghareb and Taqiye fms. Host to Israel's phosphate and oil-shale resources.",
+   "sources": [
+    "Sneh, A., Bartov, Y., Rosensaft, M., 1998. Geological Map of Israel, 1:200,000. Geological Survey of Israel.",
+    "Hall, J.K., Krasheninnikov, V.A., Hirsch, F., Benjamini, C., Flexer, A. (eds.), 2005. Geological Framework of the Levant, Vol. II."
+   ],
+   "confidence": "high"
+  },
+  "zihor": {
+   "name_en": "Zihor Formation",
+   "name_he": "תצורת ציחור",
+   "rank": "formation",
+   "group": "Mount Scopus Group",
+   "age": "Coniacian",
+   "age_ma": [
+    89.8,
+    86.3
+   ],
+   "lithology": "Limestone, chalky limestone, marl and dolomite; often sandy or glauconitic near the base.",
+   "thickness_m": null,
+   "fossils": "Oysters and other bivalves; gastropods. Details vary locally.",
+   "environment": "Shallow to moderately deep marine shelf",
+   "type_locality": "Zihor area, southern Negev (I assume; name from the Zihor region)",
+   "notes": "Basal unit of the Mount Scopus Group in the Negev, above the Turonian Judea Group carbonates; harder than the overlying Menuha chalk.",
+   "sources": [
+    "Sneh, A., Bartov, Y., Rosensaft, M., 1998. Geological Map of Israel, 1:200,000. Geological Survey of Israel.",
+    "Hall, J.K., Krasheninnikov, V.A., Hirsch, F., Benjamini, C., Flexer, A. (eds.), 2005. Geological Framework of the Levant, Vol. II."
+   ],
+   "confidence": "low"
+  },
+  "menuha": {
+   "name_en": "Menuha Formation",
+   "name_he": "תצורת מנוחה",
+   "rank": "formation",
+   "group": "Mount Scopus Group",
+   "age": "Santonian – Early Campanian",
+   "age_ma": [
+    86.3,
+    80.0
+   ],
+   "lithology": "White, soft to moderately hard chalk, locally marly; dolomitized in places (Kumd). In Galilee includes the Kabri marl and other local members.",
+   "thickness_m": "Tens of metres in the Negev (roughly 30–100 m); varies regionally",
+   "fossils": "Mostly microfossils (planktonic foraminifera); occasional inoceramid bivalve fragments and fish remains.",
+   "environment": "Open pelagic marine basin",
+   "type_locality": "Har Menuha, southern Negev",
+   "notes": "Bright white chalk forming gentle slopes below the dark chert of the Mishash Fm. Galilee members on the 1:50,000 sheets: Kabri marl (Kumk), Ahihud Mbr. (Kuma) and Har Zefat Mbr. (Kumh); numbered/upper/lower subdivisions are sheet-specific.",
+   "sources": [
+    "Sneh, A., Bartov, Y., Rosensaft, M., 1998. Geological Map of Israel, 1:200,000. Geological Survey of Israel.",
+    "Hall, J.K., Krasheninnikov, V.A., Hirsch, F., Benjamini, C., Flexer, A. (eds.), 2005. Geological Framework of the Levant, Vol. II."
+   ],
+   "confidence": "medium"
+  },
+  "mishash": {
+   "name_en": "Mishash Formation",
+   "name_he": "תצורת מישאש",
+   "rank": "formation",
+   "group": "Mount Scopus Group",
+   "age": "Campanian",
+   "age_ma": [
+    83.6,
+    72.1
+   ],
+   "lithology": "Chert (flint) beds and nodules, porcelanite, chalk, oyster coquinas and phosphorite; 'Main phosphorite' and 'main chert' are mapped separately on some sheets.",
+   "thickness_m": "Roughly 20–100 m in the Negev; thicker in synclines",
+   "fossils": "Oyster coquinas (Pycnodonte vesicularis-type); in phosphorites abundant shark and fish teeth, fish scales and vertebrate bone fragments (marine reptiles, turtles).",
+   "environment": "Upwelling-influenced marine shelf/basin",
+   "type_locality": "Mishash area, northern Negev (I assume)",
+   "notes": "Dark brown-black chert caps many Negev ridges and synclinal hills. Its phosphorites are mined at Oron, Zin (Rotem/Mishor Rotem) and Arad; also hosts the 'Mottled Zone' (Hatrurim) where combusted.",
+   "sources": [
+    "Sneh, A., Bartov, Y., Rosensaft, M., 1998. Geological Map of Israel, 1:200,000. Geological Survey of Israel.",
+    "Hall, J.K., Krasheninnikov, V.A., Hirsch, F., Benjamini, C., Flexer, A. (eds.), 2005. Geological Framework of the Levant, Vol. II."
+   ],
+   "confidence": "high"
+  },
+  "ghareb": {
+   "name_en": "Ghareb Formation",
+   "name_he": "תצורת ע'רב",
+   "rank": "formation",
+   "group": "Mount Scopus Group",
+   "age": "Maastrichtian",
+   "age_ma": [
+    72.1,
+    66.0
+   ],
+   "lithology": "Soft white-grey chalk and marl; organic-rich (bituminous) chalky marl (oil shale) in the lower part in many synclines.",
+   "thickness_m": "Tens of metres to >100 m; thickest in Negev synclines (e.g. Rotem, Ef'e)",
+   "fossils": "Planktonic foraminifera; fish remains in oil shale; rare ammonites and oysters.",
+   "environment": "Deep, poorly oxygenated pelagic basin",
+   "type_locality": null,
+   "notes": "Soft white badlands; the oil-shale beds (dark when fresh) were burned at the Mishor Rotem power plant. Often mapped together with Taqiye.",
+   "sources": [
+    "Sneh, A., Bartov, Y., Rosensaft, M., 1998. Geological Map of Israel, 1:200,000. Geological Survey of Israel.",
+    "Hall, J.K., Krasheninnikov, V.A., Hirsch, F., Benjamini, C., Flexer, A. (eds.), 2005. Geological Framework of the Levant, Vol. II."
+   ],
+   "confidence": "medium"
+  },
+  "taqiye": {
+   "name_en": "Taqiye Formation",
+   "name_he": "תצורת טקייה",
+   "rank": "formation",
+   "group": "Mount Scopus Group",
+   "age": "Paleocene (locally to earliest Eocene)",
+   "age_ma": [
+    66.0,
+    56.0
+   ],
+   "lithology": "Grey-green to yellowish marl and clay-shale, soft and slope-forming.",
+   "thickness_m": "Tens of metres; commonly 20–100 m",
+   "fossils": "Mainly planktonic and benthic foraminifera; macrofossils rare.",
+   "environment": "Deep open-marine shelf",
+   "type_locality": null,
+   "notes": "Soft greyish marl slopes beneath the Avedat Group chalk/chert cliffs; the Cretaceous–Paleogene boundary lies at or near its base.",
+   "sources": [
+    "Sneh, A., Bartov, Y., Rosensaft, M., 1998. Geological Map of Israel, 1:200,000. Geological Survey of Israel.",
+    "Hall, J.K., Krasheninnikov, V.A., Hirsch, F., Benjamini, C., Flexer, A. (eds.), 2005. Geological Framework of the Levant, Vol. II."
+   ],
+   "confidence": "medium"
+  },
+  "muhraqa": {
+   "name_en": "Muhraqa Formation",
+   "name_he": "תצורת מוחרקה",
+   "rank": "formation",
+   "group": null,
+   "age": "Turonian (I assume)",
+   "age_ma": null,
+   "lithology": "Hard limestone, partly reefal (rudist-bearing), on Mount Carmel.",
+   "thickness_m": null,
+   "fossils": "Rudists reported (I'm not sure of details).",
+   "environment": "Shallow carbonate platform / reef",
+   "type_locality": "El-Muhraqa, Mount Carmel",
+   "notes": "Carmel-specific carbonate unit; on the 1:50,000 legend it sits with the Upper Cretaceous units below the Mount Scopus Group chalks.",
+   "sources": [
+    "Sneh, A., Bartov, Y., Rosensaft, M., 1998. Geological Map of Israel, 1:200,000. Geological Survey of Israel.",
+    "Hall, J.K., Krasheninnikov, V.A., Hirsch, F., Benjamini, C., Flexer, A. (eds.), 2005. Geological Framework of the Levant, Vol. II."
+   ],
+   "confidence": "low"
+  },
+  "gerofit": {
+   "name_en": "Gerofit Formation",
+   "name_he": "תצורת גרופית",
+   "rank": "formation",
+   "group": null,
+   "age": "Late Cretaceous (I'm not sure of the exact stage)",
+   "age_ma": null,
+   "lithology": null,
+   "thickness_m": null,
+   "fossils": null,
+   "environment": null,
+   "type_locality": "Gerofit area, southern Arava (I assume)",
+   "notes": "Local Upper Cretaceous unit of the southern Arava (Eilat region) on the 1:50,000 sheets.",
+   "sources": [
+    "Sneh, A., Bartov, Y., Rosensaft, M., 1998. Geological Map of Israel, 1:200,000. Geological Survey of Israel.",
+    "Hall, J.K., Krasheninnikov, V.A., Hirsch, F., Benjamini, C., Flexer, A. (eds.), 2005. Geological Framework of the Levant, Vol. II."
+   ],
+   "confidence": "low"
+  },
+  "moza": {
+   "name_en": "Moza Formation",
+   "name_he": "תצורת מוצא",
+   "rank": "formation",
+   "group": "Judea Group",
+   "age": "Cenomanian",
+   "age_ma": [
+    100.5,
+    93.9
+   ],
+   "lithology": "Yellowish-grey marl and marly limestone, soft and slope-forming.",
+   "thickness_m": "Thin: about 5–20 m in the Judean Hills",
+   "fossils": "Oysters (Exogyra/Ceratostreon-type) and echinoids are common in marly beds.",
+   "environment": "Shallow marine shelf",
+   "type_locality": "Moza (Motza), west of Jerusalem",
+   "notes": "A thin marly ledge between the Bet Meir and Amminadav dolomites; forms a small slope or bench and a local aquiclude in the Judea Group aquifer. Note: Cenomanian, not part of the Mount Scopus Group.",
+   "sources": [
+    "Sneh, A., Bartov, Y., Rosensaft, M., 1998. Geological Map of Israel, 1:200,000. Geological Survey of Israel.",
+    "Hall, J.K., Krasheninnikov, V.A., Hirsch, F., Benjamini, C., Flexer, A. (eds.), 2005. Geological Framework of the Levant, Vol. II."
+   ],
+   "confidence": "medium"
+  },
+  "avedat-group": {
+   "name_en": "Avedat Group",
+   "name_he": "חבורת עבדת",
+   "rank": "group",
+   "group": null,
+   "age": "Eocene (Early – Late Eocene)",
+   "age_ma": [
+    56.0,
+    33.9
+   ],
+   "lithology": "Chalk with abundant chert (flint), nummulitic and bioclastic limestone, marl.",
+   "thickness_m": "A few hundred metres; up to ~500 m in the Negev and Galilee",
+   "fossils": "Nummulites (large disc-shaped forams) common in limestones; echinoids, bivalves and gastropods locally.",
+   "environment": "Open marine shelf to basin",
+   "type_locality": "Avdat (Ein Avdat), central Negev",
+   "notes": "Forms the chalk-and-flint cliffs and plateaus of the central Negev (Ein Avdat canyon), the Shephela and Lower Galilee. Soft chalk is widely used for cave-cutting (Bet Guvrin) and building stone.",
+   "sources": [
+    "Sneh, A., Bartov, Y., Rosensaft, M., 1998. Geological Map of Israel, 1:200,000. Geological Survey of Israel.",
+    "Hall, J.K., Krasheninnikov, V.A., Hirsch, F., Benjamini, C., Flexer, A. (eds.), 2005. Geological Framework of the Levant, Vol. II."
+   ],
+   "confidence": "high"
+  },
+  "adulam": {
+   "name_en": "Adulam Formation",
+   "name_he": "תצורת עדולם",
+   "rank": "formation",
+   "group": "Avedat Group",
+   "age": "Early Eocene (Ypresian)",
+   "age_ma": [
+    56.0,
+    47.8
+   ],
+   "lithology": "White chalk with chert beds and nodules.",
+   "thickness_m": null,
+   "fossils": "Mostly planktonic foraminifera; macrofossils rare.",
+   "environment": "Pelagic shelf/basin",
+   "type_locality": "Adulam area, Judean Shephela",
+   "notes": "Basal Eocene chalk-chert unit of the Shephela and Judean foothills, equivalent to the Mor Fm. of the Negev.",
+   "sources": [
+    "Sneh, A., Bartov, Y., Rosensaft, M., 1998. Geological Map of Israel, 1:200,000. Geological Survey of Israel.",
+    "Hall, J.K., Krasheninnikov, V.A., Hirsch, F., Benjamini, C., Flexer, A. (eds.), 2005. Geological Framework of the Levant, Vol. II."
+   ],
+   "confidence": "medium"
+  },
+  "mor": {
+   "name_en": "Mor Formation",
+   "name_he": "תצורת מור",
+   "rank": "formation",
+   "group": "Avedat Group",
+   "age": "Early Eocene (Ypresian)",
+   "age_ma": [
+    56.0,
+    47.8
+   ],
+   "lithology": "Chalk with chert layers and nodules; marly at the base.",
+   "thickness_m": null,
+   "fossils": "Mostly planktonic foraminifera; macrofossils rare.",
+   "environment": "Pelagic shelf/basin",
+   "type_locality": "Negev (exact type section not verified)",
+   "notes": "Lowest Eocene formation in the Negev, above the Taqiye marl; Negev equivalent of the Adulam Fm.",
+   "sources": [
+    "Sneh, A., Bartov, Y., Rosensaft, M., 1998. Geological Map of Israel, 1:200,000. Geological Survey of Israel.",
+    "Hall, J.K., Krasheninnikov, V.A., Hirsch, F., Benjamini, C., Flexer, A. (eds.), 2005. Geological Framework of the Levant, Vol. II."
+   ],
+   "confidence": "medium"
+  },
+  "nizzana": {
+   "name_en": "Nizzana Formation",
+   "name_he": "תצורת ניצנה",
+   "rank": "formation",
+   "group": "Avedat Group",
+   "age": "Early – Middle Eocene",
+   "age_ma": [
+    52.0,
+    45.0
+   ],
+   "lithology": "Chalk and limestone with chert; often mapped together with Mor and Horsha.",
+   "thickness_m": null,
+   "fossils": "Planktonic foraminifera; nummulites in limestone beds.",
+   "environment": "Open marine shelf",
+   "type_locality": "Nizzana area, western Negev",
+   "notes": "Part of the central/western Negev Eocene chalk-chert succession; prone to landsliding where undercut, hence mapped 'Landslide of Nizzana beds'.",
+   "sources": [
+    "Sneh, A., Bartov, Y., Rosensaft, M., 1998. Geological Map of Israel, 1:200,000. Geological Survey of Israel.",
+    "Hall, J.K., Krasheninnikov, V.A., Hirsch, F., Benjamini, C., Flexer, A. (eds.), 2005. Geological Framework of the Levant, Vol. II."
+   ],
+   "confidence": "low"
+  },
+  "horsha": {
+   "name_en": "Horsha Formation",
+   "name_he": "תצורת חורשה",
+   "rank": "formation",
+   "group": "Avedat Group",
+   "age": "Middle Eocene (Lutetian)",
+   "age_ma": [
+    47.8,
+    41.2
+   ],
+   "lithology": "White chalk with abundant chert bands and nodules.",
+   "thickness_m": null,
+   "fossils": "Planktonic foraminifera; occasional echinoids.",
+   "environment": "Pelagic marine shelf/basin",
+   "type_locality": "Horsha, central Negev (I assume)",
+   "notes": "Chert-banded white chalk building the cliffs of the Avdat plateau; often mapped with Nizzana and Matred.",
+   "sources": [
+    "Sneh, A., Bartov, Y., Rosensaft, M., 1998. Geological Map of Israel, 1:200,000. Geological Survey of Israel.",
+    "Hall, J.K., Krasheninnikov, V.A., Hirsch, F., Benjamini, C., Flexer, A. (eds.), 2005. Geological Framework of the Levant, Vol. II."
+   ],
+   "confidence": "medium"
+  },
+  "matred": {
+   "name_en": "Matred Formation",
+   "name_he": "תצורת מטרד",
+   "rank": "formation",
+   "group": "Avedat Group",
+   "age": "Middle Eocene",
+   "age_ma": [
+    47.8,
+    38.0
+   ],
+   "lithology": "Limestone and chalky limestone, partly nummulitic, with chert.",
+   "thickness_m": null,
+   "fossils": "Nummulites common in limestone beds.",
+   "environment": "Shallow to open marine shelf",
+   "type_locality": "Matred area, central Negev (I assume)",
+   "notes": "Upper Avedat Group unit of the central Negev, often forming the hard cap of Eocene plateaus.",
+   "sources": [
+    "Sneh, A., Bartov, Y., Rosensaft, M., 1998. Geological Map of Israel, 1:200,000. Geological Survey of Israel.",
+    "Hall, J.K., Krasheninnikov, V.A., Hirsch, F., Benjamini, C., Flexer, A. (eds.), 2005. Geological Framework of the Levant, Vol. II."
+   ],
+   "confidence": "low"
+  },
+  "nahal-yeter": {
+   "name_en": "Nahal Yeter Formation",
+   "name_he": "תצורת נחל יתר",
+   "rank": "formation",
+   "group": "Avedat Group",
+   "age": "Middle Eocene (I assume)",
+   "age_ma": null,
+   "lithology": null,
+   "thickness_m": null,
+   "fossils": null,
+   "environment": null,
+   "type_locality": "Nahal Yeter, Negev (I assume)",
+   "notes": "Local Eocene formation of the Negev, mapped with the Nizzana Fm. on 1:50,000 sheets and with Nizzana-Horsha-Matred on the 1:200,000 map.",
+   "sources": [
+    "Sneh, A., Bartov, Y., Rosensaft, M., 1998. Geological Map of Israel, 1:200,000. Geological Survey of Israel.",
+    "Hall, J.K., Krasheninnikov, V.A., Hirsch, F., Benjamini, C., Flexer, A. (eds.), 2005. Geological Framework of the Levant, Vol. II."
+   ],
+   "confidence": "low"
+  },
+  "timrat": {
+   "name_en": "Timrat Formation",
+   "name_he": "תצורת תמרת",
+   "rank": "formation",
+   "group": "Avedat Group",
+   "age": "Early – Middle Eocene",
+   "age_ma": [
+    56.0,
+    41.2
+   ],
+   "lithology": "Chalk with chert in the lower part; harder chalky limestone and limestone above.",
+   "thickness_m": "Roughly 100–300 m in Lower Galilee and the Nazareth hills (I'm not sure of the range)",
+   "fossils": "Planktonic foraminifera; nummulites in upper limestones.",
+   "environment": "Open marine shelf",
+   "type_locality": "Timrat, near Nazareth, Lower Galilee",
+   "notes": "Main Eocene unit of Lower Galilee and the Nazareth-Gilboa area; divided into lower and upper parts on some sheets.",
+   "sources": [
+    "Sneh, A., Bartov, Y., Rosensaft, M., 1998. Geological Map of Israel, 1:200,000. Geological Survey of Israel.",
+    "Hall, J.K., Krasheninnikov, V.A., Hirsch, F., Benjamini, C., Flexer, A. (eds.), 2005. Geological Framework of the Levant, Vol. II."
+   ],
+   "confidence": "medium"
+  },
+  "meroz": {
+   "name_en": "Meroz Formation",
+   "name_he": "תצורת מרוז",
+   "rank": "formation",
+   "group": "Avedat Group",
+   "age": "Middle Eocene",
+   "age_ma": [
+    47.8,
+    38.0
+   ],
+   "lithology": "Hard limestone, partly nummulitic, with chert.",
+   "thickness_m": null,
+   "fossils": "Nummulites.",
+   "environment": "Shallow marine shelf",
+   "type_locality": "Meroz, Lower Galilee / Gilboa area (I assume)",
+   "notes": "Hard cliff-forming Middle Eocene limestone of the Jezreel Valley margins, laterally related to the Izre'el chalk.",
+   "sources": [
+    "Sneh, A., Bartov, Y., Rosensaft, M., 1998. Geological Map of Israel, 1:200,000. Geological Survey of Israel.",
+    "Hall, J.K., Krasheninnikov, V.A., Hirsch, F., Benjamini, C., Flexer, A. (eds.), 2005. Geological Framework of the Levant, Vol. II."
+   ],
+   "confidence": "low"
+  },
+  "izreel": {
+   "name_en": "Izre'el Formation",
+   "name_he": "תצורת יזרעאל",
+   "rank": "formation",
+   "group": "Avedat Group",
+   "age": "Middle Eocene",
+   "age_ma": [
+    47.8,
+    38.0
+   ],
+   "lithology": "Soft white chalk, locally with chert.",
+   "thickness_m": null,
+   "fossils": "Planktonic foraminifera.",
+   "environment": "Pelagic shelf",
+   "type_locality": "Jezreel (Izre'el) area",
+   "notes": "Middle Eocene chalk of the Jezreel Valley margins and Gilboa; often mapped with the Bar Kokhba Fm.",
+   "sources": [
+    "Sneh, A., Bartov, Y., Rosensaft, M., 1998. Geological Map of Israel, 1:200,000. Geological Survey of Israel.",
+    "Hall, J.K., Krasheninnikov, V.A., Hirsch, F., Benjamini, C., Flexer, A. (eds.), 2005. Geological Framework of the Levant, Vol. II."
+   ],
+   "confidence": "low"
+  },
+  "bar-kokhba": {
+   "name_en": "Bar Kokhba Formation",
+   "name_he": "תצורת בר כוכבא",
+   "rank": "formation",
+   "group": "Avedat Group",
+   "age": "Middle Eocene",
+   "age_ma": [
+    47.8,
+    38.0
+   ],
+   "lithology": "Hard nummulitic limestone, massive to bedded.",
+   "thickness_m": null,
+   "fossils": "Nummulites very abundant ('nummulite limestone'); other larger forams, echinoids.",
+   "environment": "Shallow carbonate shelf/bank",
+   "type_locality": null,
+   "notes": "Cliff-forming nummulitic limestone in Lower Galilee and the Gilboa; the coin-like nummulites are easy to spot on weathered surfaces.",
+   "sources": [
+    "Sneh, A., Bartov, Y., Rosensaft, M., 1998. Geological Map of Israel, 1:200,000. Geological Survey of Israel.",
+    "Hall, J.K., Krasheninnikov, V.A., Hirsch, F., Benjamini, C., Flexer, A. (eds.), 2005. Geological Framework of the Levant, Vol. II."
+   ],
+   "confidence": "medium"
+  },
+  "maresha": {
+   "name_en": "Maresha Formation",
+   "name_he": "תצורת מרשה",
+   "rank": "formation",
+   "group": "Avedat Group",
+   "age": "Middle Eocene",
+   "age_ma": [
+    47.8,
+    38.0
+   ],
+   "lithology": "Soft, white, homogeneous chalk with a hard calcrete ('nari') crust at the surface.",
+   "thickness_m": null,
+   "fossils": "Mostly microfossils (foraminifera); macrofossils rare.",
+   "environment": "Pelagic shelf",
+   "type_locality": "Tel Maresha, Judean Shephela",
+   "notes": "The soft chalk under a hard nari crust that made it ideal for the bell caves and underground quarries of Bet Guvrin-Maresha (UNESCO World Heritage site).",
+   "sources": [
+    "Sneh, A., Bartov, Y., Rosensaft, M., 1998. Geological Map of Israel, 1:200,000. Geological Survey of Israel.",
+    "Hall, J.K., Krasheninnikov, V.A., Hirsch, F., Benjamini, C., Flexer, A. (eds.), 2005. Geological Framework of the Levant, Vol. II."
+   ],
+   "confidence": "medium"
+  },
+  "bet-guvrin": {
+   "name_en": "Bet Guvrin Formation",
+   "name_he": "תצורת בית גוברין",
+   "rank": "formation",
+   "group": "Avedat Group",
+   "age": "Late Eocene",
+   "age_ma": [
+    38.0,
+    33.9
+   ],
+   "lithology": "Marl and marly chalk, soft and slope-forming.",
+   "thickness_m": null,
+   "fossils": "Planktonic and benthic foraminifera; macrofossils rare.",
+   "environment": "Open marine shelf",
+   "type_locality": "Bet Guvrin, Judean Shephela",
+   "notes": "Youngest Avedat Group unit in the Shephela; soft marls forming low ground.",
+   "sources": [
+    "Sneh, A., Bartov, Y., Rosensaft, M., 1998. Geological Map of Israel, 1:200,000. Geological Survey of Israel.",
+    "Hall, J.K., Krasheninnikov, V.A., Hirsch, F., Benjamini, C., Flexer, A. (eds.), 2005. Geological Framework of the Levant, Vol. II."
+   ],
+   "confidence": "low"
+  },
+  "qeziot": {
+   "name_en": "Qeziot Formation",
+   "name_he": "תצורת קציעות",
+   "rank": "formation",
+   "group": "Avedat Group",
+   "age": "Late Eocene",
+   "age_ma": [
+    38.0,
+    33.9
+   ],
+   "lithology": "Limestone, chalk and marl; includes local reef bodies (Qeziot reef, Eqr).",
+   "thickness_m": null,
+   "fossils": "Nummulites and other larger forams; corals and associated reef fauna in the reef facies.",
+   "environment": "Shallow marine shelf with local reefs",
+   "type_locality": "Qeziot area, western Negev",
+   "notes": "Late Eocene unit of the western Negev near the Egyptian border, often mapped together with the Har Aqrav Fm.",
+   "sources": [
+    "Sneh, A., Bartov, Y., Rosensaft, M., 1998. Geological Map of Israel, 1:200,000. Geological Survey of Israel.",
+    "Hall, J.K., Krasheninnikov, V.A., Hirsch, F., Benjamini, C., Flexer, A. (eds.), 2005. Geological Framework of the Levant, Vol. II."
+   ],
+   "confidence": "low"
+  },
+  "har-aqrav": {
+   "name_en": "Har Aqrav Formation",
+   "name_he": "תצורת הר עקרב",
+   "rank": "formation",
+   "group": "Avedat Group",
+   "age": "Late Eocene",
+   "age_ma": [
+    38.0,
+    33.9
+   ],
+   "lithology": "Limestone and chalky limestone (details not verified).",
+   "thickness_m": null,
+   "fossils": null,
+   "environment": "Shallow marine shelf",
+   "type_locality": "Har Aqrav, western Negev (I assume)",
+   "notes": "Youngest Eocene unit of the western Negev, mapped with Qeziot.",
+   "sources": [
+    "Sneh, A., Bartov, Y., Rosensaft, M., 1998. Geological Map of Israel, 1:200,000. Geological Survey of Israel.",
+    "Hall, J.K., Krasheninnikov, V.A., Hirsch, F., Benjamini, C., Flexer, A. (eds.), 2005. Geological Framework of the Levant, Vol. II."
+   ],
+   "confidence": "low"
+  }
+ },
+ "map50k": {
+  "63": [
+   "bet-guvrin"
+  ],
+  "256": [
+   "qeziot",
+   "har-aqrav"
+  ],
+  "199": [
+   "har-aqrav"
+  ],
+  "249": [
+   "qeziot"
+  ],
+  "187": [
+   "qeziot"
+  ],
+  "6": [
+   "avedat-group"
+  ],
+  "149": [
+   "izreel",
+   "bar-kokhba"
+  ],
+  "151": [
+   "bar-kokhba"
+  ],
+  "150": [
+   "izreel"
+  ],
+  "360": [
+   "timrat"
+  ],
+  "359": [
+   "timrat"
+  ],
+  "148": [
+   "meroz"
+  ],
+  "77": [
+   "matred"
+  ],
+  "64": [
+   "maresha"
+  ],
+  "48": [
+   "timrat"
+  ],
+  "197": [
+   "nizzana",
+   "nahal-yeter"
+  ],
+  "45": [
+   "horsha",
+   "matred"
+  ],
+  "189": [
+   "nahal-yeter"
+  ],
+  "65": [
+   "horsha"
+  ],
+  "250": [
+   "mor",
+   "nizzana"
+  ],
+  "251": [
+   "mor",
+   "nizzana"
+  ],
+  "254": [
+   "landslide",
+   "mor",
+   "nizzana"
+  ],
+  "75": [
+   "nizzana"
+  ],
+  "123": [
+   "landslide",
+   "nizzana"
+  ],
+  "112": [
+   "nizzana",
+   "horsha"
+  ],
+  "390": [
+   "mor",
+   "nizzana",
+   "horsha"
+  ],
+  "413": [
+   "landslide",
+   "mor",
+   "nizzana",
+   "horsha"
+  ],
+  "59": [
+   "nizzana",
+   "horsha",
+   "matred"
+  ],
+  "311": [
+   "mor"
+  ],
+  "195": [
+   "mor"
+  ],
+  "49": [
+   "adulam"
+  ],
+  "50": [
+   "mount-scopus-group"
+  ],
+  "57": [
+   "ghareb",
+   "taqiye"
+  ],
+  "62": [
+   "taqiye"
+  ],
+  "32": [
+   "ghareb"
+  ],
+  "194": [
+   "menuha",
+   "mishash"
+  ],
+  "26": [
+   "mishash"
+  ],
+  "305": [
+   "mishash"
+  ],
+  "304": [
+   "mishash"
+  ],
+  "58": [
+   "menuha"
+  ],
+  "19": [
+   "menuha"
+  ],
+  "316": [
+   "menuha"
+  ],
+  "317": [
+   "menuha"
+  ],
+  "133": [
+   "menuha"
+  ],
+  "134": [
+   "menuha"
+  ],
+  "213": [
+   "menuha"
+  ],
+  "212": [
+   "menuha"
+  ],
+  "93": [
+   "menuha"
+  ],
+  "80": [
+   "zihor"
+  ],
+  "352": [
+   "muhraqa"
+  ],
+  "79": [
+   "gerofit"
+  ],
+  "15": [
+   "moza"
+  ],
+  "124": [
+   "landslide",
+   "mishash"
+  ]
+ },
+ "map200k": {
+  "1025": [
+   "bet-guvrin",
+   "qeziot",
+   "har-aqrav",
+   "fiq"
+  ],
+  "1026": [
+   "bar-kokhba"
+  ],
+  "1027": [
+   "timrat",
+   "meroz",
+   "izreel"
+  ],
+  "1028": [
+   "adulam",
+   "mor"
+  ],
+  "1029": [
+   "avedat-group"
+  ],
+  "1031": [
+   "taqiye"
+  ],
+  "1032": [
+   "ghareb"
+  ],
+  "1033": [
+   "ghareb",
+   "taqiye"
+  ],
+  "1037": [
+   "mishash"
+  ],
+  "1038": [
+   "menuha"
+  ],
+  "1039": [
+   "zihor"
+  ],
+  "1040": [
+   "mount-scopus-group"
+  ],
+  "1076": [
+   "maresha"
+  ],
+  "1079": [
+   "nizzana",
+   "horsha",
+   "matred",
+   "nahal-yeter"
+  ],
+  "1106": [
+   "avedat-group"
+  ]
+ }
+}

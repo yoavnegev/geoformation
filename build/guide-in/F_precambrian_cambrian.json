@@ -1,0 +1,456 @@
+{
+ "units50k": [
+  {
+   "code": 367,
+   "symbol": "Pyn",
+   "name": "Netafim Fm.",
+   "name_he": "תצורת נטפים"
+  },
+  {
+   "code": 368,
+   "symbol": "Pysv",
+   "name": "Shehoret Fm. Variegated Mb.",
+   "name_he": "תצורת שחורת, פרט רב גוני"
+  },
+  {
+   "code": 369,
+   "symbol": "Pysw",
+   "name": "Shehoret Fm. Whited Mb.",
+   "name_he": "תצורת שחורת, פרט לבן"
+  },
+  {
+   "code": 370,
+   "symbol": "Pysm",
+   "name": "Shehoret Fm. Multicolored Mb.",
+   "name_he": "תצורת שחורת, פרט צבעוני"
+  },
+  {
+   "code": 107,
+   "symbol": "Pys",
+   "name": "Shehoret Fm.",
+   "name_he": "תצורת שחורת"
+  },
+  {
+   "code": 105,
+   "symbol": "Pyt",
+   "name": "Timna Fm.",
+   "name_he": "תצורת תמנע"
+  },
+  {
+   "code": 108,
+   "symbol": "Pya",
+   "name": "Amudei Shlomo Fm.",
+   "name_he": "תצורת עמודי שלמה"
+  },
+  {
+   "code": 119,
+   "symbol": "σ",
+   "name": "Quartz Monzodiorite",
+   "name_he": "קוורץ מונזודיוריט"
+  },
+  {
+   "code": 106,
+   "symbol": "γt",
+   "name": "Alkali granite Timna",
+   "name_he": "גרניט תמנע אלקלי"
+  },
+  {
+   "code": 118,
+   "symbol": "δ",
+   "name": "Olivine Norite",
+   "name_he": "אוליבין נוריט"
+  },
+  {
+   "code": 113,
+   "symbol": "δt",
+   "name": "Monzodiorite",
+   "name_he": "מונזודיוריט"
+  },
+  {
+   "code": 496,
+   "symbol": "Δc",
+   "name": "Dyke country",
+   "name_he": "אזור דייקים"
+  },
+  {
+   "code": 492,
+   "symbol": "πa",
+   "name": "Amram Rhyolite",
+   "name_he": "ריוליט עמרם"
+  },
+  {
+   "code": 472,
+   "symbol": "πai",
+   "name": "Ignimbrites & agglomerates",
+   "name_he": "איגנימבריטים ואגלומרטים"
+  },
+  {
+   "code": 494,
+   "symbol": "p∈ce",
+   "name": "Elat cgl.",
+   "name_he": "קונגלומרט אילת"
+  },
+  {
+   "code": 499,
+   "symbol": "πry",
+   "name": "Ramat Yotam Silicic Volcanic Rocks",
+   "name_he": "סלעים וולקנים חמוצים של רמת יותם"
+  },
+  {
+   "code": 503,
+   "symbol": "γpt",
+   "name": "Granite porphyry",
+   "name_he": "גרניט פורפיר"
+  },
+  {
+   "code": 493,
+   "symbol": "p∈cr",
+   "name": "Roded cgl.",
+   "name_he": "קונגלומרט רודד"
+  },
+  {
+   "code": 497,
+   "symbol": "p∈cm",
+   "name": "Mapalim Fm.",
+   "name_he": "תצורת מפלים"
+  },
+  {
+   "code": 501,
+   "symbol": "τgs",
+   "name": "Givat Shehoret Andesitic&Trachytic Volcanic Complex",
+   "name_he": "קומפלקס וולקני אנדזיטי וטרכיטי של גבעת שחורת"
+  },
+  {
+   "code": 495,
+   "symbol": "p∈β",
+   "name": "Basalt&Andesitic&Trachitic flows&Tuffs",
+   "name_he": "קילוחי בזלת אנדזיטית וטרכיטית וטוף"
+  },
+  {
+   "code": 487,
+   "symbol": "γy",
+   "name": "Yehoshafat Granite",
+   "name_he": "גרניט יהושפט"
+  },
+  {
+   "code": 488,
+   "symbol": "γs",
+   "name": "Shahmon Granite",
+   "name_he": "גרניט שחמון"
+  },
+  {
+   "code": 490,
+   "symbol": "γpa",
+   "name": "Amram Granite Porphyry",
+   "name_he": "גרניט פורפיר עמרם"
+  },
+  {
+   "code": 475,
+   "symbol": "ςa",
+   "name": "Amram Monzonite",
+   "name_he": "מונזוניט עמרם"
+  },
+  {
+   "code": 476,
+   "symbol": "qςa",
+   "name": "Amram Quartz Syenite",
+   "name_he": "קוורץ סיאניט עמרם"
+  },
+  {
+   "code": 491,
+   "symbol": "γe",
+   "name": "Elat Granite",
+   "name_he": "גרניט אילת"
+  },
+  {
+   "code": 489,
+   "symbol": "γpr",
+   "name": "Roded Granite Porphyry",
+   "name_he": "גרניט פורפיר רודד"
+  },
+  {
+   "code": 482,
+   "symbol": "qδr",
+   "name": "Roded Quartz Diorite",
+   "name_he": "קוורץ דיוריט רודד"
+  },
+  {
+   "code": 172,
+   "symbol": "μs",
+   "name": "Shahmon Amphibolite",
+   "name_he": "אמפיבוליט שחמון"
+  },
+  {
+   "code": 502,
+   "symbol": "μr",
+   "name": "Roded Amphibolite",
+   "name_he": "אמפיבוליט רודד"
+  },
+  {
+   "code": 486,
+   "symbol": "ηr",
+   "name": "Roded Migmatite",
+   "name_he": "מיגמטיט רודד"
+  },
+  {
+   "code": 479,
+   "symbol": "νγ",
+   "name": "Granitic Gneiss",
+   "name_he": "גנייס גרניטי"
+  },
+  {
+   "code": 477,
+   "symbol": "νt",
+   "name": "Taba Gneiss",
+   "name_he": "גניס טאבה"
+  },
+  {
+   "code": 478,
+   "symbol": "νr",
+   "name": "Roded Gneiss",
+   "name_he": "גנייס רודד"
+  },
+  {
+   "code": 481,
+   "symbol": "σe",
+   "name": "Elat Schist",
+   "name_he": "שיסט אילת"
+  },
+  {
+   "code": 480,
+   "symbol": "σr",
+   "name": "Roded Schist",
+   "name_he": "שיסט רודד"
+  }
+ ],
+ "units200k": [
+  {
+   "code": 1063,
+   "symbol": "tr",
+   "name": "Permian and Triassic (Jordan)",
+   "name_he": "פרם וטריאס (ירדן)"
+  },
+  {
+   "code": 1064,
+   "symbol": "or",
+   "name": "Disi Sandstone Fm. (Jordan) - (Ordovician)",
+   "name_he": "תצורת אבן חול דיסי (ירדן) (אורדוביק)"
+  },
+  {
+   "code": 1069,
+   "symbol": "cb",
+   "name": "Umm Ishrin Sandstone Fm. (Jordan), with Salib Fm. where Burj Fm. absent - (Cambrian)",
+   "name_he": "תצורת אבן חול אום-אישרין. (ירדן), ביחד עם תצורת סליב במקו"
+  },
+  {
+   "code": 1070,
+   "symbol": "cb2",
+   "name": "Shehoret and Netafim fms. - (Cambrian)",
+   "name_he": "תצורות שחורת ונטפים (קמבריום)"
+  },
+  {
+   "code": 1071,
+   "symbol": "cb1",
+   "name": "Amudei Shelomo and Timna fms. - (Cambrian)",
+   "name_he": "תצורות עמודי שלמה ותמנע (קמבריום)"
+  },
+  {
+   "code": 1072,
+   "symbol": "cbb",
+   "name": "Salib Arkosic Sandstone and Burj Dolomite-Shale fms. (Jordan) - (Cambrian)",
+   "name_he": "תצורות אבן חול ארקוזה סליב ודולומיט ופצלים בורג' (ירדן)"
+  },
+  {
+   "code": 1073,
+   "symbol": "cby",
+   "name": "Yam Suf Group - (Cambrian)",
+   "name_he": "חבורת ים סוף (קמבריום)"
+  },
+  {
+   "code": 1089,
+   "symbol": "δq",
+   "name": "Qunai Diorite (Jordan) - (Precambrian)",
+   "name_he": "דיוריט קוניי (ירדן) (פרהקמבריום)"
+  },
+  {
+   "code": 1090,
+   "symbol": "νa",
+   "name": "Ahaymir Volcanics (Jordan) - (Precambrian)",
+   "name_he": "וולקני אחיימיר (ירדן) (פרהקמבריום)"
+  },
+  {
+   "code": 1091,
+   "symbol": "γf",
+   "name": "Finan Granite (Jordan) - (Precambrian)",
+   "name_he": "גרניט פינן (ירדן) (פרה-קמבריום))"
+  },
+  {
+   "code": 1092,
+   "symbol": "pεs",
+   "name": "Saramouj Conglomerate and Hayalla Fm. (Jordan) - (Precambrian)",
+   "name_he": "קונגלומרט סרמוג' ותצורת היילה (ירדן) (פרה-קמבריום)"
+  },
+  {
+   "code": 1093,
+   "symbol": "νg",
+   "name": "Ghuwayr Volcanics (Jordan) - (Precambrian)",
+   "name_he": "וולקני גוווייר (ירדן) (פרהקמבריום)"
+  },
+  {
+   "code": 1094,
+   "symbol": "γy",
+   "name": "Yutum Granite (Jordan) - (Precambrian)",
+   "name_he": "גרניט יותום (ירדן)- (פרה-קמבריום)"
+  },
+  {
+   "code": 1095,
+   "symbol": "δr",
+   "name": "Rachel Hornblende Quartz Diorite (Jordan) - (Precambrian)",
+   "name_he": "הורנבלנדה קוורץ דיוריט רחל (ירדן) (פרהקמבריום)"
+  },
+  {
+   "code": 1096,
+   "symbol": "πu",
+   "name": "Urf Porphyry (Jordan) - (Precambrian)",
+   "name_he": "פורפיר עורף (ירדן) (פרהקמבריום)"
+  },
+  {
+   "code": 1097,
+   "symbol": "μr",
+   "name": "Rahma Foliated Granitoid (Jordan) - (Precambrian)",
+   "name_he": "גרניטואיד רחמה (ירדן)"
+  },
+  {
+   "code": 1098,
+   "symbol": "γδr",
+   "name": "Rumman Granodiorite  (Jordan)- (Precambrian)",
+   "name_he": "גרנודיוריט רומן (ירדן) (פרהקמבריום)"
+  },
+  {
+   "code": 1099,
+   "symbol": "γνb",
+   "name": "Abu Barqa Metasediments; Buseinat Gneiss (Jordan) - (Precambrian)",
+   "name_he": "אבו -ברקה מטהסדימנטים  ובוסיינט גנייס (ירדן) (פרהקמבריו"
+  },
+  {
+   "code": 1100,
+   "symbol": "μs",
+   "name": "Abu Saq`a Schist (Jordan) - (Precambrian)",
+   "name_he": "אבו-סקעא שיסט (ירדן)-(פרה-קמבריום)"
+  },
+  {
+   "code": 1101,
+   "symbol": "cts",
+   "name": "Cenomanian - Turonian - Senonian (Jordan)",
+   "name_he": "קנומן - טורון - סנון (ירדן)"
+  },
+  {
+   "code": 1118,
+   "symbol": "γ",
+   "name": "Elat Granite, Roded Granite Porphyry; Timna Granite Porphyry - (Precambrian)",
+   "name_he": "גרניט אילת, גרניט פורפיר רודד, גרניט פורפיר תמנע (פרה-קמ"
+  },
+  {
+   "code": 1119,
+   "symbol": "π",
+   "name": "Rhyolitic Quartz Porphyry - (Precambrian)",
+   "name_he": "קוורץ פורפיר ריוליטי (פרהקמבריום)"
+  },
+  {
+   "code": 1121,
+   "symbol": "γs",
+   "name": "Sammaniya Microgranite  (Jordan)- (Precambrian)",
+   "name_he": "מיקרוגרניט סמנייה (ירדן) (פרהקמבריום)"
+  },
+  {
+   "code": 1123,
+   "symbol": "γγν",
+   "name": "Granitic Gneiss - (Precambrian)",
+   "name_he": "גנייס גרניטי"
+  },
+  {
+   "code": 1124,
+   "symbol": "γν",
+   "name": "Taba Gneiss; Roded Quartz Diorite Gneiss, Schist and Migmatites - (Precambrian)",
+   "name_he": "גנייס טבה, קוורץ דיוריט גנייס רודד, שיסט ומיגמטיט (פרהק"
+  },
+  {
+   "code": 1128,
+   "symbol": "μ",
+   "name": "Elat Schist - (Precambrian)",
+   "name_he": "שיסט אילת (פרהקמבריום)"
+  },
+  {
+   "code": 1129,
+   "symbol": "α",
+   "name": "Amphibolite (metabasite) - (Precambrian)",
+   "name_he": "אמפיבוליט (מטהבזיט) (פרהקמבריום)"
+  },
+  {
+   "code": 1131,
+   "symbol": "βa",
+   "name": "Andesite and Basalt flows - (Precambrian)",
+   "name_he": "קילוחי בזלת ואנדזיט (פרהקמבריום)"
+  },
+  {
+   "code": 1133,
+   "symbol": "πc",
+   "name": "Elat Conglomerate, Roded Conglomerate - (Precambrian)",
+   "name_he": "קונגלומרט אילת, קונגלומרט רודד (פרהקמבריום)"
+  },
+  {
+   "code": 1134,
+   "symbol": "γt",
+   "name": "Timna Granite; Shahmon Granite; Yehoshafat Granite; Amram Granite Porphyry - (Precambrian)",
+   "name_he": "גרניט תמנע, גרניט שחמון, גרניט יהושפט, גרניט פורפיר עמר"
+  },
+  {
+   "code": 1135,
+   "symbol": "qδr",
+   "name": "Roded Quartz Diorite - (Precambrian)",
+   "name_he": "קוורץ דיוריט רודד (פרהקמבריום)"
+  },
+  {
+   "code": 1136,
+   "symbol": "σ",
+   "name": "Syenite, Monzonite and other intermediate rocks - (Precambrian)",
+   "name_he": "סייניט, מונזוניט וסלעי ביניים אחרים (פרהקמבריום)"
+  },
+  {
+   "code": 1137,
+   "symbol": "δ",
+   "name": "Gabbro, diorite and other basic rocks - (Precambrian)",
+   "name_he": "גברו, דיוריט וסלעים בסיסיים אחרים (פרהקמבריום)"
+  },
+  {
+   "code": 1150,
+   "symbol": "τd",
+   "name": "Darba Tonalitic  (Jordan) - (Precambrian)",
+   "name_he": "טונליט דרבה (ירדן) (פרהקמבריום)"
+  },
+  {
+   "code": 1151,
+   "symbol": "μh",
+   "name": "Duhayla Hornblendite (Jordan) - (Precambrian)",
+   "name_he": "הורנבלנדיט דוחיילה (ירדן) (פרהקמבריום)"
+  },
+  {
+   "code": 1152,
+   "symbol": "γth",
+   "name": "Thaur Gabbro  (Jordan) - (Precambrian)",
+   "name_he": "גברו תאור (ירדן) (פרהקמבריום)"
+  },
+  {
+   "code": 1154,
+   "symbol": "pεm",
+   "name": "Muffaraqad Conglomerate (Jordan) - (Precambrian)",
+   "name_he": "קונגלומרט מופרקד (ירדן) (פרהקמבריום)"
+  },
+  {
+   "code": 1155,
+   "symbol": "μm",
+   "name": "Minshar Monzogranite (Jordan) - (Precambrian)",
+   "name_he": "מונזוגרניט מינשר (ירדן) (פרהקמבריום)"
+  }
+ ]
+}

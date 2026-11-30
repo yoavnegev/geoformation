@@ -1,0 +1,384 @@
+{
+ "units50k": [
+  {
+   "code": 11,
+   "symbol": "Kuez",
+   "name": "En Zetim Fm.",
+   "name_he": null
+  },
+  {
+   "code": 526,
+   "symbol": "KunR",
+   "name": "Top Nezer Upper Mbr.",
+   "name_he": " "
+  },
+  {
+   "code": 515,
+   "symbol": "Kjd",
+   "name": "Judea Group Dolomitized",
+   "name_he": " "
+  },
+  {
+   "code": 220,
+   "symbol": "Kj",
+   "name": "Judea Group",
+   "name_he": "חבורת יהודה"
+  },
+  {
+   "code": 362,
+   "symbol": "Kueh",
+   "name": "En Hod Limestone",
+   "name_he": "גיר עין הוד"
+  },
+  {
+   "code": 350,
+   "symbol": "Kub (s)",
+   "name": "Bina Fm. Sumaq Mbr.",
+   "name_he": null
+  },
+  {
+   "code": 412,
+   "symbol": "Kub2",
+   "name": "Bina Fm. upper Mbr.",
+   "name_he": "תצורת בינה, פרט עליון"
+  },
+  {
+   "code": 351,
+   "symbol": "Kub (m)",
+   "name": "Bina Fm. Muhraqa Mbr.",
+   "name_he": null
+  },
+  {
+   "code": 411,
+   "symbol": "Kub1",
+   "name": "Bina Fm. lower Mbr.",
+   "name_he": "תצורת בינה, פרט עליון"
+  },
+  {
+   "code": 326,
+   "symbol": "Kusb",
+   "name": "Sahnin & Bina fms.",
+   "name_he": "תצורות סח'נין ובינה"
+  },
+  {
+   "code": 4,
+   "symbol": "Kub",
+   "name": "Bina Fm.",
+   "name_he": "תצורת בינה"
+  },
+  {
+   "code": 120,
+   "symbol": "Kuyi",
+   "name": "Yirka Fm.",
+   "name_he": "תצורת ירכא"
+  },
+  {
+   "code": 397,
+   "symbol": "Kub(d)",
+   "name": "Bina Fm. dolostone",
+   "name_he": " "
+  },
+  {
+   "code": 398,
+   "symbol": "Kub(l)",
+   "name": "Bina Fm. limestone",
+   "name_he": " "
+  },
+  {
+   "code": 76,
+   "symbol": "Kuog",
+   "name": "Ora & Gerofit fms. (undivided)",
+   "name_he": "תצורות אורה וגרופית (לא מחולק)"
+  },
+  {
+   "code": 84,
+   "symbol": "Kuo",
+   "name": "Ora Fm.",
+   "name_he": "תצורת אורה"
+  },
+  {
+   "code": 29,
+   "symbol": "Kun (d)",
+   "name": "Nezer Fm. (dolostone & ls't)",
+   "name_he": "תצורת נצר (דולומיט)"
+  },
+  {
+   "code": 92,
+   "symbol": "Kun",
+   "name": "Nezer Fm.",
+   "name_he": "תצורת נצר"
+  },
+  {
+   "code": 228,
+   "symbol": "Kud+Kush",
+   "name": "Derorim & Shivta fms.",
+   "name_he": "תצורות דרורים ושבטה"
+  },
+  {
+   "code": 34,
+   "symbol": "Kush",
+   "name": "Shivta Fm.",
+   "name_he": "תצורת שבטה"
+  },
+  {
+   "code": 33,
+   "symbol": "Kud",
+   "name": "Derorim Fm.",
+   "name_he": "תצורת דרורים"
+  },
+  {
+   "code": 85,
+   "symbol": "Kuh",
+   "name": "Hazera Fm.",
+   "name_he": "תצורת חצרה"
+  },
+  {
+   "code": 135,
+   "symbol": "Kut2",
+   "name": "Tamar Fm.2",
+   "name_he": "תצורת תמר. 2"
+  },
+  {
+   "code": 136,
+   "symbol": "Kut1",
+   "name": "Tamar Fm.1",
+   "name_he": "תצורת תמר. 1"
+  },
+  {
+   "code": 167,
+   "symbol": "Kut",
+   "name": "Tamar Fm.",
+   "name_he": "תצורת תמר"
+  },
+  {
+   "code": 73,
+   "symbol": "*Kut",
+   "name": "Landslide of Tamar beds",
+   "name_he": " "
+  },
+  {
+   "code": 90,
+   "symbol": "Kue",
+   "name": "Eyal Fm.",
+   "name_he": "תצורת אייל"
+  },
+  {
+   "code": 122,
+   "symbol": "Kuy",
+   "name": "Yanuh Fm.",
+   "name_he": "תצורת ינוח"
+  },
+  {
+   "code": 349,
+   "symbol": "Kuw(a)",
+   "name": "Weradim Fm. (Mizi Ahmar)",
+   "name_he": "תצורת ורדים (מיזי אחמר)"
+  },
+  {
+   "code": 348,
+   "symbol": "Kuw(y)",
+   "name": "Weradim Fm. (Mizi Yahudi)",
+   "name_he": "תצורת ורדים (מיזי יהודי)"
+  },
+  {
+   "code": 2,
+   "symbol": "Kuw",
+   "name": "Weradim Fm.",
+   "name_he": "תצורת ורדים"
+  },
+  {
+   "code": 125,
+   "symbol": "Kusa",
+   "name": "Sakhnin Fm.",
+   "name_he": "תצורת סח'נין"
+  },
+  {
+   "code": 289,
+   "symbol": "Kukr",
+   "name": "Khreibe Shamir (Juneidiya)",
+   "name_he": null
+  },
+  {
+   "code": 402,
+   "symbol": "Kuar",
+   "name": "Arqan Fm.",
+   "name_he": null
+  },
+  {
+   "code": 355,
+   "symbol": "Kusr",
+   "name": "Shamir Fm.",
+   "name_he": "תצורת שמיר"
+  },
+  {
+   "code": 403,
+   "symbol": "Kuzi",
+   "name": "Zikhron Fm.",
+   "name_he": "תצורת זכרון"
+  },
+  {
+   "code": 356,
+   "symbol": "Kukh",
+   "name": "Khreibe Fm.",
+   "name_he": "תצורת חריב"
+  },
+  {
+   "code": 358,
+   "symbol": "Kubo",
+   "name": "Bet Oren Fm.",
+   "name_he": "תצורת בית אורן"
+  },
+  {
+   "code": 400,
+   "symbol": "Kui (l)",
+   "name": "Isfye Fm. l'st",
+   "name_he": null
+  },
+  {
+   "code": 401,
+   "symbol": "Kui (d)",
+   "name": "Isfye Fm. dolostone",
+   "name_he": null
+  },
+  {
+   "code": 399,
+   "symbol": "Kui",
+   "name": "Isfye Fm.",
+   "name_he": "תצורת עיספיא"
+  },
+  {
+   "code": 420,
+   "symbol": "Kuav+Kut",
+   "name": "Avnon & Tamar fms.",
+   "name_he": " "
+  },
+  {
+   "code": 37,
+   "symbol": "Kuey (b)",
+   "name": "En Yorqe`am (b)",
+   "name_he": "עין ירקעם"
+  },
+  {
+   "code": 498,
+   "symbol": "Kuzy",
+   "name": "Zafit & Yotvata mbrs.",
+   "name_he": "פרטים צפית ויטבתה"
+  },
+  {
+   "code": 81,
+   "symbol": "Kuavd",
+   "name": "Avnon Fm. (dolomitized)",
+   "name_he": "תצורת אבנון (דולומיט)"
+  },
+  {
+   "code": 27,
+   "symbol": "Kuav",
+   "name": "Avnon Fm.",
+   "name_he": "תצורת אבנון"
+  },
+  {
+   "code": 137,
+   "symbol": "Kuza",
+   "name": "Zafit Fm.",
+   "name_he": "תצורת צפית"
+  },
+  {
+   "code": 74,
+   "symbol": "*Kuza",
+   "name": "Landslide of Zafit beds",
+   "name_he": " "
+  },
+  {
+   "code": 35,
+   "symbol": "Kuey (a)",
+   "name": "En Yorqe`am (a)",
+   "name_he": "עין ירקעם"
+  },
+  {
+   "code": 138,
+   "symbol": "Kuey",
+   "name": "En Yorqeam Fm.",
+   "name_he": "תצורת עין ירקעם"
+  },
+  {
+   "code": 3,
+   "symbol": "Kuks",
+   "name": "Kefar Sha`ul Fm.",
+   "name_he": "תצורת כפר שאול"
+  },
+  {
+   "code": 5,
+   "symbol": "Kua",
+   "name": "Amminadav Fm.",
+   "name_he": "תצורת עמינדב"
+  },
+  {
+   "code": 422,
+   "symbol": "Kuey+Klhh",
+   "name": "Hevyon & En Yorqeam fms.",
+   "name_he": " "
+  },
+  {
+   "code": 14,
+   "symbol": "Kubm",
+   "name": "Bet Meir Fm.",
+   "name_he": "תצורת בית מאיר"
+  },
+  {
+   "code": 406,
+   "symbol": "Kuβr",
+   "name": "Raqefet basalt",
+   "name_he": null
+  },
+  {
+   "code": 180,
+   "symbol": "Kudr",
+   "name": "Deir Hanna Fm., Rosh Haniqra & Ya'ara Mbr.",
+   "name_he": "תצורת דיר חנא, פרטים ראש הנקרה ויערה"
+  },
+  {
+   "code": 183,
+   "symbol": "Kudk",
+   "name": "Deir Hanna Fm., Karkara Mbr.",
+   "name_he": "תצורת דיר חנא, פרט כרכרה"
+  },
+  {
+   "code": 126,
+   "symbol": "Kude",
+   "name": "Deir Hanna Fm.",
+   "name_he": "תצורת דיר חנא"
+  }
+ ],
+ "units200k": [
+  {
+   "code": 1041,
+   "symbol": "ts",
+   "name": "Turonian - Santonian (Jordan)",
+   "name_he": "טורון, סנטון (ירדן)"
+  },
+  {
+   "code": 1042,
+   "symbol": "t",
+   "name": "Bina Fm.; Derorim, Shivta and Nezer fms.; Ora and Gerofit fms. - (Turonian)",
+   "name_he": "תצורות בענה, דרורים, תצורות שבטה ונצר, תצורות אורה וגרו"
+  },
+  {
+   "code": 1043,
+   "symbol": "ct",
+   "name": "Cenomanian - Turonian in Lebanon",
+   "name_he": "קנומן טורון בלבנון"
+  },
+  {
+   "code": 1045,
+   "symbol": "c3",
+   "name": "Sakhnin and Yanuh fms.; Weradim Fm.; Tamar Fm. - (Cenomanian)",
+   "name_he": "תצורות סחנין וינוח, תצורת ורדים, תצורת תמר (קנומן)"
+  },
+  {
+   "code": 1046,
+   "symbol": "c2",
+   "name": "Deir Hanna Fm.; Chalk and limestone rock units in Mt. Carmel; B. Meir, Moza, Amminadav and K. Shaul fms.; En Yorqe`am, Zafit and Avnon fms. - (Cenomanian)",
+   "name_he": "תצורת דיר-חנא, יחידות קירטון וגיר בהר הכרמל. תצורות בית"
+  }
+ ]
+}

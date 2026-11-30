@@ -1,0 +1,1103 @@
+{
+ "formations": {
+  "saqiye-group": {
+   "name_en": "Saqiye Group",
+   "name_he": "חבורת סקיה",
+   "rank": "group",
+   "group": null,
+   "age": "Late Eocene–Pliocene",
+   "age_ma": [
+    37.0,
+    2.6
+   ],
+   "lithology": "Mainly marine marl, clay and chalk, with subordinate reefal/bioclastic limestone, sandstone and conglomerate near the paleo-shoreline.",
+   "thickness_m": "Up to >1,000 m in the subsurface of the coastal plain, filling buried canyons; thin and discontinuous in the Shefela outcrops",
+   "fossils": "Planktonic and benthic foraminifera (key for dating); oysters, pectinids, corals and red algae in the reefal formations.",
+   "environment": "Continental shelf and slope of the post-Eocene Mediterranean margin; fills deeply incised submarine canyons",
+   "type_locality": "Named after the Saqiye borehole/area on the central coastal plain",
+   "notes": "Mostly known from boreholes; its thick clays (especially Yafo Fm.) form the impermeable base of the Coastal Plain aquifer. Includes Bet Guvrin, Lakhish, Ziqlag, Patish, Yafo and (in some schemes) Pleshet fms.",
+   "sources": [
+    "Sneh, A., Bartov, Y., Rosensaft, M., 1998. Geological Map of Israel, 1:200,000. Geological Survey of Israel.",
+    "Hall, J.K., Krasheninnikov, V.A., Hirsch, F., Benjamini, C., Flexer, A. (eds.), 2005. Geological Framework of the Levant, Vol. II."
+   ],
+   "confidence": "medium"
+  },
+  "lakhish": {
+   "name_en": "Lakhish Formation",
+   "name_he": "תצורת לכיש",
+   "rank": "formation",
+   "group": "Saqiye Group",
+   "age": "Oligocene",
+   "age_ma": [
+    33.9,
+    23.03
+   ],
+   "lithology": "Limestone, partly reefal and bioclastic, with marl; locally sandy or conglomeratic.",
+   "thickness_m": "Tens of metres (~40 m reported) in the Shefela",
+   "fossils": null,
+   "environment": "Shallow marine, near-shore carbonate",
+   "type_locality": "Lakhish area, southern Shefela",
+   "notes": "One of the few Oligocene outcrops in Israel; Oligocene rocks are otherwise largely missing west of the Rift owing to regional uplift and erosion.",
+   "sources": [
+    "Sneh, A., Bartov, Y., Rosensaft, M., 1998. Geological Map of Israel, 1:200,000. Geological Survey of Israel.",
+    "Hall, J.K., Krasheninnikov, V.A., Hirsch, F., Benjamini, C., Flexer, A. (eds.), 2005. Geological Framework of the Levant, Vol. II."
+   ],
+   "confidence": "low"
+  },
+  "ziqlag": {
+   "name_en": "Ziqlag Formation",
+   "name_he": "תצורת צקלג",
+   "rank": "formation",
+   "group": "Saqiye Group",
+   "age": "Early–Middle Miocene",
+   "age_ma": [
+    20.4,
+    11.6
+   ],
+   "lithology": "Reefal and bioclastic limestone (coral–red-algal), calcarenite and sandy limestone, with marl.",
+   "thickness_m": "Typically tens of metres (~50 m) in the northern Negev and southern Shefela",
+   "fossils": "Corals, coralline red algae, oysters and pectinids; larger benthic foraminifera.",
+   "environment": "Shallow marine reefs and carbonate shoals along the Miocene shoreline",
+   "type_locality": "Ziqlag area, northwestern Negev (Beer Sheva–Gerar region)",
+   "notes": "Forms low hard ledges among softer marls; prone to sliding on underlying clays (see 'Landslide of Ziqlag beds').",
+   "sources": [
+    "Sneh, A., Bartov, Y., Rosensaft, M., 1998. Geological Map of Israel, 1:200,000. Geological Survey of Israel.",
+    "Hall, J.K., Krasheninnikov, V.A., Hirsch, F., Benjamini, C., Flexer, A. (eds.), 2005. Geological Framework of the Levant, Vol. II."
+   ],
+   "confidence": "medium"
+  },
+  "patish": {
+   "name_en": "Patish Formation",
+   "name_he": "תצורת פטיש",
+   "rank": "formation",
+   "group": "Saqiye Group",
+   "age": "Late Miocene",
+   "age_ma": [
+    11.6,
+    5.33
+   ],
+   "lithology": "Shallow-marine limestone with coral–stromatolite reef and reef-slope facies.",
+   "thickness_m": "~30–40 m in the northwestern Negev",
+   "fossils": "Corals and stromatolites; marine bivalves.",
+   "environment": "Shallow marine reef and reef slope",
+   "type_locality": "Nahal Patish, northwestern Negev",
+   "notes": "Caps the Miocene marine sequence in the northwestern Negev.",
+   "sources": [
+    "Sneh, A., Bartov, Y., Rosensaft, M., 1998. Geological Map of Israel, 1:200,000. Geological Survey of Israel."
+   ],
+   "confidence": "low"
+  },
+  "yafo": {
+   "name_en": "Yafo Formation",
+   "name_he": "תצורת יפו",
+   "rank": "formation",
+   "group": "Saqiye Group",
+   "age": "Pliocene",
+   "age_ma": [
+    5.33,
+    2.58
+   ],
+   "lithology": "Grey to greenish marine clay and marl, silty in part; sandier near the eastern margin.",
+   "thickness_m": "Hundreds of metres beneath the coastal plain, thickening westward to >1,000 m offshore; thin at the eastern outcrop edge",
+   "fossils": "Planktonic foraminifera and nannofossils; scattered small marine molluscs.",
+   "environment": "Open marine shelf and slope after the Messinian salinity crisis (Zanclean reflooding)",
+   "type_locality": "Named from boreholes at Yafo (Jaffa)",
+   "notes": "Mainly known from boreholes; it is the regional aquiclude at the base of the Coastal Plain (Kurkar Group) aquifer. Rare outcrops along the eastern edge of the coastal plain.",
+   "sources": [
+    "Sneh, A., Bartov, Y., Rosensaft, M., 1998. Geological Map of Israel, 1:200,000. Geological Survey of Israel.",
+    "Hall, J.K., Krasheninnikov, V.A., Hirsch, F., Benjamini, C., Flexer, A. (eds.), 2005. Geological Framework of the Levant, Vol. II."
+   ],
+   "confidence": "medium"
+  },
+  "pleshet": {
+   "name_en": "Pleshet Formation",
+   "name_he": "תצורת פלשת",
+   "rank": "formation",
+   "group": "Saqiye Group",
+   "age": "Late Pliocene–Early Pleistocene",
+   "age_ma": [
+    3.6,
+    1.8
+   ],
+   "lithology": "Calcareous sandstone, sand and shelly coquina with sandy marl; interfingers eastward with the Ahuzam conglomerate.",
+   "thickness_m": "Tens of metres in the Shefela outcrops; thicker in the coastal plain subsurface",
+   "fossils": "Abundant marine shells: oysters, pectinids and other bivalves, gastropods; barnacles.",
+   "environment": "Shallow marine, near-shore to beach",
+   "type_locality": "Philistine plain (Pleshet), southern coastal plain/Shefela",
+   "notes": "Marks the regressive top of the marine Saqiye sequence; placed by some authors at the base of the Kurkar Group. Shell beds are easy to spot in road cuts in the southern Shefela.",
+   "sources": [
+    "Sneh, A., Bartov, Y., Rosensaft, M., 1998. Geological Map of Israel, 1:200,000. Geological Survey of Israel.",
+    "Hall, J.K., Krasheninnikov, V.A., Hirsch, F., Benjamini, C., Flexer, A. (eds.), 2005. Geological Framework of the Levant, Vol. II."
+   ],
+   "confidence": "medium"
+  },
+  "mazar": {
+   "name_en": "Mazar Formation",
+   "name_he": "תצורת מזר",
+   "rank": "formation",
+   "group": null,
+   "age": "Pliocene (per GSI 1:200,000 legend)",
+   "age_ma": null,
+   "lithology": null,
+   "thickness_m": null,
+   "fossils": null,
+   "environment": null,
+   "type_locality": null,
+   "notes": "Grouped with the Pliocene units on the GSI 1:200,000 map; details not verified.",
+   "sources": [
+    "Sneh, A., Bartov, Y., Rosensaft, M., 1998. Geological Map of Israel, 1:200,000. Geological Survey of Israel."
+   ],
+   "confidence": "low"
+  },
+  "kurdani": {
+   "name_en": "Kurdani Formation",
+   "name_he": "תצורת כורדני",
+   "rank": "formation",
+   "group": null,
+   "age": "Pliocene",
+   "age_ma": null,
+   "lithology": null,
+   "thickness_m": null,
+   "fossils": null,
+   "environment": null,
+   "type_locality": "Named after Tel Kurdani (En Afeq), Zevulun Valley",
+   "notes": "Known mainly from the subsurface of the Zevulun Valley/Haifa Bay area; shown with the Pliocene units on the 1:200,000 map.",
+   "sources": [
+    "Sneh, A., Bartov, Y., Rosensaft, M., 1998. Geological Map of Israel, 1:200,000. Geological Survey of Israel."
+   ],
+   "confidence": "low"
+  },
+  "hazeva": {
+   "name_en": "Hazeva Formation",
+   "name_he": "תצורת חצבה",
+   "rank": "formation",
+   "group": null,
+   "age": "Early–Middle Miocene (base possibly Late Oligocene)",
+   "age_ma": [
+    23.03,
+    11.6
+   ],
+   "lithology": "Mainly fluvial sandstone (white, yellow, red, variegated), quartz-chert pebble conglomerate and clay/siltstone, with lacustrine marl, limestone and minor gypsum.",
+   "thickness_m": "Generally tens to ~200 m on the Negev plateau; >1,000–2,000 m in Arava and Dead Sea rift basins",
+   "fossils": "Mostly unfossiliferous; rare Early Miocene (Burdigalian, ~17–18 Ma) mammal bones at Rotem/Yeroham (proboscideans, rhinocerotids) and freshwater molluscs; silicified wood.",
+   "environment": "Rivers flowing from the southeast across the Negev to the Mediterranean, later rift-related alluvial fans and lakes",
+   "type_locality": "Hazeva, northern Arava",
+   "notes": "Members (GSI): Shahaq, Mashaq, Gidron, Zefa, Rotem and Hufeira; Shahaq–Mashaq–Gidron form the pre-rift lower part, an erosional unconformity separates Gidron from Zefa, and Rotem (red sandstone/clay) and Hufeira (dark conglomerate) are syn-rift. Colorful sands are quarried for glass and construction in the Negev (e.g. Mishor Rotem/Yeroham areas).",
+   "sources": [
+    "Sneh, A., Bartov, Y., Rosensaft, M., 1998. Geological Map of Israel, 1:200,000. Geological Survey of Israel.",
+    "Calvo, R., Bartov, Y., 2001. Hazeva Group, southern Israel: new observations, and their implications for its stratigraphy, paleogeography, and tectono-sedimentary regime. Israel Journal of Earth Sciences 50.",
+    "Hall, J.K., Krasheninnikov, V.A., Hirsch, F., Benjamini, C., Flexer, A. (eds.), 2005. Geological Framework of the Levant, Vol. II."
+   ],
+   "confidence": "medium"
+  },
+  "arava": {
+   "name_en": "Arava Formation",
+   "name_he": "תצורת ערבה",
+   "rank": "formation",
+   "group": null,
+   "age": "Pliocene–Early Pleistocene (Neogene)",
+   "age_ma": null,
+   "lithology": "Alluvial-fan conglomerate and gravel with sandstone, sandy marl and lacustrine marl/limestone; members include Kuntila and Sagi, an Edom (eastern-derived, magmatic-clast) facies and lake sediments.",
+   "thickness_m": "Tens to several hundred m along the Arava valley",
+   "fossils": "Rare; freshwater molluscs in lacustrine intervals.",
+   "environment": "Alluvial fans and playa/lake basins in the Arava rift valley",
+   "type_locality": "Arava valley",
+   "notes": "Post-Hazeva rift fill; Edom facies carries crystalline and porphyry clasts from the eastern (Jordanian) shoulder, while western-sourced members carry Negev carbonate and chert.",
+   "sources": [
+    "Sneh, A., Bartov, Y., Rosensaft, M., 1998. Geological Map of Israel, 1:200,000. Geological Survey of Israel."
+   ],
+   "confidence": "low"
+  },
+  "sedom": {
+   "name_en": "Sedom Formation",
+   "name_he": "תצורת סדום",
+   "rank": "formation",
+   "group": null,
+   "age": "Late Miocene–Early Pliocene",
+   "age_ma": [
+    7.0,
+    3.6
+   ],
+   "lithology": "Rock salt (halite) with interbeds of anhydrite/gypsum, shale, dolomite and sandstone; members alternate salt-dominated and shale-dominated units (Karbolet, Lot, Benot Lot, Mearat Sedom, Hof).",
+   "thickness_m": "~2 km of evaporites in the Mount Sedom diapir (upper 1,000 m cored); greater in the subsurface of the Dead Sea basin",
+   "fossils": "Very rare; sparse foraminifera and ostracods in shale interbeds.",
+   "environment": "Evaporitic marine embayment/lagoon in the Dead Sea rift, connected to the Mediterranean via the Yizre'el–Bet She'an corridor",
+   "type_locality": "Mount Sedom, southwest Dead Sea",
+   "notes": "Rises as the Mount Sedom salt diapir with vertically tilted beds; famous salt caves (Malham, Mearat Sedom) and the 'Lot's Wife' pillar. Covered by a gypsum/anhydrite–clay caprock up to ~40 m thick.",
+   "sources": [
+    "Sneh, A., Bartov, Y., Rosensaft, M., 1998. Geological Map of Israel, 1:200,000. Geological Survey of Israel.",
+    "Zak, I., 1967. The geology of Mount Sedom. Ph.D. thesis, Hebrew University of Jerusalem.",
+    "GSI Geological Map of Israel 1:50,000, Sedom sheet, explanatory notes. Geological Survey of Israel."
+   ],
+   "confidence": "medium"
+  },
+  "karbolet": {
+   "name_en": "Karbolet Member",
+   "name_he": "פרט כרבולת",
+   "rank": "member",
+   "group": "Sedom Formation",
+   "age": "Late Miocene–Early Pliocene",
+   "age_ma": null,
+   "lithology": "Alternating rock salt and shale.",
+   "thickness_m": null,
+   "fossils": "Practically none.",
+   "environment": "Evaporite basin (salt) with clastic/shale incursions",
+   "type_locality": "Mount Sedom",
+   "notes": "Named after the Karbolet ('cockscomb') ridge of Mount Sedom.",
+   "sources": [
+    "Zak, I., 1967. The geology of Mount Sedom. Ph.D. thesis, Hebrew University of Jerusalem.",
+    "GSI Geological Map of Israel 1:50,000, Sedom sheet, explanatory notes. Geological Survey of Israel."
+   ],
+   "confidence": "medium"
+  },
+  "lot": {
+   "name_en": "Lot Member",
+   "name_he": "פרט לוט",
+   "rank": "member",
+   "group": "Sedom Formation",
+   "age": "Late Miocene–Early Pliocene",
+   "age_ma": null,
+   "lithology": "Thick, massive rock salt with thin shale/anhydrite partings.",
+   "thickness_m": null,
+   "fossils": "Practically none.",
+   "environment": "Evaporite basin (salt) with clastic/shale incursions",
+   "type_locality": "Mount Sedom",
+   "notes": "The 'Lot's Wife' salt pillar area of Mount Sedom gives the name.",
+   "sources": [
+    "Zak, I., 1967. The geology of Mount Sedom. Ph.D. thesis, Hebrew University of Jerusalem.",
+    "GSI Geological Map of Israel 1:50,000, Sedom sheet, explanatory notes. Geological Survey of Israel."
+   ],
+   "confidence": "medium"
+  },
+  "benot-lot": {
+   "name_en": "Benot Lot Member",
+   "name_he": "פרט בנות לוט",
+   "rank": "member",
+   "group": "Sedom Formation",
+   "age": "Late Miocene–Early Pliocene",
+   "age_ma": null,
+   "lithology": "Shale (claystone) with thin salt, gypsum and dolomite interbeds.",
+   "thickness_m": null,
+   "fossils": "Practically none.",
+   "environment": "Evaporite basin (salt) with clastic/shale incursions",
+   "type_locality": "Mount Sedom",
+   "notes": null,
+   "sources": [
+    "Zak, I., 1967. The geology of Mount Sedom. Ph.D. thesis, Hebrew University of Jerusalem.",
+    "GSI Geological Map of Israel 1:50,000, Sedom sheet, explanatory notes. Geological Survey of Israel."
+   ],
+   "confidence": "medium"
+  },
+  "mearat-sedom": {
+   "name_en": "Mearat Sedom Member",
+   "name_he": "פרט מערת סדום",
+   "rank": "member",
+   "group": "Sedom Formation",
+   "age": "Late Miocene–Early Pliocene",
+   "age_ma": null,
+   "lithology": "Thick rock salt with thin shale interbeds.",
+   "thickness_m": null,
+   "fossils": "Practically none.",
+   "environment": "Evaporite basin (salt) with clastic/shale incursions",
+   "type_locality": "Mount Sedom",
+   "notes": "Hosts the Mearat Sedom (Sedom Cave) salt karst.",
+   "sources": [
+    "Zak, I., 1967. The geology of Mount Sedom. Ph.D. thesis, Hebrew University of Jerusalem.",
+    "GSI Geological Map of Israel 1:50,000, Sedom sheet, explanatory notes. Geological Survey of Israel."
+   ],
+   "confidence": "medium"
+  },
+  "hof": {
+   "name_en": "Hof Member",
+   "name_he": "פרט חוף",
+   "rank": "member",
+   "group": "Sedom Formation",
+   "age": "Late Miocene–Early Pliocene",
+   "age_ma": null,
+   "lithology": "Shale with rock salt interbeds.",
+   "thickness_m": null,
+   "fossils": "Practically none.",
+   "environment": "Evaporite basin (salt) with clastic/shale incursions",
+   "type_locality": "Mount Sedom",
+   "notes": null,
+   "sources": [
+    "Zak, I., 1967. The geology of Mount Sedom. Ph.D. thesis, Hebrew University of Jerusalem.",
+    "GSI Geological Map of Israel 1:50,000, Sedom sheet, explanatory notes. Geological Survey of Israel."
+   ],
+   "confidence": "medium"
+  },
+  "sedom-caprock": {
+   "name_en": "Sedom salt caprock",
+   "name_he": null,
+   "rank": "lithology",
+   "group": "Sedom Formation",
+   "age": "Quaternary (formed on Late Miocene–Pliocene salt)",
+   "age_ma": null,
+   "lithology": "Residual gypsum/anhydrite, clay and insoluble debris left by dissolution of the underlying salt, with cemented clastic material.",
+   "thickness_m": "Up to ~40 m on Mount Sedom",
+   "fossils": "None.",
+   "environment": "Dissolution residue over the rising salt diapir",
+   "type_locality": "Mount Sedom",
+   "notes": "Shown separately over the Lot, Mearat Sedom and Karbolet salt members; forms the crumbly grey-brown crust that hides the salt over much of the mountain.",
+   "sources": [
+    "Zak, I., 1967. The geology of Mount Sedom. Ph.D. thesis, Hebrew University of Jerusalem.",
+    "GSI Geological Map of Israel 1:50,000, Sedom sheet, explanatory notes. Geological Survey of Israel."
+   ],
+   "confidence": "medium"
+  },
+  "bira": {
+   "name_en": "Bira Formation",
+   "name_he": "תצורת בירה",
+   "rank": "formation",
+   "group": null,
+   "age": "Late Miocene",
+   "age_ma": [
+    11.6,
+    5.33
+   ],
+   "lithology": "Marl, chalky marl and limestone with sandy and gypsiferous intervals.",
+   "thickness_m": "Up to a few hundred m in the Jordan Valley–Lower Galilee",
+   "fossils": "Marine to brackish molluscs (oysters, small bivalves, gastropods) and foraminifera.",
+   "environment": "Marine-lagoonal ingression into the Jordan rift via the Yizre'el valley",
+   "type_locality": "Bira (Kokhav HaYarden/Belvoir area), Jordan Valley",
+   "notes": "Records the last marine ingression into the northern rift; overlain by the lacustrine Gesher Fm. and Cover Basalt.",
+   "sources": [
+    "Sneh, A., Bartov, Y., Rosensaft, M., 1998. Geological Map of Israel, 1:200,000. Geological Survey of Israel.",
+    "Hall, J.K., Krasheninnikov, V.A., Hirsch, F., Benjamini, C., Flexer, A. (eds.), 2005. Geological Framework of the Levant, Vol. II."
+   ],
+   "confidence": "medium"
+  },
+  "gesher": {
+   "name_en": "Gesher Formation",
+   "name_he": "תצורת גשר",
+   "rank": "formation",
+   "group": null,
+   "age": "Late Miocene–Early Pliocene",
+   "age_ma": [
+    7.0,
+    4.0
+   ],
+   "lithology": "Lacustrine limestone, marl and chalk with gypsum and sandy interbeds.",
+   "thickness_m": "Tens to ~100+ m in the Jordan Valley near Gesher",
+   "fossils": "Freshwater/brackish gastropods (e.g. Melanopsis) and ostracods.",
+   "environment": "Lake in the northern Jordan rift",
+   "type_locality": "Gesher, Jordan Valley",
+   "notes": "Overlies the Bira Fm.; often mapped together as 'Bira & Gesher fms.'.",
+   "sources": [
+    "Sneh, A., Bartov, Y., Rosensaft, M., 1998. Geological Map of Israel, 1:200,000. Geological Survey of Israel.",
+    "Hall, J.K., Krasheninnikov, V.A., Hirsch, F., Benjamini, C., Flexer, A. (eds.), 2005. Geological Framework of the Levant, Vol. II."
+   ],
+   "confidence": "medium"
+  },
+  "en-gev": {
+   "name_en": "En Gev Formation",
+   "name_he": "תצורת עין גב",
+   "rank": "formation",
+   "group": null,
+   "age": "Miocene",
+   "age_ma": [
+    23.03,
+    5.33
+   ],
+   "lithology": "Mostly sandstone with sandy limestone, limestone and marl.",
+   "thickness_m": null,
+   "fossils": null,
+   "environment": "Near-shore marine to fluvial",
+   "type_locality": "En Gev, eastern shore of the Sea of Galilee",
+   "notes": "Overlies the Susita Fm. on the southwestern Golan slopes; slide-prone along the lake shore.",
+   "sources": [
+    "Sneh, A., Bartov, Y., Rosensaft, M., 1998. Geological Map of Israel, 1:200,000. Geological Survey of Israel."
+   ],
+   "confidence": "low"
+  },
+  "hordos": {
+   "name_en": "Hordos Formation",
+   "name_he": "תצורת הורדוס",
+   "rank": "formation",
+   "group": null,
+   "age": "Early–Middle Miocene",
+   "age_ma": [
+    23.03,
+    11.6
+   ],
+   "lithology": "Sandstone, siltstone, clay and conglomerate (largely reworked Cretaceous–Eocene clasts and quartz sand).",
+   "thickness_m": "Together with Umm Sabune Cgl. ~230 m reported",
+   "fossils": "Rare.",
+   "environment": "Fluvial",
+   "type_locality": "Lower Galilee/Jordan Valley",
+   "notes": "Continental clastics formed before the main rift subsidence; associated with Lower Basalt flows.",
+   "sources": [
+    "Sneh, A., Bartov, Y., Rosensaft, M., 1998. Geological Map of Israel, 1:200,000. Geological Survey of Israel.",
+    "Hall, J.K., Krasheninnikov, V.A., Hirsch, F., Benjamini, C., Flexer, A. (eds.), 2005. Geological Framework of the Levant, Vol. II."
+   ],
+   "confidence": "low"
+  },
+  "umm-sabune": {
+   "name_en": "Umm Sabune Conglomerate",
+   "name_he": "קונגלומרט אום סבונה",
+   "rank": "formation",
+   "group": null,
+   "age": "Miocene",
+   "age_ma": [
+    23.03,
+    5.33
+   ],
+   "lithology": "Conglomerate of carbonate and chert pebbles with sandstone lenses.",
+   "thickness_m": null,
+   "fossils": "Rare.",
+   "environment": "Fluvial/alluvial",
+   "type_locality": "Lower Galilee",
+   "notes": "Coarse lateral/upper equivalent of the Hordos Fm.; mapped jointly with it.",
+   "sources": [
+    "Sneh, A., Bartov, Y., Rosensaft, M., 1998. Geological Map of Israel, 1:200,000. Geological Survey of Israel."
+   ],
+   "confidence": "low"
+  },
+  "kefar-giladi": {
+   "name_en": "Kefar Giladi Formation",
+   "name_he": "תצורת כפר גלעדי",
+   "rank": "formation",
+   "group": null,
+   "age": "Miocene",
+   "age_ma": [
+    23.03,
+    5.33
+   ],
+   "lithology": "Conglomerate with sandstone, marl and lacustrine limestone.",
+   "thickness_m": null,
+   "fossils": "Rare; freshwater molluscs possible in lacustrine beds.",
+   "environment": "Alluvial and lacustrine margin of the Hula basin",
+   "type_locality": "Kefar Giladi, Naftali escarpment, Upper Galilee",
+   "notes": null,
+   "sources": [
+    "Sneh, A., Bartov, Y., Rosensaft, M., 1998. Geological Map of Israel, 1:200,000. Geological Survey of Israel."
+   ],
+   "confidence": "low"
+  },
+  "susita": {
+   "name_en": "Susita Formation",
+   "name_he": "תצורת סוסיתא",
+   "rank": "formation",
+   "group": null,
+   "age": "Oligocene",
+   "age_ma": [
+    33.9,
+    23.03
+   ],
+   "lithology": "Limestone, marl and sandy dolomite.",
+   "thickness_m": null,
+   "fossils": null,
+   "environment": "Shallow marine ingression into the southern Golan",
+   "type_locality": "Susita (Hippos), above En Gev, southwestern Golan",
+   "notes": "With the Fiq Fm. records the Oligocene marine ingression on the southern Golan margins.",
+   "sources": [
+    "Sneh, A., Bartov, Y., Rosensaft, M., 1998. Geological Map of Israel, 1:200,000. Geological Survey of Israel."
+   ],
+   "confidence": "low"
+  },
+  "fiq": {
+   "name_en": "Fiq Formation",
+   "name_he": "תצורת פיק",
+   "rank": "formation",
+   "group": null,
+   "age": "Oligocene",
+   "age_ma": [
+    33.9,
+    23.03
+   ],
+   "lithology": "Mainly carbonate: chalk, marl and limestone.",
+   "thickness_m": null,
+   "fossils": null,
+   "environment": "Shallow to moderately deep marine",
+   "type_locality": "Fiq (Afik), southern Golan Heights",
+   "notes": "Exposed only in the deep wadis draining the southern Golan toward the Sea of Galilee and Yarmouk.",
+   "sources": [
+    "Sneh, A., Bartov, Y., Rosensaft, M., 1998. Geological Map of Israel, 1:200,000. Geological Survey of Israel."
+   ],
+   "confidence": "low"
+  },
+  "erk-el-ahmar": {
+   "name_en": "Erk el Ahmar Formation",
+   "name_he": "תצורת ערק אל אחמר",
+   "rank": "formation",
+   "group": null,
+   "age": "Late Pliocene–Early Pleistocene",
+   "age_ma": [
+    3.0,
+    1.7
+   ],
+   "lithology": "Lacustrine and fluvial marl, silt, sand and conglomerate, partly reddish.",
+   "thickness_m": "Up to ~100 m",
+   "fossils": "Freshwater molluscs (e.g. Melanopsis, Theodoxus, unionid bivalves); rare vertebrate bones.",
+   "environment": "Lake margin, delta and river in the central Jordan Valley",
+   "type_locality": "Erk el Ahmar, south of the Sea of Galilee (near Ubeidiya)",
+   "notes": "Underlies the Ubeidiya Fm.; claimed very early stone-tool finds made it a debated site in human-dispersal studies.",
+   "sources": [
+    "Sneh, A., Bartov, Y., Rosensaft, M., 1998. Geological Map of Israel, 1:200,000. Geological Survey of Israel.",
+    "Hall, J.K., Krasheninnikov, V.A., Hirsch, F., Benjamini, C., Flexer, A. (eds.), 2005. Geological Framework of the Levant, Vol. II."
+   ],
+   "confidence": "medium"
+  },
+  "mahanayim": {
+   "name_en": "Mahanayim Marl",
+   "name_he": "חוואר מחניים",
+   "rank": "formation",
+   "group": null,
+   "age": "Pliocene",
+   "age_ma": null,
+   "lithology": "Lacustrine marl and chalky marl.",
+   "thickness_m": null,
+   "fossils": "Freshwater molluscs and ostracods likely; not verified.",
+   "environment": "Lake in the Hula–Rosh Pinna basin",
+   "type_locality": "Mahanayim, eastern Upper Galilee",
+   "notes": null,
+   "sources": [
+    "Sneh, A., Bartov, Y., Rosensaft, M., 1998. Geological Map of Israel, 1:200,000. Geological Survey of Israel."
+   ],
+   "confidence": "low"
+  },
+  "huqoq": {
+   "name_en": "Huqoq Formation",
+   "name_he": "תצורת חקוק",
+   "rank": "formation",
+   "group": null,
+   "age": "Neogene",
+   "age_ma": null,
+   "lithology": null,
+   "thickness_m": null,
+   "fossils": null,
+   "environment": null,
+   "type_locality": "Huqoq, northwest of the Sea of Galilee",
+   "notes": null,
+   "sources": [
+    "Sneh, A., Bartov, Y., Rosensaft, M., 1998. Geological Map of Israel, 1:200,000. Geological Survey of Israel."
+   ],
+   "confidence": "low"
+  },
+  "mishmar-hayarden": {
+   "name_en": "Mishmar HaYarden Formation",
+   "name_he": "תצורת משמר הירדן",
+   "rank": "formation",
+   "group": null,
+   "age": "Pleistocene",
+   "age_ma": null,
+   "lithology": "Fluvial and lacustrine conglomerate, sand and marl with basalt-derived clasts.",
+   "thickness_m": null,
+   "fossils": null,
+   "environment": "Fluvial–lacustrine, Hula–Korazim region",
+   "type_locality": "Mishmar HaYarden, Jordan River north of the Sea of Galilee",
+   "notes": "Shown with the Pliocene–Pleistocene Jordan Valley units on the 1:200,000 map.",
+   "sources": [
+    "Sneh, A., Bartov, Y., Rosensaft, M., 1998. Geological Map of Israel, 1:200,000. Geological Survey of Israel."
+   ],
+   "confidence": "low"
+  },
+  "samra": {
+   "name_en": "Samra Formation",
+   "name_he": "תצורת סמרה",
+   "rank": "formation",
+   "group": "Dead Sea Group",
+   "age": "Pleistocene (mapped as Pliocene–Pleistocene)",
+   "age_ma": null,
+   "lithology": "Lacustrine marl, laminated aragonite and detrital layers, sand and gypsum, grading to fluvial gravel and sand at basin margins.",
+   "thickness_m": "Tens of metres in outcrop along the Dead Sea and Jordan valleys",
+   "fossils": "Freshwater/brackish molluscs (Melanopsis) in marginal facies; ostracods.",
+   "environment": "Pleistocene lakes (Lake Samra) and marginal fans in the Dead Sea–Jordan rift",
+   "type_locality": "Samra, Jordan Valley",
+   "notes": "Underlies the Lisan Fm.; looks similar to it (pale laminated marls) but is older and often more conglomeratic.",
+   "sources": [
+    "Sneh, A., Bartov, Y., Rosensaft, M., 1998. Geological Map of Israel, 1:200,000. Geological Survey of Israel.",
+    "Hall, J.K., Krasheninnikov, V.A., Hirsch, F., Benjamini, C., Flexer, A. (eds.), 2005. Geological Framework of the Levant, Vol. II."
+   ],
+   "confidence": "medium"
+  },
+  "elot": {
+   "name_en": "Elot Formation",
+   "name_he": "תצורת אילות",
+   "rank": "formation",
+   "group": null,
+   "age": "Neogene",
+   "age_ma": null,
+   "lithology": "Alluvial-fan conglomerate (likely crystalline-basement clasts in the Elat region); not verified.",
+   "thickness_m": null,
+   "fossils": "Unfossiliferous.",
+   "environment": "Alluvial fans at the southern end of the Arava",
+   "type_locality": "Elat (Elot) region",
+   "notes": null,
+   "sources": [
+    "Sneh, A., Bartov, Y., Rosensaft, M., 1998. Geological Map of Israel, 1:200,000. Geological Survey of Israel.",
+    "GSI Geological Map of Israel 1:50,000, Elat sheet, explanatory notes. Geological Survey of Israel."
+   ],
+   "confidence": "low"
+  },
+  "neogene-conglomerate": {
+   "name_en": "Neogene conglomerate (undivided)",
+   "name_he": "קונגלומרט נאוגני",
+   "rank": "formation",
+   "group": null,
+   "age": "Neogene",
+   "age_ma": [
+    23.03,
+    2.58
+   ],
+   "lithology": "Conglomerate of rounded carbonate and chert pebbles and cobbles in a sandy to calcareous matrix; commonly calcrete-cemented.",
+   "thickness_m": null,
+   "fossils": "Rare to none.",
+   "environment": "Fluvial and alluvial-fan deposits",
+   "type_locality": null,
+   "notes": "Generic map unit for Neogene fluvial/fan conglomerates whose formation is not specified.",
+   "sources": [
+    "Sneh, A., Bartov, Y., Rosensaft, M., 1998. Geological Map of Israel, 1:200,000. Geological Survey of Israel."
+   ],
+   "confidence": "low"
+  },
+  "neogene-quaternary-conglomerate": {
+   "name_en": "Neogene–Quaternary conglomerate units (undivided)",
+   "name_he": "יחידות קונגלומרט נאוגן-רביעון",
+   "rank": "formation",
+   "group": null,
+   "age": "Neogene–Quaternary",
+   "age_ma": null,
+   "lithology": "Conglomerate of rounded carbonate and chert pebbles and cobbles in a sandy to calcareous matrix; commonly calcrete-cemented.",
+   "thickness_m": null,
+   "fossils": "Rare to none.",
+   "environment": "Fluvial and alluvial-fan deposits",
+   "type_locality": null,
+   "notes": "Generic map unit; includes the many local conglomerates (Bet Nir, Yatir, Ahuzam, Giv'at Oz, Ravid...) where not separated.",
+   "sources": [
+    "Sneh, A., Bartov, Y., Rosensaft, M., 1998. Geological Map of Israel, 1:200,000. Geological Survey of Israel."
+   ],
+   "confidence": "low"
+  },
+  "bet-nir": {
+   "name_en": "Bet Nir Conglomerate",
+   "name_he": "קונגלומרט בית ניר",
+   "rank": "formation",
+   "group": null,
+   "age": "Neogene",
+   "age_ma": null,
+   "lithology": "Conglomerate of rounded carbonate and chert pebbles and cobbles in a sandy to calcareous matrix; commonly calcrete-cemented.",
+   "thickness_m": null,
+   "fossils": "Rare to none.",
+   "environment": "Fluvial and alluvial-fan deposits",
+   "type_locality": "Bet Nir, southern Shefela",
+   "notes": "Fluvial conglomerate draining the Judean Hills toward the Mediterranean.",
+   "sources": [
+    "Sneh, A., Bartov, Y., Rosensaft, M., 1998. Geological Map of Israel, 1:200,000. Geological Survey of Israel."
+   ],
+   "confidence": "low"
+  },
+  "yatir": {
+   "name_en": "Yatir Conglomerate",
+   "name_he": "קונגלומרט יתיר",
+   "rank": "formation",
+   "group": null,
+   "age": "Neogene",
+   "age_ma": null,
+   "lithology": "Conglomerate of rounded carbonate and chert pebbles and cobbles in a sandy to calcareous matrix; commonly calcrete-cemented.",
+   "thickness_m": null,
+   "fossils": "Rare to none.",
+   "environment": "Fluvial and alluvial-fan deposits",
+   "type_locality": "Yatir, southern Hebron Hills",
+   "notes": null,
+   "sources": [
+    "Sneh, A., Bartov, Y., Rosensaft, M., 1998. Geological Map of Israel, 1:200,000. Geological Survey of Israel."
+   ],
+   "confidence": "low"
+  },
+  "raham": {
+   "name_en": "Raham Conglomerate",
+   "name_he": "קונגלומרט רחם",
+   "rank": "formation",
+   "group": null,
+   "age": "Neogene",
+   "age_ma": null,
+   "lithology": "Conglomerate of rounded carbonate and chert pebbles and cobbles in a sandy to calcareous matrix; commonly calcrete-cemented.",
+   "thickness_m": null,
+   "fossils": "Rare to none.",
+   "environment": "Fluvial and alluvial-fan deposits",
+   "type_locality": null,
+   "notes": null,
+   "sources": [
+    "Sneh, A., Bartov, Y., Rosensaft, M., 1998. Geological Map of Israel, 1:200,000. Geological Survey of Israel."
+   ],
+   "confidence": "low"
+  },
+  "indur": {
+   "name_en": "Indur Conglomerate",
+   "name_he": "קונגלומרט אנדור",
+   "rank": "formation",
+   "group": null,
+   "age": "Miocene",
+   "age_ma": null,
+   "lithology": "Conglomerate of rounded carbonate and chert pebbles and cobbles in a sandy to calcareous matrix; commonly calcrete-cemented.",
+   "thickness_m": null,
+   "fossils": "Rare to none.",
+   "environment": "Fluvial and alluvial-fan deposits",
+   "type_locality": "Indur (En Dor), Lower Galilee",
+   "notes": null,
+   "sources": [
+    "Sneh, A., Bartov, Y., Rosensaft, M., 1998. Geological Map of Israel, 1:200,000. Geological Survey of Israel."
+   ],
+   "confidence": "low"
+  },
+  "heimar": {
+   "name_en": "Heimar Conglomerate",
+   "name_he": "קונגלומרט חימר",
+   "rank": "formation",
+   "group": null,
+   "age": "Neogene",
+   "age_ma": null,
+   "lithology": "Conglomerate of rounded carbonate and chert pebbles and cobbles in a sandy to calcareous matrix; commonly calcrete-cemented.",
+   "thickness_m": null,
+   "fossils": "Rare to none.",
+   "environment": "Fluvial and alluvial-fan deposits",
+   "type_locality": null,
+   "notes": null,
+   "sources": [
+    "Sneh, A., Bartov, Y., Rosensaft, M., 1998. Geological Map of Israel, 1:200,000. Geological Survey of Israel."
+   ],
+   "confidence": "low"
+  },
+  "egel": {
+   "name_en": "Egel Conglomerate",
+   "name_he": "קונגלומרט עגל",
+   "rank": "formation",
+   "group": null,
+   "age": "Pliocene",
+   "age_ma": null,
+   "lithology": "Conglomerate of rounded carbonate and chert pebbles and cobbles in a sandy to calcareous matrix; commonly calcrete-cemented.",
+   "thickness_m": null,
+   "fossils": "Rare to none.",
+   "environment": "Fluvial and alluvial-fan deposits",
+   "type_locality": null,
+   "notes": null,
+   "sources": [
+    "Sneh, A., Bartov, Y., Rosensaft, M., 1998. Geological Map of Israel, 1:200,000. Geological Survey of Israel."
+   ],
+   "confidence": "low"
+  },
+  "ahuzam": {
+   "name_en": "Ahuzam Conglomerate",
+   "name_he": "קונגלומרט אחוזם",
+   "rank": "formation",
+   "group": null,
+   "age": "Late Pliocene–Early Pleistocene",
+   "age_ma": null,
+   "lithology": "Conglomerate of rounded carbonate and chert pebbles and cobbles in a sandy to calcareous matrix; commonly calcrete-cemented.",
+   "thickness_m": null,
+   "fossils": "Rare to none.",
+   "environment": "Fluvial and alluvial-fan deposits",
+   "type_locality": "Ahuzam, southern Shefela",
+   "notes": "Continental equivalent of the marine Pleshet Fm., with which it interfingers westward.",
+   "sources": [
+    "Sneh, A., Bartov, Y., Rosensaft, M., 1998. Geological Map of Israel, 1:200,000. Geological Survey of Israel."
+   ],
+   "confidence": "medium"
+  },
+  "givat-oz": {
+   "name_en": "Giv'at Oz Conglomerate",
+   "name_he": "קונגלומרט גבעת עוז",
+   "rank": "formation",
+   "group": null,
+   "age": "Neogene–Quaternary",
+   "age_ma": null,
+   "lithology": "Conglomerate of rounded carbonate and chert pebbles and cobbles in a sandy to calcareous matrix; commonly calcrete-cemented.",
+   "thickness_m": null,
+   "fossils": "Rare to none.",
+   "environment": "Fluvial and alluvial-fan deposits",
+   "type_locality": "Giv'at Oz, southwestern Yizre'el Valley",
+   "notes": null,
+   "sources": [
+    "Sneh, A., Bartov, Y., Rosensaft, M., 1998. Geological Map of Israel, 1:200,000. Geological Survey of Israel."
+   ],
+   "confidence": "low"
+  },
+  "ravid": {
+   "name_en": "Ravid Conglomerate",
+   "name_he": "קונגלומרט רביד",
+   "rank": "formation",
+   "group": null,
+   "age": "Neogene–Quaternary",
+   "age_ma": null,
+   "lithology": "Conglomerate of rounded carbonate and chert pebbles and cobbles in a sandy to calcareous matrix; commonly calcrete-cemented.",
+   "thickness_m": null,
+   "fossils": "Rare to none.",
+   "environment": "Fluvial and alluvial-fan deposits",
+   "type_locality": "Har Ravid, west of the Sea of Galilee",
+   "notes": null,
+   "sources": [
+    "Sneh, A., Bartov, Y., Rosensaft, M., 1998. Geological Map of Israel, 1:200,000. Geological Survey of Israel."
+   ],
+   "confidence": "low"
+  },
+  "en-feshha": {
+   "name_en": "En Feshha Conglomerate",
+   "name_he": "קונגלומרט עין פשחה",
+   "rank": "formation",
+   "group": null,
+   "age": "Neogene–Quaternary",
+   "age_ma": null,
+   "lithology": "Coarse alluvial-fan conglomerate and breccia of Judea Group carbonate clasts.",
+   "thickness_m": null,
+   "fossils": "Rare to none.",
+   "environment": "Fluvial and alluvial-fan deposits",
+   "type_locality": "En Feshha (Enot Zukim), northwest Dead Sea",
+   "notes": "Fan deposits shed from the western Dead Sea fault escarpment.",
+   "sources": [
+    "Sneh, A., Bartov, Y., Rosensaft, M., 1998. Geological Map of Israel, 1:200,000. Geological Survey of Israel."
+   ],
+   "confidence": "low"
+  },
+  "ar-risha": {
+   "name_en": "Ar Risha Gravel (Jordan)",
+   "name_he": "חלוקי א-רישא (ירדן)",
+   "rank": "formation",
+   "group": null,
+   "age": "Neogene",
+   "age_ma": null,
+   "lithology": "Fluvial gravel.",
+   "thickness_m": null,
+   "fossils": "Rare to none.",
+   "environment": "Fluvial and alluvial-fan deposits",
+   "type_locality": "Ar Risha, Jordan",
+   "notes": "Unit mapped east of the border on the 1:200,000 map; not studied in Israel.",
+   "sources": [
+    "Sneh, A., Bartov, Y., Rosensaft, M., 1998. Geological Map of Israel, 1:200,000. Geological Survey of Israel."
+   ],
+   "confidence": "low"
+  }
+ },
+ "map50k": {
+  "247": [
+   "egel"
+  ],
+  "156": [
+   "mahanayim"
+  ],
+  "415": [
+   "erk-el-ahmar"
+  ],
+  "272": [
+   "hof",
+   "sedom"
+  ],
+  "275": [
+   "sedom-caprock",
+   "mearat-sedom"
+  ],
+  "271": [
+   "mearat-sedom",
+   "sedom"
+  ],
+  "270": [
+   "benot-lot",
+   "sedom"
+  ],
+  "274": [
+   "sedom-caprock",
+   "lot"
+  ],
+  "269": [
+   "lot",
+   "sedom"
+  ],
+  "273": [
+   "sedom-caprock",
+   "karbolet"
+  ],
+  "268": [
+   "karbolet",
+   "sedom"
+  ],
+  "31": [
+   "samra"
+  ],
+  "132": [
+   "en-feshha"
+  ],
+  "266": [
+   "ravid"
+  ],
+  "47": [
+   "pleshet",
+   "ahuzam"
+  ],
+  "201": [
+   "ahuzam"
+  ],
+  "264": [
+   "yafo"
+  ],
+  "267": [
+   "bira",
+   "gesher"
+  ],
+  "162": [
+   "gesher"
+  ],
+  "143": [
+   "bira"
+  ],
+  "181": [
+   "givat-oz"
+  ],
+  "485": [
+   "elot"
+  ],
+  "288": [
+   "heimar"
+  ],
+  "421": [
+   "arava",
+   "zehiha"
+  ],
+  "341": [
+   "arava"
+  ],
+  "94": [
+   "arava"
+  ],
+  "306": [
+   "mazar"
+  ],
+  "95": [
+   "arava"
+  ],
+  "346": [
+   "arava"
+  ],
+  "78": [
+   "arava"
+  ],
+  "87": [
+   "neogene-conglomerate"
+  ],
+  "46": [
+   "neogene-quaternary-conglomerate"
+  ],
+  "28": [
+   "pleshet"
+  ],
+  "333": [
+   "yatir"
+  ],
+  "10": [
+   "bet-nir"
+  ],
+  "69": [
+   "patish"
+  ],
+  "12": [
+   "ziqlag"
+  ],
+  "221": [
+   "kefar-giladi"
+  ],
+  "238": [
+   "huqoq"
+  ],
+  "178": [
+   "hordos",
+   "umm-sabune"
+  ],
+  "145": [
+   "umm-sabune"
+  ],
+  "146": [
+   "hordos"
+  ],
+  "163": [
+   "en-gev"
+  ],
+  "307": [
+   "hazeva"
+  ],
+  "67": [
+   "hazeva"
+  ],
+  "312": [
+   "hazeva"
+  ],
+  "313": [
+   "hazeva"
+  ],
+  "319": [
+   "hazeva"
+  ],
+  "318": [
+   "hazeva"
+  ],
+  "169": [
+   "hazeva"
+  ],
+  "117": [
+   "raham"
+  ],
+  "374": [
+   "hazeva"
+  ],
+  "164": [
+   "susita"
+  ],
+  "205": [
+   "indur"
+  ],
+  "165": [
+   "fiq"
+  ],
+  "263": [
+   "lakhish"
+  ],
+  "186": [
+   "landslide",
+   "ziqlag"
+  ]
+ },
+ "map200k": {
+  "1010": [
+   "gadot",
+   "mishmar-hayarden",
+   "erk-el-ahmar",
+   "ubeidiya"
+  ],
+  "1012": [
+   "neogene-quaternary-conglomerate"
+  ],
+  "1013": [
+   "bira",
+   "gesher",
+   "kurdani",
+   "pleshet",
+   "mazar"
+  ],
+  "1014": [
+   "hazeva",
+   "hordos",
+   "umm-sabune",
+   "kefar-giladi"
+  ],
+  "1015": [
+   "ziqlag"
+  ],
+  "1024": [
+   "lakhish"
+  ],
+  "1055": [
+   "yafo"
+  ],
+  "1075": [
+   "sedom",
+   "amora"
+  ],
+  "1080": [
+   "samra"
+  ],
+  "1085": [
+   "zehiha"
+  ],
+  "1156": [
+   "ar-risha"
+  ]
+ }
+}

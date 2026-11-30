@@ -1,0 +1,930 @@
+{
+ "formations": {
+  "judea-group": {
+   "name_en": "Judea Group",
+   "name_he": "חבורת יהודה",
+   "rank": "group",
+   "group": null,
+   "age": "Late Albian–Turonian",
+   "age_ma": [
+    105,
+    89.8
+   ],
+   "lithology": "Thick succession of shallow-marine carbonates: limestone, dolostone, chalky limestone and marl, with chert in places.",
+   "thickness_m": "~700 m in Galilee, ~900 m in the Judean Hills, up to ~1,000 m in Samaria; thinner in the southern Negev",
+   "fossils": "Rudists, oysters, gastropods, echinoids and ammonites in limestone and marl units; scarce in dolomitized intervals.",
+   "environment": "Shallow carbonate platform and ramp on the southern Tethys margin",
+   "type_locality": "Judean Hills",
+   "notes": "Builds the hill country of Judea, Samaria, Carmel and Galilee; karstic and the country's main mountain aquifer (Yarqon–Taninim). Source of 'Jerusalem stone'. Mapped as undivided or 'dolomitized' where formations are not separated.",
+   "sources": [
+    "Sneh, A., Bartov, Y., Rosensaft, M., 1998. Geological Map of Israel, 1:200,000. Geological Survey of Israel.",
+    "Hall, J.K., Krasheninnikov, V.A., Hirsch, F., Benjamini, C., Flexer, A. (eds.), 2005. Geological Framework of the Levant, Vol. II."
+   ],
+   "confidence": "high"
+  },
+  "bet-meir": {
+   "name_en": "Bet Meir Formation",
+   "name_he": "תצורת בית מאיר",
+   "rank": "formation",
+   "group": "Judea Group",
+   "age": "Early Cenomanian",
+   "age_ma": [
+    100.5,
+    97
+   ],
+   "lithology": "Thin-bedded yellowish dolostone alternating with marl and some chalky limestone.",
+   "thickness_m": "Roughly 50–90 m in the Judean Hills (approximate)",
+   "fossils": "Moderately fossiliferous in marly beds (bivalves, gastropods, echinoids); benthic foraminifera.",
+   "environment": "Shallow carbonate platform",
+   "type_locality": "Named after Moshav Bet Meir, Judean Hills",
+   "notes": "Soft-hard alternation weathers into stepped slopes well suited to agricultural terraces. Lies below the Moza marl.",
+   "sources": [
+    "Sneh, A., Bartov, Y., Rosensaft, M., 1998. Geological Map of Israel, 1:200,000. Geological Survey of Israel.",
+    "Hall, J.K., Krasheninnikov, V.A., Hirsch, F., Benjamini, C., Flexer, A. (eds.), 2005. Geological Framework of the Levant, Vol. II."
+   ],
+   "confidence": "medium"
+  },
+  "moza": {
+   "name_en": "Moza Formation",
+   "name_he": "תצורת מוצא",
+   "rank": "formation",
+   "group": "Judea Group",
+   "age": "Early to early Middle Cenomanian",
+   "age_ma": [
+    100.5,
+    96
+   ],
+   "lithology": "Yellowish to greenish marl and marly limestone; thin.",
+   "thickness_m": "~10–25 m in the Judean Hills (approximate)",
+   "fossils": "Rich in fossils: oysters, other bivalves, echinoids and gastropods; calcareous nannofossils (zones UC1–UC2).",
+   "environment": "Shallow marine shelf, low-energy",
+   "type_locality": "Named after Moza (Motza), west of Jerusalem",
+   "notes": "Water-retaining marl that perches the upper aquifer; feeds many small springs around Jerusalem. Forms a soft notch between dolomite ledges.",
+   "sources": [
+    "Sneh, A., Bartov, Y., Rosensaft, M., 1998. Geological Map of Israel, 1:200,000. Geological Survey of Israel.",
+    "Hall, J.K., Krasheninnikov, V.A., Hirsch, F., Benjamini, C., Flexer, A. (eds.), 2005. Geological Framework of the Levant, Vol. II."
+   ],
+   "confidence": "medium"
+  },
+  "amminadav": {
+   "name_en": "Amminadav Formation",
+   "name_he": "תצורת עמינדב",
+   "rank": "formation",
+   "group": "Judea Group",
+   "age": "Middle Cenomanian",
+   "age_ma": [
+    97,
+    95
+   ],
+   "lithology": "Hard, grey, massive to thick-bedded dolostone, often karstic.",
+   "thickness_m": "Roughly 60–100 m in the Judean Hills (approximate)",
+   "fossils": "Rare; dolomitization destroyed most fossils. Occasional rudist and gastropod molds.",
+   "environment": "Shallow carbonate platform",
+   "type_locality": "Named after Moshav Amminadav, Judean Hills",
+   "notes": "Forms rocky slopes and cliffs, e.g. Mount Castel and Mount Zuba; part of the upper mountain aquifer.",
+   "sources": [
+    "Sneh, A., Bartov, Y., Rosensaft, M., 1998. Geological Map of Israel, 1:200,000. Geological Survey of Israel.",
+    "Hall, J.K., Krasheninnikov, V.A., Hirsch, F., Benjamini, C., Flexer, A. (eds.), 2005. Geological Framework of the Levant, Vol. II."
+   ],
+   "confidence": "medium"
+  },
+  "kefar-shaul": {
+   "name_en": "Kefar Sha'ul Formation",
+   "name_he": "תצורת כפר שאול",
+   "rank": "formation",
+   "group": "Judea Group",
+   "age": "Late Cenomanian",
+   "age_ma": [
+    95,
+    93.9
+   ],
+   "lithology": "Thin-bedded, fine-grained chalky limestone, soft to medium-hard.",
+   "thickness_m": "Roughly 20–40 m in the Judean Hills (approximate)",
+   "fossils": "Calcareous nannofossils (Late Cenomanian, UC3–UC5); macrofossils scarce.",
+   "environment": "Shallow to moderately deep shelf",
+   "type_locality": "Named after Kefar Sha'ul (Giv'at Sha'ul), west Jerusalem",
+   "notes": "Platy beds quarried for flagstones and tiles; forms a soft band between the Amminadav and Weradim dolomites.",
+   "sources": [
+    "Sneh, A., Bartov, Y., Rosensaft, M., 1998. Geological Map of Israel, 1:200,000. Geological Survey of Israel.",
+    "Hall, J.K., Krasheninnikov, V.A., Hirsch, F., Benjamini, C., Flexer, A. (eds.), 2005. Geological Framework of the Levant, Vol. II."
+   ],
+   "confidence": "medium"
+  },
+  "weradim": {
+   "name_en": "Weradim Formation",
+   "name_he": "תצורת ורדים",
+   "rank": "formation",
+   "group": "Judea Group",
+   "age": "Late Cenomanian",
+   "age_ma": [
+    95,
+    93.9
+   ],
+   "lithology": "Hard, coarsely crystalline, massive grey dolostone, strongly karstic.",
+   "thickness_m": "~60–90 m in Judea and Samaria",
+   "fossils": "Rare; dolomitization destroyed most fossils.",
+   "environment": "Shallow carbonate platform (tidal flat to lagoon)",
+   "type_locality": "Giv'at HaWeradim, Jerusalem",
+   "notes": "Forms rugged grey rocky terrain and cliffs with caves (e.g. Soreq Cave). Some GSI sheets split it into 'Mizi Ahmar' and 'Mizi Yahudi' facies, traditional building-stone names. Key unit of the mountain aquifer.",
+   "sources": [
+    "Sneh, A., Bartov, Y., Rosensaft, M., 1998. Geological Map of Israel, 1:200,000. Geological Survey of Israel.",
+    "Hall, J.K., Krasheninnikov, V.A., Hirsch, F., Benjamini, C., Flexer, A. (eds.), 2005. Geological Framework of the Levant, Vol. II."
+   ],
+   "confidence": "medium"
+  },
+  "bina": {
+   "name_en": "Bina Formation",
+   "name_he": "תצורת בינה",
+   "rank": "formation",
+   "group": "Judea Group",
+   "age": "Latest Cenomanian–Turonian",
+   "age_ma": [
+    94,
+    89.8
+   ],
+   "lithology": "White to pinkish, well-bedded to massive limestone, fine- to coarse-crystalline; dolomitized in places; chalky in the upper part locally.",
+   "thickness_m": "~40–120 m in Judea and Samaria; ~100 m in Galilee",
+   "fossils": "Rudists, nerineid gastropods and shell debris; ammonites occur locally.",
+   "environment": "Shallow carbonate platform",
+   "type_locality": "Named after the village of Bi'na (Bi'ina), Lower Galilee",
+   "notes": "Main source of Jerusalem 'Meleke' building stone; strongly karstic. Mapped members include lower and upper members, the Sumaq Mbr. and the rudist-rich Muhraqa Mbr. on Mt. Carmel, plus limestone and dolostone facies.",
+   "sources": [
+    "Sneh, A., Bartov, Y., Rosensaft, M., 1998. Geological Map of Israel, 1:200,000. Geological Survey of Israel.",
+    "Hall, J.K., Krasheninnikov, V.A., Hirsch, F., Benjamini, C., Flexer, A. (eds.), 2005. Geological Framework of the Levant, Vol. II."
+   ],
+   "confidence": "medium"
+  },
+  "hazera": {
+   "name_en": "Hazera Formation",
+   "name_he": "תצורת חצרה",
+   "rank": "formation",
+   "group": "Judea Group",
+   "age": "Late Albian–Cenomanian",
+   "age_ma": [
+    105,
+    93.9
+   ],
+   "lithology": "Limestone, dolostone, chalky limestone and marl; undivided Negev Cenomanian carbonates.",
+   "thickness_m": "Roughly 200–400 m in the northern/central Negev (approximate)",
+   "fossils": "Oysters, echinoids, gastropods, rudists and ammonites in its limestone and marl parts.",
+   "environment": "Shallow carbonate platform",
+   "type_locality": "Named after the Hazera area (Har Hazera), northern Negev",
+   "notes": "Mapped where the Negev Cenomanian is not subdivided; in detailed work it is split into Hevyon, En Yorqe'am, Zafit, Avnon and Tamar units (often treated as its members).",
+   "sources": [
+    "Sneh, A., Bartov, Y., Rosensaft, M., 1998. Geological Map of Israel, 1:200,000. Geological Survey of Israel.",
+    "Hall, J.K., Krasheninnikov, V.A., Hirsch, F., Benjamini, C., Flexer, A. (eds.), 2005. Geological Framework of the Levant, Vol. II."
+   ],
+   "confidence": "medium"
+  },
+  "en-yorqeam": {
+   "name_en": "En Yorqe'am Formation",
+   "name_he": "תצורת עין ירקעם",
+   "rank": "formation",
+   "group": "Judea Group",
+   "age": "Early to Middle Cenomanian",
+   "age_ma": [
+    100.5,
+    95
+   ],
+   "lithology": "Soft, fine-grained white to yellow limestone and chalky limestone interbedded with marl.",
+   "thickness_m": "~50–80 m in the Negev",
+   "fossils": "Oysters (e.g. Exogyra/Ceratostreon), echinoids and gastropods common; ammonites occur.",
+   "environment": "Shallow marine shelf",
+   "type_locality": "En Yorqe'am spring, northern Negev",
+   "notes": "Soft slope-former between harder ledges; mapped in some sheets as subunits (a) and (b).",
+   "sources": [
+    "Sneh, A., Bartov, Y., Rosensaft, M., 1998. Geological Map of Israel, 1:200,000. Geological Survey of Israel.",
+    "Hall, J.K., Krasheninnikov, V.A., Hirsch, F., Benjamini, C., Flexer, A. (eds.), 2005. Geological Framework of the Levant, Vol. II."
+   ],
+   "confidence": "medium"
+  },
+  "zafit": {
+   "name_en": "Zafit Formation",
+   "name_he": "תצורת צפית",
+   "rank": "formation",
+   "group": "Judea Group",
+   "age": "Middle–Late Cenomanian",
+   "age_ma": [
+    97,
+    94.5
+   ],
+   "lithology": "Lower part massive coarse dolostone; upper part well-bedded fine dolostone.",
+   "thickness_m": "~40–50 m in the Negev",
+   "fossils": "Rare; dolomitized.",
+   "environment": "Shallow carbonate platform",
+   "type_locality": null,
+   "notes": "Forms a prominent dolomite cliff in Negev anticlines. In the Eilat area mapped together with a Yotvata Mbr.",
+   "sources": [
+    "Sneh, A., Bartov, Y., Rosensaft, M., 1998. Geological Map of Israel, 1:200,000. Geological Survey of Israel.",
+    "Hall, J.K., Krasheninnikov, V.A., Hirsch, F., Benjamini, C., Flexer, A. (eds.), 2005. Geological Framework of the Levant, Vol. II."
+   ],
+   "confidence": "medium"
+  },
+  "avnon": {
+   "name_en": "Avnon Formation",
+   "name_he": "תצורת אבנון",
+   "rank": "formation",
+   "group": "Judea Group",
+   "age": "Late Cenomanian",
+   "age_ma": [
+    95,
+    94
+   ],
+   "lithology": "Soft chalky limestone, limestone, marl and dolostone in three units; dolomitized in places.",
+   "thickness_m": "~60–100 m in the Negev",
+   "fossils": "Among the most fossiliferous Negev units: oysters, echinoids, gastropods, rudists and ammonites (Neolobites).",
+   "environment": "Shallow carbonate shelf to lagoon",
+   "type_locality": null,
+   "notes": "Good fossil-hunting unit on Negev slopes; dolomitized facies mapped separately.",
+   "sources": [
+    "Sneh, A., Bartov, Y., Rosensaft, M., 1998. Geological Map of Israel, 1:200,000. Geological Survey of Israel.",
+    "Hall, J.K., Krasheninnikov, V.A., Hirsch, F., Benjamini, C., Flexer, A. (eds.), 2005. Geological Framework of the Levant, Vol. II."
+   ],
+   "confidence": "medium"
+  },
+  "tamar": {
+   "name_en": "Tamar Formation",
+   "name_he": "תצורת תמר",
+   "rank": "formation",
+   "group": "Judea Group",
+   "age": "Late Cenomanian",
+   "age_ma": [
+    94.5,
+    93.9
+   ],
+   "lithology": "Grey to yellow, hard, massive dolostone and limestone.",
+   "thickness_m": "~50–80 m in the Negev",
+   "fossils": "Rare; dolomitized.",
+   "environment": "Shallow carbonate platform",
+   "type_locality": null,
+   "notes": "Forms the top Cenomanian cliff in the Negev; subdivided on some sheets (Tamar 1, 2) and prone to landslide blocks.",
+   "sources": [
+    "Sneh, A., Bartov, Y., Rosensaft, M., 1998. Geological Map of Israel, 1:200,000. Geological Survey of Israel.",
+    "Hall, J.K., Krasheninnikov, V.A., Hirsch, F., Benjamini, C., Flexer, A. (eds.), 2005. Geological Framework of the Levant, Vol. II."
+   ],
+   "confidence": "medium"
+  },
+  "derorim": {
+   "name_en": "Derorim Formation",
+   "name_he": "תצורת דרורים",
+   "rank": "formation",
+   "group": "Judea Group",
+   "age": "Early Turonian",
+   "age_ma": [
+    93.9,
+    93
+   ],
+   "lithology": "Soft yellow to reddish limestone interbedded with yellow marl.",
+   "thickness_m": "Up to ~30 m in the Negev",
+   "fossils": "Ammonites and oysters in places.",
+   "environment": "Shallow shelf",
+   "type_locality": null,
+   "notes": "Soft recessive band between the Tamar and Shivta cliffs.",
+   "sources": [
+    "Sneh, A., Bartov, Y., Rosensaft, M., 1998. Geological Map of Israel, 1:200,000. Geological Survey of Israel.",
+    "Hall, J.K., Krasheninnikov, V.A., Hirsch, F., Benjamini, C., Flexer, A. (eds.), 2005. Geological Framework of the Levant, Vol. II."
+   ],
+   "confidence": "medium"
+  },
+  "shivta": {
+   "name_en": "Shivta Formation",
+   "name_he": "תצורת שבטה",
+   "rank": "formation",
+   "group": "Judea Group",
+   "age": "Middle Turonian",
+   "age_ma": [
+    93,
+    91.5
+   ],
+   "lithology": "Massive white biocalcarenitic limestone with some chert.",
+   "thickness_m": "Up to ~40 m in the Negev",
+   "fossils": "Shell and rudist debris.",
+   "environment": "Shallow high-energy carbonate platform",
+   "type_locality": "Named after Shivta, western Negev",
+   "notes": "Forms a conspicuous massive white cliff; quarried for building stone.",
+   "sources": [
+    "Sneh, A., Bartov, Y., Rosensaft, M., 1998. Geological Map of Israel, 1:200,000. Geological Survey of Israel.",
+    "Hall, J.K., Krasheninnikov, V.A., Hirsch, F., Benjamini, C., Flexer, A. (eds.), 2005. Geological Framework of the Levant, Vol. II."
+   ],
+   "confidence": "medium"
+  },
+  "nezer": {
+   "name_en": "Nezer Formation",
+   "name_he": "תצורת נצר",
+   "rank": "formation",
+   "group": "Judea Group",
+   "age": "Late Turonian",
+   "age_ma": [
+    91.5,
+    89.8
+   ],
+   "lithology": "Well-bedded, fine-grained white to grey lithographic limestone; dolostone in places.",
+   "thickness_m": "Up to ~50 m in the Negev",
+   "fossils": "Scarce macrofossils.",
+   "environment": "Shallow restricted platform/lagoon",
+   "type_locality": null,
+   "notes": "Top of the Judea Group in the Negev, overlain by Mount Scopus Group chalks. Mapped with a dolostone facies and an upper member.",
+   "sources": [
+    "Sneh, A., Bartov, Y., Rosensaft, M., 1998. Geological Map of Israel, 1:200,000. Geological Survey of Israel.",
+    "Hall, J.K., Krasheninnikov, V.A., Hirsch, F., Benjamini, C., Flexer, A. (eds.), 2005. Geological Framework of the Levant, Vol. II."
+   ],
+   "confidence": "medium"
+  },
+  "ora": {
+   "name_en": "Ora Formation",
+   "name_he": "תצורת אורה",
+   "rank": "formation",
+   "group": "Judea Group",
+   "age": "Turonian",
+   "age_ma": [
+    93.9,
+    90
+   ],
+   "lithology": "Shale and claystone with marl, gypsum and limestone beds, including rudist limestone and platy oyster limestone.",
+   "thickness_m": null,
+   "fossils": "Very fossiliferous in parts: small oysters, rudists, other bivalves and ammonites.",
+   "environment": "Shallow restricted to open shelf",
+   "type_locality": "Eilat region, southern Negev",
+   "notes": "Soft colourful slopes in the Eilat mountains and southern Arava, formerly called the Ora Shale. Southern equivalent of Derorim–Shivta–Nezer.",
+   "sources": [
+    "Sneh, A., Bartov, Y., Rosensaft, M., 1998. Geological Map of Israel, 1:200,000. Geological Survey of Israel.",
+    "Hall, J.K., Krasheninnikov, V.A., Hirsch, F., Benjamini, C., Flexer, A. (eds.), 2005. Geological Framework of the Levant, Vol. II."
+   ],
+   "confidence": "medium"
+  },
+  "gerofit": {
+   "name_en": "Gerofit Formation",
+   "name_he": "תצורת גרופית",
+   "rank": "formation",
+   "group": "Judea Group",
+   "age": "Late Turonian",
+   "age_ma": [
+    92,
+    89.8
+   ],
+   "lithology": "Limestone and dolostone with marl; partly fine lithographic limestone.",
+   "thickness_m": null,
+   "fossils": "Rudists and shell debris locally.",
+   "environment": "Shallow carbonate platform",
+   "type_locality": "Named after the Gerofit area, southern Arava",
+   "notes": "Overlies the Ora Fm., forming cliffs in the southern Negev and Eilat area.",
+   "sources": [
+    "Sneh, A., Bartov, Y., Rosensaft, M., 1998. Geological Map of Israel, 1:200,000. Geological Survey of Israel.",
+    "Hall, J.K., Krasheninnikov, V.A., Hirsch, F., Benjamini, C., Flexer, A. (eds.), 2005. Geological Framework of the Levant, Vol. II."
+   ],
+   "confidence": "low"
+  },
+  "deir-hanna": {
+   "name_en": "Deir Hanna Formation",
+   "name_he": "תצורת דיר חנא",
+   "rank": "formation",
+   "group": "Judea Group",
+   "age": "Cenomanian",
+   "age_ma": [
+    100,
+    94
+   ],
+   "lithology": "Chalky limestone, limestone and dolostone with chert, marly in places.",
+   "thickness_m": null,
+   "fossils": "Planktic and benthic foraminifera; macrofossils locally.",
+   "environment": "Shelf to slope ramp",
+   "type_locality": "Named after the village of Deir Hanna, Lower Galilee",
+   "notes": "Main Cenomanian unit of Galilee; mapped members include Rosh Haniqra, Ya'ara and Karkara. Soft parts form gentle slopes onto which Sakhnin blocks slide. Correlates with the Carmel chalk complex.",
+   "sources": [
+    "Sneh, A., Bartov, Y., Rosensaft, M., 1998. Geological Map of Israel, 1:200,000. Geological Survey of Israel.",
+    "Sneh, A., 2002. Lithostratigraphic relationships between the Cenomanian Deir Hanna and Sakhnin formations in Galilee. Israel Journal of Earth Sciences 51, 103-116.",
+    "Segev, A., et al., 2002. Stratigraphic, geochronologic and paleomagnetic constraints on Late Cretaceous volcanism in northern Israel. Israel Journal of Earth Sciences 51, 297-309."
+   ],
+   "confidence": "medium"
+  },
+  "sakhnin": {
+   "name_en": "Sakhnin Formation",
+   "name_he": "תצורת סח'נין",
+   "rank": "formation",
+   "group": "Judea Group",
+   "age": "Late Cenomanian",
+   "age_ma": [
+    95,
+    93.9
+   ],
+   "lithology": "Hard crystalline dolostone and limestone; brecciated along faults.",
+   "thickness_m": null,
+   "fossils": "Rare; dolomitized.",
+   "environment": "Shallow carbonate platform/ramp",
+   "type_locality": "Named after the town of Sakhnin, Lower Galilee",
+   "notes": "Forms rocky dolomite ridges and cliffs in Galilee; lateral equivalent of the Weradim Fm. of Judea.",
+   "sources": [
+    "Sneh, A., Bartov, Y., Rosensaft, M., 1998. Geological Map of Israel, 1:200,000. Geological Survey of Israel.",
+    "Sneh, A., 2002. Lithostratigraphic relationships between the Cenomanian Deir Hanna and Sakhnin formations in Galilee. Israel Journal of Earth Sciences 51, 103-116."
+   ],
+   "confidence": "medium"
+  },
+  "yanuh": {
+   "name_en": "Yanuh Formation",
+   "name_he": "תצורת ינוח",
+   "rank": "formation",
+   "group": "Judea Group",
+   "age": "Cenomanian (Late?)",
+   "age_ma": null,
+   "lithology": "Carbonates (limestone/dolostone); poorly defined.",
+   "thickness_m": null,
+   "fossils": null,
+   "environment": null,
+   "type_locality": "Named after the village of Yanuh, Upper Galilee",
+   "notes": "Grouped with Sakhnin on the 1:200,000 map. Later GSI work questioned whether it meets the criteria of a formation.",
+   "sources": [
+    "Sneh, A., Bartov, Y., Rosensaft, M., 1998. Geological Map of Israel, 1:200,000. Geological Survey of Israel."
+   ],
+   "confidence": "low"
+  },
+  "yirka": {
+   "name_en": "Yirka Formation",
+   "name_he": "תצורת ירכא",
+   "rank": "formation",
+   "group": "Judea Group",
+   "age": "Late Cenomanian?–Turonian",
+   "age_ma": null,
+   "lithology": "Basinal chalky and marly carbonates (assumed from its intra-shelf basin setting).",
+   "thickness_m": null,
+   "fossils": null,
+   "environment": "Intra-shelf basin (Yirka Basin), western Galilee",
+   "type_locality": "Named after the village of Yirka, western Galilee",
+   "notes": "Lies above Deir Hanna and is a lateral equivalent of Sakhnin/Bina; basin facies of the Galilee Late Cenomanian–Turonian.",
+   "sources": [
+    "Sneh, A., Bartov, Y., Rosensaft, M., 1998. Geological Map of Israel, 1:200,000. Geological Survey of Israel."
+   ],
+   "confidence": "low"
+  },
+  "en-zetim": {
+   "name_en": "En Zetim Formation",
+   "name_he": null,
+   "rank": "formation",
+   "group": "Judea Group",
+   "age": "Upper Cretaceous (Cenomanian–Turonian?)",
+   "age_ma": null,
+   "lithology": null,
+   "thickness_m": null,
+   "fossils": null,
+   "environment": null,
+   "type_locality": "Presumably named after En Zetim, near Safed, Upper Galilee",
+   "notes": "Local unit; no published description could be verified.",
+   "sources": [],
+   "confidence": "low"
+  },
+  "isfiye": {
+   "name_en": "Isfiye Formation",
+   "name_he": "תצורת עיספיא",
+   "rank": "formation",
+   "group": "Judea Group",
+   "age": "Late Albian–Early Cenomanian",
+   "age_ma": [
+    105,
+    97
+   ],
+   "lithology": "Chalk, marl and chalky limestone with dolostone; volcanic intercalations.",
+   "thickness_m": null,
+   "fossils": "Planktic foraminifera and nannofossils; rudists, oysters and gastropods in reef bodies.",
+   "environment": "Outer shelf with local volcanic islands",
+   "type_locality": "Named after Isfiya (Usfiyye), Mount Carmel",
+   "notes": "Part of the Carmel 'chalk complex'; mapped as limestone and dolostone facies.",
+   "sources": [
+    "Sneh, A., Bartov, Y., Rosensaft, M., 1998. Geological Map of Israel, 1:200,000. Geological Survey of Israel.",
+    "Lipson-Benitah, S., Almogi-Labin, A., Sass, E., 1997. Cenomanian biostratigraphy and palaeoenvironments in the northwest Carmel region, northern Israel. Cretaceous Research.",
+    "Segev, A., et al., 2002. Stratigraphic, geochronologic and paleomagnetic constraints on Late Cretaceous volcanism in northern Israel. Israel Journal of Earth Sciences 51, 297-309."
+   ],
+   "confidence": "medium"
+  },
+  "arqan": {
+   "name_en": "Arqan Formation",
+   "name_he": null,
+   "rank": "formation",
+   "group": "Judea Group",
+   "age": "Late Albian–Middle Cenomanian",
+   "age_ma": [
+    105,
+    95
+   ],
+   "lithology": null,
+   "thickness_m": null,
+   "fossils": "Nannofossils and planktic foraminifera.",
+   "environment": null,
+   "type_locality": null,
+   "notes": "Carmel-area unit; its upper part correlates with the Kefar Sha'ul Fm. of Judea.",
+   "sources": [],
+   "confidence": "low"
+  },
+  "bet-oren": {
+   "name_en": "Bet Oren Formation",
+   "name_he": "תצורת בית אורן",
+   "rank": "formation",
+   "group": "Judea Group",
+   "age": "Early–Middle Cenomanian",
+   "age_ma": [
+    99,
+    95
+   ],
+   "lithology": "Chalky limestone and chalk with reefal limestone bodies.",
+   "thickness_m": null,
+   "fossils": "Rudists, gastropods and oysters in reef bodies; planktic foraminifera.",
+   "environment": "Outer shelf with rudist buildups",
+   "type_locality": "Named after Kibbutz Bet Oren, Mount Carmel",
+   "notes": "Part of the Carmel chalk complex.",
+   "sources": [
+    "Sneh, A., Bartov, Y., Rosensaft, M., 1998. Geological Map of Israel, 1:200,000. Geological Survey of Israel.",
+    "Lipson-Benitah, S., Almogi-Labin, A., Sass, E., 1997. Cenomanian biostratigraphy and palaeoenvironments in the northwest Carmel region, northern Israel. Cretaceous Research."
+   ],
+   "confidence": "low"
+  },
+  "khreibe": {
+   "name_en": "Khreibe Formation",
+   "name_he": "תצורת חריב",
+   "rank": "formation",
+   "group": "Judea Group",
+   "age": "Middle Cenomanian",
+   "age_ma": [
+    97,
+    95
+   ],
+   "lithology": "Chalk and chalky limestone.",
+   "thickness_m": null,
+   "fossils": "Planktic foraminifera.",
+   "environment": "Outer shelf",
+   "type_locality": null,
+   "notes": "Part of the Carmel chalk complex, below the Muhraqa (Bina) limestone. One map unit combines it with Shamir and Juneidiya.",
+   "sources": [
+    "Sneh, A., Bartov, Y., Rosensaft, M., 1998. Geological Map of Israel, 1:200,000. Geological Survey of Israel.",
+    "Lipson-Benitah, S., Almogi-Labin, A., Sass, E., 1997. Cenomanian biostratigraphy and palaeoenvironments in the northwest Carmel region, northern Israel. Cretaceous Research."
+   ],
+   "confidence": "low"
+  },
+  "shamir": {
+   "name_en": "Shamir Formation",
+   "name_he": "תצורת שמיר",
+   "rank": "formation",
+   "group": "Judea Group",
+   "age": "Cenomanian",
+   "age_ma": null,
+   "lithology": null,
+   "thickness_m": null,
+   "fossils": null,
+   "environment": null,
+   "type_locality": null,
+   "notes": "Carmel-area Cenomanian unit; no verified description.",
+   "sources": [
+    "Sneh, A., Bartov, Y., Rosensaft, M., 1998. Geological Map of Israel, 1:200,000. Geological Survey of Israel."
+   ],
+   "confidence": "low"
+  },
+  "zikhron": {
+   "name_en": "Zikhron Formation",
+   "name_he": "תצורת זכרון",
+   "rank": "formation",
+   "group": "Judea Group",
+   "age": "Cenomanian",
+   "age_ma": null,
+   "lithology": null,
+   "thickness_m": null,
+   "fossils": null,
+   "environment": null,
+   "type_locality": "Presumably named after Zikhron Ya'akov, southern Carmel",
+   "notes": "Carmel-area Cenomanian unit; no verified description.",
+   "sources": [
+    "Sneh, A., Bartov, Y., Rosensaft, M., 1998. Geological Map of Israel, 1:200,000. Geological Survey of Israel."
+   ],
+   "confidence": "low"
+  },
+  "en-hod": {
+   "name_en": "En Hod Limestone",
+   "name_he": "גיר עין הוד",
+   "rank": "unit",
+   "group": "Judea Group",
+   "age": "Cenomanian",
+   "age_ma": null,
+   "lithology": "Limestone.",
+   "thickness_m": null,
+   "fossils": null,
+   "environment": null,
+   "type_locality": "Presumably named after En Hod, western Carmel",
+   "notes": "Local limestone unit of the Carmel Cenomanian.",
+   "sources": [
+    "Sneh, A., Bartov, Y., Rosensaft, M., 1998. Geological Map of Israel, 1:200,000. Geological Survey of Israel."
+   ],
+   "confidence": "low"
+  },
+  "eyal": {
+   "name_en": "Eyal Formation",
+   "name_he": "תצורת אייל",
+   "rank": "formation",
+   "group": "Judea Group",
+   "age": "Upper Cretaceous",
+   "age_ma": null,
+   "lithology": null,
+   "thickness_m": null,
+   "fossils": null,
+   "environment": null,
+   "type_locality": null,
+   "notes": "Upper Cretaceous Judea Group unit; no verified description.",
+   "sources": [],
+   "confidence": "low"
+  },
+  "raqefet-basalt": {
+   "name_en": "Raqefet Basalt",
+   "name_he": null,
+   "rank": "volcanic",
+   "group": "Judea Group",
+   "age": "Middle Cenomanian (~96.7 Ma)",
+   "age_ma": [
+    97.2,
+    96.2
+   ],
+   "lithology": "Basalt flows and pyroclastics interbedded with the Carmel carbonates.",
+   "thickness_m": null,
+   "fossils": "None (igneous rock)",
+   "environment": "Submarine to subaerial volcanism on the Carmel shelf",
+   "type_locality": "Nahal Raqefet and Muhraqa, Mount Carmel",
+   "notes": "Dated at 96.7 ± 0.5 Ma (Ar-Ar). One of several Cenomanian volcanic levels that formed short-lived volcanic islands fringed by rudist reefs.",
+   "sources": [
+    "Segev, A., et al., 2002. Stratigraphic, geochronologic and paleomagnetic constraints on Late Cretaceous volcanism in northern Israel. Israel Journal of Earth Sciences 51, 297-309."
+   ],
+   "confidence": "medium"
+  },
+  "lebanon-cenomanian-turonian": {
+   "name_en": "Cenomanian–Turonian (Lebanon)",
+   "name_he": "קנומן טורון בלבנון",
+   "rank": "unit",
+   "group": null,
+   "age": "Cenomanian–Turonian",
+   "age_ma": [
+    100.5,
+    89.8
+   ],
+   "lithology": "Thick shallow-marine limestone and dolostone, the equivalent of the Judea Group.",
+   "thickness_m": null,
+   "fossils": null,
+   "environment": "Shallow carbonate platform",
+   "type_locality": null,
+   "notes": "Map unit for Lebanese territory on the 1:200,000 map.",
+   "sources": [
+    "Sneh, A., Bartov, Y., Rosensaft, M., 1998. Geological Map of Israel, 1:200,000. Geological Survey of Israel."
+   ],
+   "confidence": "medium"
+  },
+  "jordan-turonian-santonian": {
+   "name_en": "Turonian–Santonian (Jordan)",
+   "name_he": "טורון, סנטון (ירדן)",
+   "rank": "unit",
+   "group": null,
+   "age": "Turonian–Santonian",
+   "age_ma": [
+    93.9,
+    83.6
+   ],
+   "lithology": "Limestone, dolostone, marl and chalk.",
+   "thickness_m": null,
+   "fossils": null,
+   "environment": "Shallow carbonate shelf",
+   "type_locality": null,
+   "notes": "Map unit for Jordanian territory on the 1:200,000 map; spans the top of the Judea-equivalent carbonates and the base of the overlying chalks.",
+   "sources": [
+    "Sneh, A., Bartov, Y., Rosensaft, M., 1998. Geological Map of Israel, 1:200,000. Geological Survey of Israel."
+   ],
+   "confidence": "low"
+  },
+  "landslide": {
+   "name_en": "Landslide",
+   "name_he": null,
+   "rank": "lithology",
+   "group": null,
+   "age": "Quaternary",
+   "age_ma": null,
+   "lithology": "Displaced blocks and debris of the named formation.",
+   "thickness_m": null,
+   "fossils": null,
+   "environment": "Mass movement on slopes",
+   "type_locality": null,
+   "notes": "Slid blocks keep the rock of their source formation but are rotated and broken.",
+   "sources": [],
+   "confidence": "high"
+  }
+ },
+ "map50k": {
+  "11": [
+   "en-zetim"
+  ],
+  "526": [
+   "nezer"
+  ],
+  "515": [
+   "judea-group"
+  ],
+  "220": [
+   "judea-group"
+  ],
+  "362": [
+   "en-hod"
+  ],
+  "350": [
+   "bina"
+  ],
+  "412": [
+   "bina"
+  ],
+  "351": [
+   "bina"
+  ],
+  "411": [
+   "bina"
+  ],
+  "326": [
+   "sakhnin",
+   "bina"
+  ],
+  "4": [
+   "bina"
+  ],
+  "120": [
+   "yirka"
+  ],
+  "397": [
+   "bina"
+  ],
+  "398": [
+   "bina"
+  ],
+  "76": [
+   "ora",
+   "gerofit"
+  ],
+  "84": [
+   "ora"
+  ],
+  "29": [
+   "nezer"
+  ],
+  "92": [
+   "nezer"
+  ],
+  "228": [
+   "derorim",
+   "shivta"
+  ],
+  "34": [
+   "shivta"
+  ],
+  "33": [
+   "derorim"
+  ],
+  "85": [
+   "hazera"
+  ],
+  "135": [
+   "tamar"
+  ],
+  "136": [
+   "tamar"
+  ],
+  "167": [
+   "tamar"
+  ],
+  "73": [
+   "landslide",
+   "tamar"
+  ],
+  "90": [
+   "eyal"
+  ],
+  "122": [
+   "yanuh"
+  ],
+  "349": [
+   "weradim"
+  ],
+  "348": [
+   "weradim"
+  ],
+  "2": [
+   "weradim"
+  ],
+  "125": [
+   "sakhnin"
+  ],
+  "289": [
+   "khreibe",
+   "shamir"
+  ],
+  "402": [
+   "arqan"
+  ],
+  "355": [
+   "shamir"
+  ],
+  "403": [
+   "zikhron"
+  ],
+  "356": [
+   "khreibe"
+  ],
+  "358": [
+   "bet-oren"
+  ],
+  "400": [
+   "isfiye"
+  ],
+  "401": [
+   "isfiye"
+  ],
+  "399": [
+   "isfiye"
+  ],
+  "420": [
+   "avnon",
+   "tamar"
+  ],
+  "37": [
+   "en-yorqeam"
+  ],
+  "498": [
+   "zafit"
+  ],
+  "81": [
+   "avnon"
+  ],
+  "27": [
+   "avnon"
+  ],
+  "137": [
+   "zafit"
+  ],
+  "74": [
+   "landslide",
+   "zafit"
+  ],
+  "35": [
+   "en-yorqeam"
+  ],
+  "138": [
+   "en-yorqeam"
+  ],
+  "3": [
+   "kefar-shaul"
+  ],
+  "5": [
+   "amminadav"
+  ],
+  "422": [
+   "hevyon",
+   "en-yorqeam"
+  ],
+  "14": [
+   "bet-meir"
+  ],
+  "406": [
+   "raqefet-basalt"
+  ],
+  "180": [
+   "deir-hanna"
+  ],
+  "183": [
+   "deir-hanna"
+  ],
+  "126": [
+   "deir-hanna"
+  ]
+ },
+ "map200k": {
+  "1041": [
+   "jordan-turonian-santonian"
+  ],
+  "1042": [
+   "bina",
+   "derorim",
+   "shivta",
+   "nezer",
+   "ora",
+   "gerofit"
+  ],
+  "1043": [
+   "lebanon-cenomanian-turonian"
+  ],
+  "1045": [
+   "sakhnin",
+   "yanuh",
+   "weradim",
+   "tamar"
+  ],
+  "1046": [
+   "deir-hanna",
+   "isfiye",
+   "arqan",
+   "bet-oren",
+   "khreibe",
+   "bet-meir",
+   "moza",
+   "amminadav",
+   "kefar-shaul",
+   "en-yorqeam",
+   "zafit",
+   "avnon"
+  ]
+ }
+}

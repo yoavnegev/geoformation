@@ -1,0 +1,1014 @@
+{
+ "formations": {
+  "kurnub-group": {
+   "name_en": "Kurnub Group",
+   "name_he": "חבורת כורנוב",
+   "rank": "group",
+   "group": null,
+   "age": "Early Cretaceous",
+   "age_ma": [
+    145.0,
+    100.5
+   ],
+   "lithology": "Mainly varicoloured (white, yellow, red, purple) quartz sandstone with clay and siltstone; in the north (Galilee, Golan, Hermon) and in the upper part it includes marine limestone, marl and shale formations.",
+   "thickness_m": "Roughly 100–300+ m; varies strongly with the Early Cretaceous paleo-relief",
+   "fossils": "Sandstones: fossil wood and plant remains; marine intercalations: oysters, gastropods, orbitolinid foraminifera, rare ammonites.",
+   "environment": "Continental (fluvial, deltaic) to coastal and shallow marine, transgressing from the northwest",
+   "type_locality": "Kurnub (Mamshit) area, northern Negev",
+   "notes": "Classic 'Nubian Sandstone' of Israel. Forms the colourful sands of the Makhteshim floors; the Kurnub (Nubian) sandstone aquifer holds fossil groundwater pumped in the Negev and Arava.",
+   "sources": [
+    "Sneh, A., Bartov, Y., Rosensaft, M., 1998. Geological Map of Israel, 1:200,000. Geological Survey of Israel.",
+    "Hall, J.K., Krasheninnikov, V.A., Hirsch, F., Benjamini, C., Flexer, A. (eds.), 2005. Geological Framework of the Levant, Vol. II.",
+    "Weissbrod, T., 2002. Stratigraphy and correlation of the Lower Cretaceous exposures across the Dead Sea Transform with emphasis on tracing the Amir Formation in Jordan. Israel Journal of Earth Sciences 51(2)."
+   ],
+   "confidence": "medium"
+  },
+  "arad-group": {
+   "name_en": "Arad Group",
+   "name_he": "חבורת ערד",
+   "rank": "group",
+   "group": null,
+   "age": "Jurassic",
+   "age_ma": [
+    201.4,
+    145.0
+   ],
+   "lithology": "Limestone, dolomite, marl and shale with sandstone and clay intervals (notably the Inmar sandstone); carbonate-dominated in the subsurface and on Mt Hermon.",
+   "thickness_m": "A few hundred m exposed in Makhtesh Ramon and HaMakhtesh HaGadol; thickens greatly northwestward in the subsurface",
+   "fossils": "Ammonites, brachiopods, bivalves, corals, crinoids, echinoids in the marine units; plant fossils in the Inmar Fm.",
+   "environment": "Shallow marine carbonate platform alternating with coastal and deltaic clastics",
+   "type_locality": null,
+   "notes": "Exposed only in anticline cores: the Makhteshim of the Negev and Mt Hermon. Jurassic beds of HaMakhtesh HaGadol are famous for abundant marine fossils.",
+   "sources": [
+    "Sneh, A., Bartov, Y., Rosensaft, M., 1998. Geological Map of Israel, 1:200,000. Geological Survey of Israel.",
+    "Hall, J.K., Krasheninnikov, V.A., Hirsch, F., Benjamini, C., Flexer, A. (eds.), 2005. Geological Framework of the Levant, Vol. II."
+   ],
+   "confidence": "medium"
+  },
+  "ramon-group": {
+   "name_en": "Ramon Group",
+   "name_he": "חבורת רמון",
+   "rank": "group",
+   "group": null,
+   "age": "Triassic",
+   "age_ma": [
+    251.9,
+    227.0
+   ],
+   "lithology": "Limestone, dolomite, marl, shale, sandstone and gypsum.",
+   "thickness_m": "Several hundred m in Makhtesh Ramon (base not exposed)",
+   "fossils": "Ammonoids (ceratitids), bivalves, brachiopods, gastropods, crinoids in the marine carbonates.",
+   "environment": "Shallow marine shelf to restricted evaporitic lagoon/sabkha, with clastic input from the south",
+   "type_locality": "Makhtesh Ramon",
+   "notes": "The only outcrop of Triassic rocks in Israel is in the floor of Makhtesh Ramon.",
+   "sources": [
+    "Sneh, A., Bartov, Y., Rosensaft, M., 1998. Geological Map of Israel, 1:200,000. Geological Survey of Israel.",
+    "Hall, J.K., Krasheninnikov, V.A., Hirsch, F., Benjamini, C., Flexer, A. (eds.), 2005. Geological Framework of the Levant, Vol. II."
+   ],
+   "confidence": "medium"
+  },
+  "hatira": {
+   "name_en": "Hatira Formation",
+   "name_he": "תצורת חתירה",
+   "rank": "formation",
+   "group": "Kurnub Group",
+   "age": "Early Cretaceous (diachronous; Neocomian to Albian)",
+   "age_ma": [
+    145.0,
+    100.5
+   ],
+   "lithology": "Friable, cross-bedded quartz sandstone, white to vividly red, purple and yellow, with kaolinitic clay and siltstone lenses, ferruginous crusts and local conglomerate; marine limestone/marl intercalations in places.",
+   "thickness_m": "About 100–300 m in the central Negev; thinner in the north",
+   "fossils": "Fossil wood and plant fragments; marine intercalations with bivalves and rare Albian ammonites.",
+   "environment": "Fluvial and deltaic to coastal; marine incursions from the northwest",
+   "type_locality": "Har Hatira / HaMakhtesh HaGadol area, northern Negev",
+   "notes": "The 'Nubian sandstone' of the Makhteshim; source of the coloured sand of HaMakhtesh HaGadol and Makhtesh Ramon. Lebanese/Hermon 'Grès de base' is its northern equivalent. Mapped marine variant ('Hatira Fm., marine') marks the marine tongues.",
+   "sources": [
+    "Sneh, A., Bartov, Y., Rosensaft, M., 1998. Geological Map of Israel, 1:200,000. Geological Survey of Israel.",
+    "Hall, J.K., Krasheninnikov, V.A., Hirsch, F., Benjamini, C., Flexer, A. (eds.), 2005. Geological Framework of the Levant, Vol. II.",
+    "Weissbrod, T., 2002. Stratigraphy and correlation of the Lower Cretaceous exposures across the Dead Sea Transform with emphasis on tracing the Amir Formation in Jordan. Israel Journal of Earth Sciences 51(2)."
+   ],
+   "confidence": "medium"
+  },
+  "arod": {
+   "name_en": "Arod Conglomerate",
+   "name_he": "קונגלומרט ערוד",
+   "rank": "unit",
+   "group": "Kurnub Group",
+   "age": "Early Cretaceous",
+   "age_ma": null,
+   "lithology": "Conglomerate.",
+   "thickness_m": null,
+   "fossils": null,
+   "environment": null,
+   "type_locality": null,
+   "notes": "Local conglomerate unit of the Kurnub Group; details not verified here.",
+   "sources": [
+    "Sneh, A., Bartov, Y., Rosensaft, M., 1998. Geological Map of Israel, 1:200,000. Geological Survey of Israel."
+   ],
+   "confidence": "low"
+  },
+  "amir": {
+   "name_en": "Amir Formation",
+   "name_he": "תצורת אמיר",
+   "rank": "formation",
+   "group": "Kurnub Group",
+   "age": "Early Cretaceous",
+   "age_ma": null,
+   "lithology": "Sandstone (Nubian-type), varicoloured.",
+   "thickness_m": null,
+   "fossils": "Rare; plant remains.",
+   "environment": "Continental (fluvial)",
+   "type_locality": "Nahal Amir / Mt Amir, north of Eilat",
+   "notes": "Lower Kurnub sandstone unit of the Eilat–Timna area; red sandstone cliffs at the foot of Mt Amir. Traced into Jordan by Weissbrod (2002).",
+   "sources": [
+    "Sneh, A., Bartov, Y., Rosensaft, M., 1998. Geological Map of Israel, 1:200,000. Geological Survey of Israel.",
+    "Weissbrod, T., 2002. Stratigraphy and correlation of the Lower Cretaceous exposures across the Dead Sea Transform with emphasis on tracing the Amir Formation in Jordan. Israel Journal of Earth Sciences 51(2)."
+   ],
+   "confidence": "low"
+  },
+  "avrona": {
+   "name_en": "Avrona Formation",
+   "name_he": "תצורת עברונה",
+   "rank": "formation",
+   "group": "Kurnub Group",
+   "age": "Early Cretaceous",
+   "age_ma": null,
+   "lithology": "Sandstone with clay and siltstone; copper-bearing concretions in places.",
+   "thickness_m": null,
+   "fossils": null,
+   "environment": null,
+   "type_locality": "Avrona area, southern Arava",
+   "notes": "Kurnub unit of the southern Arava; its Cu-rich concretions were mined in antiquity.",
+   "sources": [
+    "Sneh, A., Bartov, Y., Rosensaft, M., 1998. Geological Map of Israel, 1:200,000. Geological Survey of Israel.",
+    "Weissbrod, T., 2002. Stratigraphy and correlation of the Lower Cretaceous exposures across the Dead Sea Transform with emphasis on tracing the Amir Formation in Jordan. Israel Journal of Earth Sciences 51(2)."
+   ],
+   "confidence": "low"
+  },
+  "samar": {
+   "name_en": "Samar Formation",
+   "name_he": "תצורת סמרה",
+   "rank": "formation",
+   "group": "Kurnub Group",
+   "age": "Early Cretaceous",
+   "age_ma": null,
+   "lithology": "Sandstone.",
+   "thickness_m": null,
+   "fossils": null,
+   "environment": null,
+   "type_locality": "Samar area, southern Arava",
+   "notes": "Kurnub sandstone unit of the southern Arava.",
+   "sources": [
+    "Sneh, A., Bartov, Y., Rosensaft, M., 1998. Geological Map of Israel, 1:200,000. Geological Survey of Israel.",
+    "Weissbrod, T., 2002. Stratigraphy and correlation of the Lower Cretaceous exposures across the Dead Sea Transform with emphasis on tracing the Amir Formation in Jordan. Israel Journal of Earth Sciences 51(2)."
+   ],
+   "confidence": "low"
+  },
+  "nabi-said": {
+   "name_en": "Nabi Sa'id Formation",
+   "name_he": "תצורת נבי סעיד",
+   "rank": "formation",
+   "group": "Kurnub Group",
+   "age": "Early Cretaceous (Late Barremian–Early Aptian)",
+   "age_ma": [
+    126.0,
+    119.0
+   ],
+   "lithology": "Marl, limestone and shale with sandstone interbeds; marine.",
+   "thickness_m": null,
+   "fossils": "Oysters and other bivalves, gastropods, echinoids, orbitolinid foraminifera.",
+   "environment": "Shallow marine, near-shore",
+   "type_locality": "Nabi Sa'id, Galilee",
+   "notes": "First major marine unit above the Hatira sandstone in Galilee and the Golan; soft, forms slopes below the Ein el Assad cliff.",
+   "sources": [
+    "Sneh, A., Bartov, Y., Rosensaft, M., 1998. Geological Map of Israel, 1:200,000. Geological Survey of Israel.",
+    "Bachmann, M., Hirsch, F., 2006. Lower Cretaceous carbonate platform of the eastern Levant (Galilee and the Golan Heights): stratigraphy and second-order sea-level change. Cretaceous Research 27."
+   ],
+   "confidence": "medium"
+  },
+  "ein-el-assad": {
+   "name_en": "Ein el Assad Formation",
+   "name_he": "תצורת עין אל אסד",
+   "rank": "formation",
+   "group": "Kurnub Group",
+   "age": "Early Cretaceous (Aptian)",
+   "age_ma": [
+    121.4,
+    113.0
+   ],
+   "lithology": "Hard, massive to well-bedded limestone, partly oolitic and bioclastic.",
+   "thickness_m": "A few tens of m in Galilee",
+   "fossils": "Orbitolinid foraminifera, bivalves, gastropods, corals and rudist fragments.",
+   "environment": "Shallow carbonate platform",
+   "type_locality": "Ein el Assad, Upper Galilee",
+   "notes": "Forms a prominent cliff in the Lower Cretaceous slopes of Upper Galilee (e.g. around Ein el Assad and Har Meron flanks); correlates with the Lebanese Mdairej limestone.",
+   "sources": [
+    "Sneh, A., Bartov, Y., Rosensaft, M., 1998. Geological Map of Israel, 1:200,000. Geological Survey of Israel.",
+    "Bachmann, M., Hirsch, F., 2006. Lower Cretaceous carbonate platform of the eastern Levant (Galilee and the Golan Heights): stratigraphy and second-order sea-level change. Cretaceous Research 27."
+   ],
+   "confidence": "medium"
+  },
+  "hidra": {
+   "name_en": "Hidra Formation",
+   "name_he": "תצורת הידרה",
+   "rank": "formation",
+   "group": "Kurnub Group",
+   "age": "Early Cretaceous (Late Aptian–Early Albian)",
+   "age_ma": [
+    118.0,
+    110.0
+   ],
+   "lithology": "Shale, marl and clay with thin limestone and sandstone beds; includes the Asfuri Fm. where mapped together.",
+   "thickness_m": null,
+   "fossils": "Bivalves, gastropods; ammonites reported in marly beds.",
+   "environment": "Shallow marine to marginal marine",
+   "type_locality": "Hidra, Galilee",
+   "notes": "Soft, slope-forming clay-marl unit above the Ein el Assad cliff; prone to landslides. The Asfuri Fm. is mapped with it on some sheets.",
+   "sources": [
+    "Sneh, A., Bartov, Y., Rosensaft, M., 1998. Geological Map of Israel, 1:200,000. Geological Survey of Israel.",
+    "Bachmann, M., Hirsch, F., 2006. Lower Cretaceous carbonate platform of the eastern Levant (Galilee and the Golan Heights): stratigraphy and second-order sea-level change. Cretaceous Research 27."
+   ],
+   "confidence": "medium"
+  },
+  "rama": {
+   "name_en": "Rama Formation",
+   "name_he": "תצורת רמה",
+   "rank": "formation",
+   "group": "Kurnub Group",
+   "age": "Early Cretaceous (Albian)",
+   "age_ma": [
+    113.0,
+    105.0
+   ],
+   "lithology": "Ferruginous sandstone and shale with marl and limestone beds.",
+   "thickness_m": null,
+   "fossils": "Plant remains in sandstone; marine bivalves in limestone beds.",
+   "environment": "Coastal to deltaic with marine intercalations",
+   "type_locality": "Rama, Galilee",
+   "notes": "Uppermost clastic unit of the Kurnub Group in Galilee, below the Albian carbonates of the Kamon Fm.",
+   "sources": [
+    "Sneh, A., Bartov, Y., Rosensaft, M., 1998. Geological Map of Israel, 1:200,000. Geological Survey of Israel.",
+    "Bachmann, M., Hirsch, F., 2006. Lower Cretaceous carbonate platform of the eastern Levant (Galilee and the Golan Heights): stratigraphy and second-order sea-level change. Cretaceous Research 27."
+   ],
+   "confidence": "medium"
+  },
+  "masada": {
+   "name_en": "Mas'ada Formation",
+   "name_he": "תצורת מסעדה",
+   "rank": "formation",
+   "group": "Kurnub Group",
+   "age": "Early Cretaceous",
+   "age_ma": null,
+   "lithology": "Chalky limestone.",
+   "thickness_m": null,
+   "fossils": null,
+   "environment": null,
+   "type_locality": "Mas'ada village, northern Golan",
+   "notes": "Local Lower Cretaceous unit of the northern Golan / Hermon foothills; its correlation with the Galilee units is not verified here.",
+   "sources": [
+    "Sneh, A., Bartov, Y., Rosensaft, M., 1998. Geological Map of Israel, 1:200,000. Geological Survey of Israel."
+   ],
+   "confidence": "low"
+  },
+  "qatana": {
+   "name_en": "Qatana Formation",
+   "name_he": "תצורת קטנה",
+   "rank": "formation",
+   "group": "Kurnub Group",
+   "age": "Early Cretaceous (Albian)",
+   "age_ma": null,
+   "lithology": null,
+   "thickness_m": null,
+   "fossils": "Albian ammonoids reported.",
+   "environment": "Marine",
+   "type_locality": null,
+   "notes": "Lower Cretaceous unit of the Mt Hermon area, named after Qatana (Syria).",
+   "sources": [
+    "Sneh, A., Bartov, Y., Rosensaft, M., 1998. Geological Map of Israel, 1:200,000. Geological Survey of Israel."
+   ],
+   "confidence": "low"
+  },
+  "en-qinya": {
+   "name_en": "En Qinya Formation",
+   "name_he": "תצורת עין קנייא",
+   "rank": "formation",
+   "group": "Kurnub Group",
+   "age": "Early Cretaceous",
+   "age_ma": null,
+   "lithology": null,
+   "thickness_m": null,
+   "fossils": null,
+   "environment": null,
+   "type_locality": "En Qinya (Ein Qiniyye), southern Hermon foothills",
+   "notes": "Lower Cretaceous unit of the Hermon foothills; the En Qinya area preserves one of the most complete marine Lower Cretaceous sections in the region.",
+   "sources": [
+    "Sneh, A., Bartov, Y., Rosensaft, M., 1998. Geological Map of Israel, 1:200,000. Geological Survey of Israel.",
+    "Bachmann, M., Hirsch, F., 2006. Lower Cretaceous carbonate platform of the eastern Levant (Galilee and the Golan Heights): stratigraphy and second-order sea-level change. Cretaceous Research 27."
+   ],
+   "confidence": "low"
+  },
+  "tammun": {
+   "name_en": "Tammun Formation",
+   "name_he": "תצורת טמון",
+   "rank": "formation",
+   "group": "Kurnub Group",
+   "age": "Early Cretaceous",
+   "age_ma": null,
+   "lithology": null,
+   "thickness_m": null,
+   "fossils": null,
+   "environment": null,
+   "type_locality": "Tammun area, eastern Samaria",
+   "notes": "Lower Cretaceous unit of eastern Samaria; details not verified here.",
+   "sources": [
+    "Sneh, A., Bartov, Y., Rosensaft, M., 1998. Geological Map of Israel, 1:200,000. Geological Survey of Israel."
+   ],
+   "confidence": "low"
+  },
+  "kamon": {
+   "name_en": "Kamon Formation",
+   "name_he": "תצורת כמון",
+   "rank": "formation",
+   "group": "Judea Group",
+   "age": "Albian",
+   "age_ma": [
+    113.0,
+    100.5
+   ],
+   "lithology": "Limestone and marl, partly dolomitic.",
+   "thickness_m": null,
+   "fossils": "Orbitolinid foraminifera, bivalves, gastropods.",
+   "environment": "Shallow carbonate platform",
+   "type_locality": "Har Kamon, Lower Galilee",
+   "notes": "Albian carbonate unit of Galilee above the Rama sandstone; base of the Judea Group carbonates in the north.",
+   "sources": [
+    "Sneh, A., Bartov, Y., Rosensaft, M., 1998. Geological Map of Israel, 1:200,000. Geological Survey of Israel.",
+    "Bachmann, M., Hirsch, F., 2006. Lower Cretaceous carbonate platform of the eastern Levant (Galilee and the Golan Heights): stratigraphy and second-order sea-level change. Cretaceous Research 27."
+   ],
+   "confidence": "medium"
+  },
+  "yagur": {
+   "name_en": "Yagur Formation",
+   "name_he": "תצורת יגור",
+   "rank": "formation",
+   "group": "Judea Group",
+   "age": "Albian",
+   "age_ma": [
+    113.0,
+    100.5
+   ],
+   "lithology": "Hard, massive grey dolostone with some limestone.",
+   "thickness_m": "~100+ m on Mt Carmel",
+   "fossils": "Rare; mostly destroyed by dolomitization.",
+   "environment": "Shallow carbonate platform",
+   "type_locality": "Yagur, northeastern Mt Carmel",
+   "notes": "Oldest unit exposed on Mt Carmel; forms steep rocky slopes; part of the Judea Group carbonate aquifer.",
+   "sources": [
+    "Sneh, A., Bartov, Y., Rosensaft, M., 1998. Geological Map of Israel, 1:200,000. Geological Survey of Israel.",
+    "Geological Survey of Israel 1:50,000 sheet Haifa, explanatory notes."
+   ],
+   "confidence": "medium"
+  },
+  "talme-yafe": {
+   "name_en": "Talme Yafe Formation",
+   "name_he": "תצורת תלמי יפה",
+   "rank": "formation",
+   "group": "Judea Group",
+   "age": "Early Cretaceous (Aptian–Albian), locally into the Cenomanian",
+   "age_ma": null,
+   "lithology": "Slope and basin-margin carbonates: limestone, marl, carbonate breccia.",
+   "thickness_m": null,
+   "fossils": null,
+   "environment": "Carbonate platform margin and slope",
+   "type_locality": null,
+   "notes": "Mainly known from the subsurface along the coastal plain, marking the western edge of the Cretaceous carbonate platform.",
+   "sources": [
+    "Sneh, A., Bartov, Y., Rosensaft, M., 1998. Geological Map of Israel, 1:200,000. Geological Survey of Israel.",
+    "Hall, J.K., Krasheninnikov, V.A., Hirsch, F., Benjamini, C., Flexer, A. (eds.), 2005. Geological Framework of the Levant, Vol. II."
+   ],
+   "confidence": "low"
+  },
+  "kefira": {
+   "name_en": "Kefira Formation",
+   "name_he": "תצורת כפירה",
+   "rank": "formation",
+   "group": "Judea Group",
+   "age": "Albian",
+   "age_ma": [
+    113.0,
+    105.0
+   ],
+   "lithology": "Marl and clay with thin limestone and dolomite beds; sandy at the base.",
+   "thickness_m": "Tens of m in the Judean Hills",
+   "fossils": "Oysters, other bivalves, gastropods; ammonites reported.",
+   "environment": "Shallow marine, restricted shelf",
+   "type_locality": "Kefira, Judean Hills (west of Jerusalem)",
+   "notes": "Lowest Judea Group unit in the Judean Hills; soft and slope-forming, acts as the aquitard below the Lower Judea aquifer.",
+   "sources": [
+    "Sneh, A., Bartov, Y., Rosensaft, M., 1998. Geological Map of Israel, 1:200,000. Geological Survey of Israel.",
+    "Geological Survey of Israel 1:50,000 sheet Jerusalem, explanatory notes."
+   ],
+   "confidence": "medium"
+  },
+  "givat-yearim": {
+   "name_en": "Giv'at Ye'arim Formation",
+   "name_he": "תצורת גבעת יערים",
+   "rank": "formation",
+   "group": "Judea Group",
+   "age": "Albian",
+   "age_ma": [
+    113.0,
+    100.5
+   ],
+   "lithology": "Hard, bedded to massive dolostone and limestone.",
+   "thickness_m": "Roughly 50–100 m in the Judean Hills",
+   "fossils": "Rare; mostly dolomitized.",
+   "environment": "Shallow carbonate platform / tidal flat",
+   "type_locality": "Giv'at Ye'arim, Judean Hills",
+   "notes": "Forms cliffs and steep slopes in the deep valleys west of Jerusalem (Nahal Soreq, Nahal Kesalon); part of the Lower Judea aquifer.",
+   "sources": [
+    "Sneh, A., Bartov, Y., Rosensaft, M., 1998. Geological Map of Israel, 1:200,000. Geological Survey of Israel.",
+    "Geological Survey of Israel 1:50,000 sheet Jerusalem, explanatory notes."
+   ],
+   "confidence": "medium"
+  },
+  "soreq": {
+   "name_en": "Soreq Formation",
+   "name_he": "תצורת שורק",
+   "rank": "formation",
+   "group": "Judea Group",
+   "age": "Late Albian",
+   "age_ma": [
+    107.0,
+    100.5
+   ],
+   "lithology": "Alternating marl, chalky and marly limestone and thin dolomite beds.",
+   "thickness_m": "Tens of m in the Judean Hills",
+   "fossils": "Oysters, other bivalves, gastropods, echinoids; Albian ammonites reported.",
+   "environment": "Shallow marine shelf",
+   "type_locality": "Nahal Soreq, Judean Hills",
+   "notes": "Softer, step-like slope between the dolomite cliffs of Giv'at Ye'arim below and Kesalon above.",
+   "sources": [
+    "Sneh, A., Bartov, Y., Rosensaft, M., 1998. Geological Map of Israel, 1:200,000. Geological Survey of Israel.",
+    "Geological Survey of Israel 1:50,000 sheet Jerusalem, explanatory notes."
+   ],
+   "confidence": "medium"
+  },
+  "kesalon": {
+   "name_en": "Kesalon Formation",
+   "name_he": "תצורת כסלון",
+   "rank": "formation",
+   "group": "Judea Group",
+   "age": "Late Albian–earliest Cenomanian",
+   "age_ma": [
+    105.0,
+    99.0
+   ],
+   "lithology": "Hard, massive to bedded dolostone with some limestone.",
+   "thickness_m": "Tens of m in the Judean Hills",
+   "fossils": "Rare; mostly dolomitized.",
+   "environment": "Shallow carbonate platform",
+   "type_locality": "Nahal Kesalon, Judean Hills",
+   "notes": "Cliff-forming dolomite at the top of the Lower Judea aquifer, overlain by the Moza marl.",
+   "sources": [
+    "Sneh, A., Bartov, Y., Rosensaft, M., 1998. Geological Map of Israel, 1:200,000. Geological Survey of Israel.",
+    "Geological Survey of Israel 1:50,000 sheet Jerusalem, explanatory notes."
+   ],
+   "confidence": "medium"
+  },
+  "hevyon": {
+   "name_en": "Hevyon Formation",
+   "name_he": "תצורת חביון",
+   "rank": "formation",
+   "group": "Judea Group",
+   "age": "Albian (to Early Cenomanian)",
+   "age_ma": [
+    113.0,
+    99.0
+   ],
+   "lithology": "Limestone, marl and dolomite with sandy beds near the base.",
+   "thickness_m": null,
+   "fossils": "Oysters, other bivalves, gastropods, echinoids; Albian ammonites reported.",
+   "environment": "Shallow marine shelf",
+   "type_locality": "Nahal Hevyon, central Negev",
+   "notes": "Lowest Judea Group unit in the Negev, overlying the Hatira sandstone and overlain by the En Yorqeam Fm.; forms the lower slopes of the Makhtesh walls.",
+   "sources": [
+    "Sneh, A., Bartov, Y., Rosensaft, M., 1998. Geological Map of Israel, 1:200,000. Geological Survey of Israel.",
+    "Hall, J.K., Krasheninnikov, V.A., Hirsch, F., Benjamini, C., Flexer, A. (eds.), 2005. Geological Framework of the Levant, Vol. II."
+   ],
+   "confidence": "medium"
+  },
+  "mishhor": {
+   "name_en": "Mishhor Formation",
+   "name_he": "תצורת משחור",
+   "rank": "formation",
+   "group": "Arad Group",
+   "age": "Early Jurassic",
+   "age_ma": [
+    201.4,
+    174.1
+   ],
+   "lithology": "Limestone, marl and shale with sandstone beds.",
+   "thickness_m": null,
+   "fossils": "Bivalves, brachiopods, gastropods.",
+   "environment": "Shallow marine to coastal",
+   "type_locality": "Mishhor (Makhtesh Ramon area)",
+   "notes": "Lowest exposed Jurassic unit in Makhtesh Ramon, above the Triassic Mohila Fm.",
+   "sources": [
+    "Sneh, A., Bartov, Y., Rosensaft, M., 1998. Geological Map of Israel, 1:200,000. Geological Survey of Israel.",
+    "Hall, J.K., Krasheninnikov, V.A., Hirsch, F., Benjamini, C., Flexer, A. (eds.), 2005. Geological Framework of the Levant, Vol. II."
+   ],
+   "confidence": "low"
+  },
+  "ardon": {
+   "name_en": "Ardon Formation",
+   "name_he": "תצורת ארדון",
+   "rank": "formation",
+   "group": "Arad Group",
+   "age": "Early Jurassic",
+   "age_ma": [
+    201.4,
+    174.1
+   ],
+   "lithology": "Limestone and dolomite with marl.",
+   "thickness_m": null,
+   "fossils": "Bivalves, brachiopods.",
+   "environment": "Shallow carbonate platform",
+   "type_locality": "Har Ardon, Makhtesh Ramon",
+   "notes": "Early Jurassic carbonate unit forming ridges (e.g. Har Ardon) in Makhtesh Ramon.",
+   "sources": [
+    "Sneh, A., Bartov, Y., Rosensaft, M., 1998. Geological Map of Israel, 1:200,000. Geological Survey of Israel.",
+    "Hall, J.K., Krasheninnikov, V.A., Hirsch, F., Benjamini, C., Flexer, A. (eds.), 2005. Geological Framework of the Levant, Vol. II."
+   ],
+   "confidence": "low"
+  },
+  "inmar": {
+   "name_en": "Inmar Formation",
+   "name_he": "תצורת אינמר",
+   "rank": "formation",
+   "group": "Arad Group",
+   "age": "Early–Middle Jurassic (mapped as Lower Jurassic; Early Bajocian age also proposed)",
+   "age_ma": [
+    182.7,
+    169.0
+   ],
+   "lithology": "White to varicoloured quartz sandstone with kaolinitic clay and siltstone, local plant-bearing and carbonaceous beds.",
+   "thickness_m": null,
+   "fossils": "Plant fossils (ferns, conifers, cycadophytes), fossil wood.",
+   "environment": "Paralic: fluvial, deltaic and coastal plain",
+   "type_locality": "Makhtesh Ramon",
+   "notes": "Colourful sandstone in the floor of Makhtesh Ramon; source of kaolin and glass sand.",
+   "sources": [
+    "Sneh, A., Bartov, Y., Rosensaft, M., 1998. Geological Map of Israel, 1:200,000. Geological Survey of Israel.",
+    "Hall, J.K., Krasheninnikov, V.A., Hirsch, F., Benjamini, C., Flexer, A. (eds.), 2005. Geological Framework of the Levant, Vol. II."
+   ],
+   "confidence": "medium"
+  },
+  "mahmal": {
+   "name_en": "Mahmal Formation",
+   "name_he": "תצורת מחמל",
+   "rank": "formation",
+   "group": "Arad Group",
+   "age": "Middle Jurassic (Middle–Late Bajocian)",
+   "age_ma": [
+    170.3,
+    168.3
+   ],
+   "lithology": "Siltstone and shale with limestone, overlain by sandy dolomite.",
+   "thickness_m": null,
+   "fossils": "Ammonites (Bajocian zonal markers), bivalves, brachiopods.",
+   "environment": "Shallow marine",
+   "type_locality": "Makhtesh Ramon",
+   "notes": "Marine unit at the top of the exposed Jurassic in Makhtesh Ramon, above the Inmar sandstone.",
+   "sources": [
+    "Sneh, A., Bartov, Y., Rosensaft, M., 1998. Geological Map of Israel, 1:200,000. Geological Survey of Israel.",
+    "Parnes, A. Biostratigraphy of the Mahmal Formation (Middle and Upper Bajocian) in Makhtesh Ramon (Negev, southern Israel). Geological Survey of Israel Bulletin."
+   ],
+   "confidence": "medium"
+  },
+  "zohar": {
+   "name_en": "Zohar Formation",
+   "name_he": "תצורת זהר",
+   "rank": "formation",
+   "group": "Arad Group",
+   "age": "Middle Jurassic (Bathonian–Callovian)",
+   "age_ma": [
+    168.3,
+    163.5
+   ],
+   "lithology": "Limestone (oolitic, bioclastic) and marl.",
+   "thickness_m": null,
+   "fossils": "Brachiopods, bivalves, corals, gastropods, crinoids.",
+   "environment": "Shallow carbonate platform",
+   "type_locality": "Nahal Zohar area, eastern Negev",
+   "notes": "Forms the resistant Jurassic ridges in the core of HaMakhtesh HaGadol.",
+   "sources": [
+    "Sneh, A., Bartov, Y., Rosensaft, M., 1998. Geological Map of Israel, 1:200,000. Geological Survey of Israel.",
+    "Hall, J.K., Krasheninnikov, V.A., Hirsch, F., Benjamini, C., Flexer, A. (eds.), 2005. Geological Framework of the Levant, Vol. II."
+   ],
+   "confidence": "medium"
+  },
+  "matmor": {
+   "name_en": "Matmor Formation",
+   "name_he": "תצורת מטמור",
+   "rank": "formation",
+   "group": "Arad Group",
+   "age": "Middle–Late Jurassic (Callovian, possibly into Oxfordian)",
+   "age_ma": [
+    166.1,
+    160.0
+   ],
+   "lithology": "Fossiliferous limestone and marl, partly reefal.",
+   "thickness_m": null,
+   "fossils": "Very fossiliferous: ammonites, brachiopods, bivalves, corals, sponges, crinoids, echinoids.",
+   "environment": "Shallow marine carbonate shelf",
+   "type_locality": "HaMakhtesh HaGadol",
+   "notes": "One of the richest Jurassic fossil sites in Israel, in the core of HaMakhtesh HaGadol.",
+   "sources": [
+    "Sneh, A., Bartov, Y., Rosensaft, M., 1998. Geological Map of Israel, 1:200,000. Geological Survey of Israel.",
+    "Hall, J.K., Krasheninnikov, V.A., Hirsch, F., Benjamini, C., Flexer, A. (eds.), 2005. Geological Framework of the Levant, Vol. II."
+   ],
+   "confidence": "medium"
+  },
+  "hermon": {
+   "name_en": "Hermon Formation",
+   "name_he": "תצורת חרמון",
+   "rank": "formation",
+   "group": "Arad Group",
+   "age": "Middle Jurassic",
+   "age_ma": [
+    174.1,
+    163.5
+   ],
+   "lithology": "Thick, massive to bedded grey limestone and dolomite.",
+   "thickness_m": "Several hundred m on Mt Hermon",
+   "fossils": "Corals, brachiopods, bivalves, gastropods.",
+   "environment": "Shallow carbonate platform",
+   "type_locality": "Mt Hermon",
+   "notes": "Builds the bulk of the Israeli part of Mt Hermon; strongly karstified, feeding the Jordan River springs (Banias, Dan).",
+   "sources": [
+    "Sneh, A., Bartov, Y., Rosensaft, M., 1998. Geological Map of Israel, 1:200,000. Geological Survey of Israel.",
+    "Hall, J.K., Krasheninnikov, V.A., Hirsch, F., Benjamini, C., Flexer, A. (eds.), 2005. Geological Framework of the Levant, Vol. II."
+   ],
+   "confidence": "medium"
+  },
+  "kidod": {
+   "name_en": "Kidod Formation",
+   "name_he": "תצורת כידוד",
+   "rank": "formation",
+   "group": "Arad Group",
+   "age": "Late Jurassic",
+   "age_ma": [
+    163.5,
+    157.3
+   ],
+   "lithology": "Shale and marl with thin limestone beds.",
+   "thickness_m": null,
+   "fossils": null,
+   "environment": "Marine shelf to basin",
+   "type_locality": null,
+   "notes": "Upper Jurassic shaly unit; soft and slope-forming.",
+   "sources": [
+    "Sneh, A., Bartov, Y., Rosensaft, M., 1998. Geological Map of Israel, 1:200,000. Geological Survey of Israel.",
+    "Hall, J.K., Krasheninnikov, V.A., Hirsch, F., Benjamini, C., Flexer, A. (eds.), 2005. Geological Framework of the Levant, Vol. II."
+   ],
+   "confidence": "low"
+  },
+  "beer-sheva": {
+   "name_en": "Be'er Sheva Formation",
+   "name_he": "תצורת באר שבע",
+   "rank": "formation",
+   "group": "Arad Group",
+   "age": "Late Jurassic",
+   "age_ma": [
+    163.5,
+    152.1
+   ],
+   "lithology": "Limestone, partly oolitic and reefal, with marl.",
+   "thickness_m": null,
+   "fossils": "Corals, brachiopods, bivalves, gastropods.",
+   "environment": "Shallow carbonate platform",
+   "type_locality": null,
+   "notes": "Upper Jurassic carbonate unit, mostly known from the subsurface; mapped together with the Haluza Fm. on Mt Hermon.",
+   "sources": [
+    "Sneh, A., Bartov, Y., Rosensaft, M., 1998. Geological Map of Israel, 1:200,000. Geological Survey of Israel.",
+    "Hall, J.K., Krasheninnikov, V.A., Hirsch, F., Benjamini, C., Flexer, A. (eds.), 2005. Geological Framework of the Levant, Vol. II."
+   ],
+   "confidence": "low"
+  },
+  "haluza": {
+   "name_en": "Haluza Formation",
+   "name_he": "תצורת חלוצה",
+   "rank": "formation",
+   "group": "Arad Group",
+   "age": "Late Jurassic",
+   "age_ma": [
+    157.3,
+    145.0
+   ],
+   "lithology": "Limestone and dolomite with marl.",
+   "thickness_m": null,
+   "fossils": null,
+   "environment": "Shallow carbonate platform",
+   "type_locality": null,
+   "notes": "Youngest Jurassic unit of the Arad Group, below the Early Cretaceous unconformity.",
+   "sources": [
+    "Sneh, A., Bartov, Y., Rosensaft, M., 1998. Geological Map of Israel, 1:200,000. Geological Survey of Israel.",
+    "Hall, J.K., Krasheninnikov, V.A., Hirsch, F., Benjamini, C., Flexer, A. (eds.), 2005. Geological Framework of the Levant, Vol. II."
+   ],
+   "confidence": "low"
+  },
+  "upper-jurassic": {
+   "name_en": "Upper Jurassic (undifferentiated)",
+   "name_he": "יורא עליון",
+   "rank": "unit",
+   "group": "Arad Group",
+   "age": "Late Jurassic",
+   "age_ma": [
+    163.5,
+    145.0
+   ],
+   "lithology": "Limestone, dolomite and marl, undivided.",
+   "thickness_m": null,
+   "fossils": null,
+   "environment": "Shallow marine carbonate platform",
+   "type_locality": null,
+   "notes": "Undivided Late Jurassic carbonates, shown where formations are not separated on the 1:200,000 map.",
+   "sources": [
+    "Sneh, A., Bartov, Y., Rosensaft, M., 1998. Geological Map of Israel, 1:200,000. Geological Survey of Israel."
+   ],
+   "confidence": "medium"
+  },
+  "raaf": {
+   "name_en": "Ra'af Formation",
+   "name_he": "תצורת רעף",
+   "rank": "formation",
+   "group": "Ramon Group",
+   "age": "Early Triassic",
+   "age_ma": [
+    251.9,
+    247.2
+   ],
+   "lithology": "Limestone and dolomite with shale and sandstone.",
+   "thickness_m": null,
+   "fossils": null,
+   "environment": "Shallow marine shelf",
+   "type_locality": "Nahal Ra'af, Makhtesh Ramon",
+   "notes": "Oldest rocks exposed in Makhtesh Ramon (and in Israel's sedimentary outcrops north of Eilat).",
+   "sources": [
+    "Sneh, A., Bartov, Y., Rosensaft, M., 1998. Geological Map of Israel, 1:200,000. Geological Survey of Israel.",
+    "Hall, J.K., Krasheninnikov, V.A., Hirsch, F., Benjamini, C., Flexer, A. (eds.), 2005. Geological Framework of the Levant, Vol. II."
+   ],
+   "confidence": "low"
+  },
+  "gevanim": {
+   "name_en": "Gevanim Formation",
+   "name_he": "תצורת גוונים",
+   "rank": "formation",
+   "group": "Ramon Group",
+   "age": "Early Triassic",
+   "age_ma": [
+    251.9,
+    247.2
+   ],
+   "lithology": "Varicoloured sandstone, siltstone and shale with some limestone.",
+   "thickness_m": null,
+   "fossils": "Rare; some bivalves and trace fossils.",
+   "environment": "Coastal to shallow marine with fluvial input",
+   "type_locality": "Nahal Gevanim, Makhtesh Ramon",
+   "notes": "Colourful ('Gevanim' = hues) sandstone and shale in the southwestern floor of Makhtesh Ramon.",
+   "sources": [
+    "Sneh, A., Bartov, Y., Rosensaft, M., 1998. Geological Map of Israel, 1:200,000. Geological Survey of Israel.",
+    "Hall, J.K., Krasheninnikov, V.A., Hirsch, F., Benjamini, C., Flexer, A. (eds.), 2005. Geological Framework of the Levant, Vol. II."
+   ],
+   "confidence": "medium"
+  },
+  "saharonim": {
+   "name_en": "Saharonim Formation",
+   "name_he": "תצורת סהרונים",
+   "rank": "formation",
+   "group": "Ramon Group",
+   "age": "Middle Triassic (Anisian–Ladinian)",
+   "age_ma": [
+    247.2,
+    237.0
+   ],
+   "lithology": "Limestone, dolomite and marl, well bedded.",
+   "thickness_m": null,
+   "fossils": "Ceratitid ammonoids (the famous 'Ceratites wall'), bivalves, brachiopods, gastropods, crinoids.",
+   "environment": "Shallow marine shelf",
+   "type_locality": "Saharonim, Makhtesh Ramon",
+   "notes": "Its ammonite-rich beds in Makhtesh Ramon are a protected fossil site ('Ammonite Wall').",
+   "sources": [
+    "Sneh, A., Bartov, Y., Rosensaft, M., 1998. Geological Map of Israel, 1:200,000. Geological Survey of Israel.",
+    "Hall, J.K., Krasheninnikov, V.A., Hirsch, F., Benjamini, C., Flexer, A. (eds.), 2005. Geological Framework of the Levant, Vol. II."
+   ],
+   "confidence": "medium"
+  },
+  "mohila": {
+   "name_en": "Mohila Formation",
+   "name_he": "תצורת מוחילה",
+   "rank": "formation",
+   "group": "Ramon Group",
+   "age": "Late Triassic (Carnian)",
+   "age_ma": [
+    237.0,
+    227.0
+   ],
+   "lithology": "Gypsum, dolomite, marl and shale.",
+   "thickness_m": null,
+   "fossils": "Rare; restricted fauna.",
+   "environment": "Evaporitic lagoon and sabkha",
+   "type_locality": "Makhtesh Ramon",
+   "notes": "Gypsum-bearing uppermost Triassic unit in Makhtesh Ramon; gypsum was quarried there.",
+   "sources": [
+    "Sneh, A., Bartov, Y., Rosensaft, M., 1998. Geological Map of Israel, 1:200,000. Geological Survey of Israel.",
+    "Hall, J.K., Krasheninnikov, V.A., Hirsch, F., Benjamini, C., Flexer, A. (eds.), 2005. Geological Framework of the Levant, Vol. II."
+   ],
+   "confidence": "medium"
+  }
+ },
+ "map50k": {
+  "17": [
+   "kesalon"
+  ],
+  "39": [
+   "soreq"
+  ],
+  "40": [
+   "givat-yearim"
+  ],
+  "42": [
+   "kefira"
+  ],
+  "139": [
+   "hevyon"
+  ],
+  "209": [
+   "kamon"
+  ],
+  "409": [
+   "talme-yafe"
+  ],
+  "127": [
+   "yagur"
+  ],
+  "216": [
+   "masada"
+  ],
+  "208": [
+   "hidra",
+   "rama"
+  ],
+  "128": [
+   "rama"
+  ],
+  "130": [
+   "hidra"
+  ],
+  "43": [
+   "qatana"
+  ],
+  "44": [
+   "en-qinya"
+  ],
+  "41": [
+   "tammun"
+  ],
+  "129": [
+   "ein-el-assad"
+  ],
+  "234": [
+   "hatira",
+   "nabi-said"
+  ],
+  "206": [
+   "nabi-said"
+  ],
+  "55": [
+   "hatira",
+   "nabi-said",
+   "ein-el-assad",
+   "hidra",
+   "rama"
+  ],
+  "86": [
+   "samar"
+  ],
+  "104": [
+   "avrona"
+  ],
+  "103": [
+   "amir"
+  ],
+  "308": [
+   "hatira"
+  ],
+  "191": [
+   "hatira"
+  ],
+  "190": [
+   "arod"
+  ],
+  "340": [
+   "beer-sheva",
+   "haluza"
+  ],
+  "233": [
+   "haluza"
+  ],
+  "232": [
+   "beer-sheva"
+  ],
+  "131": [
+   "kidod"
+  ],
+  "185": [
+   "hermon"
+  ],
+  "303": [
+   "zohar"
+  ],
+  "61": [
+   "mahmal"
+  ],
+  "198": [
+   "inmar"
+  ],
+  "261": [
+   "mishhor",
+   "ardon"
+  ],
+  "260": [
+   "mohila"
+  ],
+  "257": [
+   "saharonim"
+  ],
+  "192": [
+   "gevanim"
+  ],
+  "294": [
+   "raaf"
+  ]
+ },
+ "map200k": {
+  "1047": [
+   "yagur",
+   "kamon",
+   "givat-yearim",
+   "soreq",
+   "kesalon",
+   "hevyon"
+  ],
+  "1048": [
+   "judea-group"
+  ],
+  "1050": [
+   "kurnub-group"
+  ],
+  "1051": [
+   "nabi-said",
+   "ein-el-assad",
+   "hidra",
+   "rama",
+   "kefira"
+  ],
+  "1052": [
+   "beer-sheva",
+   "haluza"
+  ],
+  "1053": [
+   "kidod"
+  ],
+  "1054": [
+   "upper-jurassic"
+  ],
+  "1056": [
+   "hermon",
+   "mahmal",
+   "zohar",
+   "matmor"
+  ],
+  "1057": [
+   "mishhor",
+   "ardon"
+  ],
+  "1058": [
+   "inmar"
+  ],
+  "1060": [
+   "mohila"
+  ],
+  "1061": [
+   "saharonim"
+  ],
+  "1062": [
+   "gevanim"
+  ],
+  "1104": [
+   "raaf"
+  ]
+ }
+}

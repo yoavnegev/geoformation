@@ -1,0 +1,973 @@
+{
+ "formations": {
+  "golan": {
+   "name_en": "Golan Formation (Golan Basalt)",
+   "name_he": "תצורת גולן (בזלת הגולן)",
+   "rank": "formation",
+   "group": null,
+   "age": "Middle-Late Pleistocene",
+   "age_ma": [
+    0.8,
+    0.1
+   ],
+   "lithology": "Dark grey to black alkali olivine basalt, basanite and hawaiite flows, vesicular at flow tops, with associated scoria cones; olivine phenocrysts common.",
+   "thickness_m": "Individual flows a few m to tens of m; the formation forms a cover tens of m thick over much of the central and northern Golan",
+   "fossils": "None (igneous rock).",
+   "environment": "Subaerial fissure and cone-fed lava flows on the Golan plateau",
+   "type_locality": null,
+   "notes": "The youngest volcanic unit of the Golan, forming the boulder-strewn plateau and the line of cones in the north-central Golan (Avital, Bental, Odem). GSI 1:50,000 sheets subdivide it into named flow units (Muweisse, En Zivan, Sa'ar, Keramim, Uzeir, En Awwazim) that are mapped by source and relative age; they are lithologically similar basalts.",
+   "sources": [
+    "Mor, D., 1993. A time-table for the Levant volcanic province, according to K-Ar dating in the Golan Heights, Israel. Journal of African Earth Sciences 16, 223-234.",
+    "Sneh, A., Bartov, Y., Rosensaft, M., 1998. Geological Map of Israel, 1:200,000. Geological Survey of Israel.",
+    "GSI 1:50,000 Geological Map of Israel, Golan Heights sheets, explanatory notes."
+   ],
+   "confidence": "medium"
+  },
+  "ortal": {
+   "name_en": "Ortal Formation",
+   "name_he": "תצורת אורטל",
+   "rank": "formation",
+   "group": null,
+   "age": "Late Pliocene-Early Pleistocene",
+   "age_ma": [
+    2.2,
+    0.8
+   ],
+   "lithology": "Alkali basalt, hawaiite and basanite lava flows with scoria cones and tuffs; somewhat less olivine-rich than the overlying Golan Formation basalts.",
+   "thickness_m": null,
+   "fossils": "None (igneous rock).",
+   "environment": "Subaerial lava flows and cinder cones",
+   "type_locality": null,
+   "notes": "Intermediate-age basalts of the Golan, underlying the Golan Formation. Mapped flow units include the Dalwe and Yehudiyya flows (K-Ar ages from the Yehudiyya block span roughly 2.2-0.4 Ma) and the Shievan scoria cones. More weathered and soil-covered than the young Golan flows.",
+   "sources": [
+    "Mor, D., 1993. A time-table for the Levant volcanic province, according to K-Ar dating in the Golan Heights, Israel. Journal of African Earth Sciences 16, 223-234.",
+    "Sneh, A., Bartov, Y., Rosensaft, M., 1998. Geological Map of Israel, 1:200,000. Geological Survey of Israel.",
+    "GSI 1:50,000 Geological Map of Israel, Golan Heights sheets, explanatory notes."
+   ],
+   "confidence": "low"
+  },
+  "raqad": {
+   "name_en": "Raqad Basalt",
+   "name_he": "בזלת רקד",
+   "rank": "volcanic",
+   "group": null,
+   "age": "Late Pleistocene",
+   "age_ma": [
+    0.2,
+    0.1
+   ],
+   "lithology": "Alkali olivine basalt flows.",
+   "thickness_m": null,
+   "fossils": "None (igneous rock).",
+   "environment": "Intra-canyon lava flows that ran down the Raqad and Yarmouk valleys",
+   "type_locality": null,
+   "notes": "Erupted from vents in the southeastern Golan / upper Yarmouk area and flowed down the Raqad and Yarmouk gorges toward the Jordan Valley; forms columnar-jointed flows inside the canyons.",
+   "sources": [
+    "Segev, A. et al., 2022. Miocene to sub-recent magmatism at the intersection between the Dead Sea Transform and the Ash-Shaam volcanic field: evidence from the Yarmouk River gorge and vicinity. Geological Magazine.",
+    "Mor, D., 1993. A time-table for the Levant volcanic province, according to K-Ar dating in the Golan Heights, Israel. Journal of African Earth Sciences 16, 223-234.",
+    "Sneh, A., Bartov, Y., Rosensaft, M., 1998. Geological Map of Israel, 1:200,000. Geological Survey of Israel."
+   ],
+   "confidence": "medium"
+  },
+  "yarmouk": {
+   "name_en": "Yarmouk Basalt",
+   "name_he": "בזלת הירמוך",
+   "rank": "volcanic",
+   "group": null,
+   "age": "Middle Pleistocene",
+   "age_ma": [
+    0.8,
+    0.6
+   ],
+   "lithology": "Alkali olivine basalt flows, often columnar-jointed.",
+   "thickness_m": null,
+   "fossils": "None (igneous rock).",
+   "environment": "Intra-canyon lava flows in the Yarmouk valley",
+   "type_locality": null,
+   "notes": "Erupted from volcanoes in the upper Yarmouk gorge and flowed downstream toward the Dead Sea Transform. The 1:200,000 map groups it with the Naharayim Basalt at the Yarmouk-Jordan confluence. Good exposures in the walls of the lower Yarmouk near Hammat Gader.",
+   "sources": [
+    "Segev, A. et al., 2022. Miocene to sub-recent magmatism at the intersection between the Dead Sea Transform and the Ash-Shaam volcanic field: evidence from the Yarmouk River gorge and vicinity. Geological Magazine.",
+    "Sneh, A., Bartov, Y., Rosensaft, M., 1998. Geological Map of Israel, 1:200,000. Geological Survey of Israel."
+   ],
+   "confidence": "medium"
+  },
+  "hazbani": {
+   "name_en": "Hazbani Basalt",
+   "name_he": "בזלת החצבני",
+   "rank": "volcanic",
+   "group": null,
+   "age": "Pleistocene",
+   "age_ma": null,
+   "lithology": "Alkali olivine basalt flows.",
+   "thickness_m": null,
+   "fossils": "None (igneous rock).",
+   "environment": "Lava flows that followed the Hazbani (Snir) valley",
+   "type_locality": null,
+   "notes": "Basalt that flowed down the Hazbani (Snir) valley into the northern Hula basin; the Hazbani River flows over and cuts into it. Age within the Pleistocene is not well constrained here (the 1:200,000 Hebrew legend says Pliocene, the English says Quaternary).",
+   "sources": [
+    "Sneh, A., Bartov, Y., Rosensaft, M., 1998. Geological Map of Israel, 1:200,000. Geological Survey of Israel."
+   ],
+   "confidence": "low"
+  },
+  "avital": {
+   "name_en": "Avital Tuff",
+   "name_he": "טוף אביטל",
+   "rank": "volcanic",
+   "group": null,
+   "age": "Pleistocene",
+   "age_ma": null,
+   "lithology": "Pyroclastic tuff and scoria (lapilli, ash, volcanic bombs) erupted from the Mt. Avital cone complex.",
+   "thickness_m": null,
+   "fossils": "None (igneous rock).",
+   "environment": "Pyroclastic deposits around a cinder/composite cone",
+   "type_locality": "Mt. Avital, central Golan Heights",
+   "notes": "Part of the north-south line of young Golan cones (Avital, Bental). Reddish to black layered scoria and tuff, quarried for scoria in places.",
+   "sources": [
+    "GSI 1:50,000 Geological Map of Israel, Golan Heights sheets, explanatory notes."
+   ],
+   "confidence": "low"
+  },
+  "brekhat-ram": {
+   "name_en": "Brekhat Ram Tuff",
+   "name_he": "טוף בריכת רם",
+   "rank": "volcanic",
+   "group": null,
+   "age": "Late Pleistocene",
+   "age_ma": null,
+   "lithology": "Bedded phreatomagmatic tuff and lapilli tuff with lithic fragments, forming the rim of a maar crater.",
+   "thickness_m": null,
+   "fossils": "None (igneous rock).",
+   "environment": "Maar (explosion crater) formed by magma-water interaction",
+   "type_locality": "Brekhat Ram (Birket Ram), northern Golan near Mas'ade",
+   "notes": "Brekhat Ram is a nearly circular crater lake, generally interpreted as a maar; its tuff ring is one of the youngest volcanic features of the Golan.",
+   "sources": [
+    "GSI 1:50,000 Geological Map of Israel, Golan Heights sheets, explanatory notes.",
+    "Sneh, A., Bartov, Y., Rosensaft, M., 1998. Geological Map of Israel, 1:200,000. Geological Survey of Israel."
+   ],
+   "confidence": "low"
+  },
+  "odem": {
+   "name_en": "Odem Scoria",
+   "name_he": "סקוריה אודם",
+   "rank": "volcanic",
+   "group": null,
+   "age": "Late Pleistocene",
+   "age_ma": null,
+   "lithology": "Red to black basaltic scoria, cinders and bombs of a scoria cone.",
+   "thickness_m": null,
+   "fossils": "None (igneous rock).",
+   "environment": "Scoria (cinder) cone",
+   "type_locality": "Mt. Odem, northern Golan",
+   "notes": "Scoria of the Har Odem cone in the northern Golan; red oxidized scoria is typical. Part of the young Golan Formation cone field.",
+   "sources": [
+    "GSI 1:50,000 Geological Map of Israel, Golan Heights sheets, explanatory notes."
+   ],
+   "confidence": "low"
+  },
+  "shievan": {
+   "name_en": "Shievan Scoria",
+   "name_he": "סקוריה שיבן",
+   "rank": "volcanic",
+   "group": null,
+   "age": "Pliocene-Pleistocene",
+   "age_ma": null,
+   "lithology": "Basaltic scoria, cinders and bombs.",
+   "thickness_m": null,
+   "fossils": "None (igneous rock).",
+   "environment": "Scoria cone",
+   "type_locality": null,
+   "notes": "Scoria cone deposits assigned by GSI to the Ortal Formation in the Golan.",
+   "sources": [
+    "GSI 1:50,000 Geological Map of Israel, Golan Heights sheets, explanatory notes."
+   ],
+   "confidence": "low"
+  },
+  "bene-yehuda": {
+   "name_en": "Bene Yehuda Scoria",
+   "name_he": "סקוריה בני יהודה",
+   "rank": "volcanic",
+   "group": null,
+   "age": "Pliocene",
+   "age_ma": null,
+   "lithology": "Basaltic scoria and pyroclastics.",
+   "thickness_m": null,
+   "fossils": "None (igneous rock).",
+   "environment": "Scoria cone",
+   "type_locality": null,
+   "notes": "Pliocene scoria deposits in the southern Golan near Bene Yehuda, associated with the Cover Basalt volcanism.",
+   "sources": [
+    "GSI 1:50,000 Geological Map of Israel, Golan Heights sheets, explanatory notes."
+   ],
+   "confidence": "low"
+  },
+  "fejjas": {
+   "name_en": "Fejjas Tuff",
+   "name_he": "טוף פג'ס",
+   "rank": "volcanic",
+   "group": null,
+   "age": "Pliocene",
+   "age_ma": null,
+   "lithology": "Basaltic tuff and pyroclastic deposits.",
+   "thickness_m": null,
+   "fossils": "None (igneous rock).",
+   "environment": "Pyroclastic deposits of a volcanic vent",
+   "type_locality": null,
+   "notes": "Pliocene tuff mapped in the southern Golan, associated with the Cover Basalt phase.",
+   "sources": [
+    "GSI 1:50,000 Geological Map of Israel, Golan Heights sheets, explanatory notes."
+   ],
+   "confidence": "low"
+  },
+  "cover-basalt": {
+   "name_en": "Cover Basalt Formation",
+   "name_he": "בזלת הכיסוי",
+   "rank": "formation",
+   "group": null,
+   "age": "Early Pliocene",
+   "age_ma": [
+    5.3,
+    3.1
+   ],
+   "lithology": "Dark grey, fine-grained alkali olivine basalt flows, often weathered to spheroidal boulders and red-brown soils (terra rossa-like basalt soils).",
+   "thickness_m": "0-100 m in the southern Golan plateaus; thinner sheets in the eastern Galilee",
+   "fossils": "None (igneous rock).",
+   "environment": "Extensive subaerial plateau lava flows",
+   "type_locality": null,
+   "notes": "Extensive basalt sheet covering the southern Golan and large parts of eastern Lower Galilee (e.g. Ramat Korazim, Ramat Sirin); K-Ar/Ar-Ar ages mostly ~5.0-3.5 Ma. Forms flat plateaus with cliffs along the Kinneret and Yarmouk margins.",
+   "sources": [
+    "Heimann, A., Steinitz, G., Mor, D., Shaliv, G., 1996. The Cover Basalt Formation, its age and its regional and tectonic setting: implications from K-Ar and 40Ar/39Ar geochronology. Israel Journal of Earth Sciences 45, 55-71.",
+    "Segev, A. et al., 2022. Miocene to sub-recent magmatism at the intersection between the Dead Sea Transform and the Ash-Shaam volcanic field: evidence from the Yarmouk River gorge and vicinity. Geological Magazine.",
+    "Sneh, A., Bartov, Y., Rosensaft, M., 1998. Geological Map of Israel, 1:200,000. Geological Survey of Israel."
+   ],
+   "confidence": "medium"
+  },
+  "dalton": {
+   "name_en": "Dalton Basalt",
+   "name_he": "בזלת דלתון",
+   "rank": "volcanic",
+   "group": null,
+   "age": "Pliocene",
+   "age_ma": null,
+   "lithology": "Alkali olivine basalt flows with associated scoria and tuff from local vents.",
+   "thickness_m": null,
+   "fossils": "None (igneous rock).",
+   "environment": "Subaerial lava flows and scoria cones",
+   "type_locality": "Dalton plateau, Upper Galilee",
+   "notes": "Forms the Dalton plateau north of Safed and small outcrops near Tel Hazor; scoria and tuff of its vents are mapped separately. Probably broadly coeval with the Cover Basalt.",
+   "sources": [
+    "Sneh, A., Bartov, Y., Rosensaft, M., 1998. Geological Map of Israel, 1:200,000. Geological Survey of Israel."
+   ],
+   "confidence": "medium"
+  },
+  "amud": {
+   "name_en": "Amud Basalt",
+   "name_he": "בזלת עמוד",
+   "rank": "volcanic",
+   "group": null,
+   "age": "Pliocene",
+   "age_ma": null,
+   "lithology": "Basalt flows.",
+   "thickness_m": null,
+   "fossils": "None (igneous rock).",
+   "environment": "Subaerial lava flows",
+   "type_locality": null,
+   "notes": "Pliocene basalt mapped in the Nahal Amud area, eastern Galilee.",
+   "sources": [
+    "Sneh, A., Bartov, Y., Rosensaft, M., 1998. Geological Map of Israel, 1:200,000. Geological Survey of Israel."
+   ],
+   "confidence": "low"
+  },
+  "meshki": {
+   "name_en": "Meshki Basalt",
+   "name_he": "בזלת משקי",
+   "rank": "volcanic",
+   "group": null,
+   "age": "Pliocene",
+   "age_ma": null,
+   "lithology": "Basalt flows.",
+   "thickness_m": null,
+   "fossils": "None (igneous rock).",
+   "environment": "Subaerial lava flows",
+   "type_locality": null,
+   "notes": "Pliocene basalt flow unit mapped on a GSI 1:50,000 sheet in northern Israel; details not verified.",
+   "sources": [
+    "Sneh, A., Bartov, Y., Rosensaft, M., 1998. Geological Map of Israel, 1:200,000. Geological Survey of Israel."
+   ],
+   "confidence": "low"
+  },
+  "yarda": {
+   "name_en": "Yarda Basalt",
+   "name_he": "בזלת ירדה",
+   "rank": "volcanic",
+   "group": null,
+   "age": "Pliocene-Pleistocene",
+   "age_ma": null,
+   "lithology": "Basalt flows.",
+   "thickness_m": null,
+   "fossils": "None (igneous rock).",
+   "environment": "Subaerial lava flows",
+   "type_locality": null,
+   "notes": "Basalt flows of the Yarda area on the western margin of the Jordan Valley/Hula (Korazim region); the 1:50,000 legend maps it together with the Ruman flows.",
+   "sources": [
+    "Sneh, A., Bartov, Y., Rosensaft, M., 1998. Geological Map of Israel, 1:200,000. Geological Survey of Israel."
+   ],
+   "confidence": "low"
+  },
+  "waara": {
+   "name_en": "Wa'ara Basalt",
+   "name_he": "בזלת וערה",
+   "rank": "volcanic",
+   "group": null,
+   "age": "Pleistocene",
+   "age_ma": null,
+   "lithology": "Basalt flows.",
+   "thickness_m": null,
+   "fossils": "None (igneous rock).",
+   "environment": "Subaerial lava flows",
+   "type_locality": null,
+   "notes": "Quaternary basalt unit shown on the 1:200,000 map of northern Israel; details not verified.",
+   "sources": [
+    "Sneh, A., Bartov, Y., Rosensaft, M., 1998. Geological Map of Israel, 1:200,000. Geological Survey of Israel."
+   ],
+   "confidence": "low"
+  },
+  "lower-basalt": {
+   "name_en": "Lower Basalt Formation",
+   "name_he": "בזלת תחתונה",
+   "rank": "formation",
+   "group": null,
+   "age": "Middle Miocene",
+   "age_ma": [
+    15,
+    10
+   ],
+   "lithology": "Alkali olivine basalt flows with interbedded tuffs, scoria and paleosols; often deeply weathered.",
+   "thickness_m": null,
+   "fossils": "None (igneous rock).",
+   "environment": "Subaerial lava flows and vents",
+   "type_locality": null,
+   "notes": "The oldest of the Neogene basalts of the Galilee and Golan; K-Ar ages mostly ~14-12 Ma. Widespread in Lower Galilee (e.g. around Nahal Tavor and the Yavne'el area); a significant aquifer/aquitard in places.",
+   "sources": [
+    "Steinitz, G., Bartov, Y., Hunziker, J.C., 1978. K-Ar age determinations of some Miocene-Pliocene basalts in Israel: their significance to the tectonics of the Rift Valley. Geological Magazine 115, 329-340.",
+    "Sneh, A., Bartov, Y., Rosensaft, M., 1998. Geological Map of Israel, 1:200,000. Geological Survey of Israel."
+   ],
+   "confidence": "medium"
+  },
+  "intermediate-basalt": {
+   "name_en": "Intermediate Basalt",
+   "name_he": "בזלת תיכונה",
+   "rank": "formation",
+   "group": null,
+   "age": "Late Miocene",
+   "age_ma": [
+    9.5,
+    7
+   ],
+   "lithology": "Alkali basalt flows.",
+   "thickness_m": null,
+   "fossils": "None (igneous rock).",
+   "environment": "Subaerial lava flows",
+   "type_locality": null,
+   "notes": "Late Miocene basalts of Lower Galilee lying between the Lower Basalt and the Cover Basalt; dated ~9-7.5 Ma at the Nahal Tavor vent and roughly contemporaneous with the Um Sabune Formation.",
+   "sources": [
+    "Steinitz, G., Bartov, Y., Hunziker, J.C., 1978. K-Ar age determinations of some Miocene-Pliocene basalts in Israel: their significance to the tectonics of the Rift Valley. Geological Magazine 115, 329-340.",
+    "Sneh, A., Bartov, Y., Rosensaft, M., 1998. Geological Map of Israel, 1:200,000. Geological Survey of Israel."
+   ],
+   "confidence": "medium"
+  },
+  "neogene-basalt": {
+   "name_en": "Neogene basalts (undifferentiated)",
+   "name_he": "בזלת נאוגנית",
+   "rank": "lithology",
+   "group": null,
+   "age": "Miocene-Pliocene",
+   "age_ma": [
+    23,
+    2.6
+   ],
+   "lithology": "Basalt flows, dikes, scoria and tuff not assigned to a named unit.",
+   "thickness_m": null,
+   "fossils": "None (igneous rock).",
+   "environment": "Subaerial volcanism",
+   "type_locality": null,
+   "notes": "Catch-all map unit for Miocene-Pliocene basalts and volcanic rocks of northern Israel that are not subdivided.",
+   "sources": [
+    "Sneh, A., Bartov, Y., Rosensaft, M., 1998. Geological Map of Israel, 1:200,000. Geological Survey of Israel."
+   ],
+   "confidence": "medium"
+  },
+  "en-yahav": {
+   "name_en": "En Yahav Volcanics",
+   "name_he": "וולקני עין יהב",
+   "rank": "volcanic",
+   "group": null,
+   "age": "Pliocene",
+   "age_ma": null,
+   "lithology": "Dike and associated igneous rock; petrographically different from the typical fine-grained alkali olivine basalts of the north.",
+   "thickness_m": null,
+   "fossils": "None (igneous rock).",
+   "environment": "Intrusive/volcanic activity along the Arava rift",
+   "type_locality": "En Yahav, central Arava",
+   "notes": "Small magmatic occurrence in the central Arava; a K-Ar age of ~2.7 Ma was reported for the En Yahav dike.",
+   "sources": [
+    "Steinitz, G., Bartov, Y., Hunziker, J.C., 1978. K-Ar age determinations of some Miocene-Pliocene basalts in Israel: their significance to the tectonics of the Rift Valley. Geological Magazine 115, 329-340."
+   ],
+   "confidence": "low"
+  },
+  "neogene-intrusives": {
+   "name_en": "Neogene intrusive rocks",
+   "name_he": "סלעי מחדר נאוגניים",
+   "rank": "intrusion",
+   "group": null,
+   "age": "Miocene",
+   "age_ma": [
+    23,
+    5.3
+   ],
+   "lithology": "Basaltic dikes, sills, plugs and associated pyroclastics/vent breccias.",
+   "thickness_m": null,
+   "fossils": "None (igneous rock).",
+   "environment": "Shallow intrusions and feeder vents",
+   "type_locality": null,
+   "notes": "Feeder dikes and plugs of the Miocene basalts, e.g. in Lower Galilee; dikes often stand out as dark ribs or weather into low troughs.",
+   "sources": [
+    "Sneh, A., Bartov, Y., Rosensaft, M., 1998. Geological Map of Israel, 1:200,000. Geological Survey of Israel."
+   ],
+   "confidence": "medium"
+  },
+  "volcanic-vent": {
+   "name_en": "Volcanic vent",
+   "name_he": "לוע וולקני",
+   "rank": "volcanic",
+   "group": null,
+   "age": null,
+   "age_ma": null,
+   "lithology": "Vent-filling basalt, agglomerate, scoria and tuff marking an eruption centre.",
+   "thickness_m": null,
+   "fossils": "None (igneous rock).",
+   "environment": "Eruptive centre (cone, plug or vent)",
+   "type_locality": null,
+   "notes": "Point/area symbol for a volcanic eruption centre. GSI 1:50,000 sheets in the Golan grade vents into classes V(I)-V(V), which appear to rank vents by relative age or preservation; the exact class definitions should be checked in the sheet legend.",
+   "sources": [
+    "GSI 1:50,000 Geological Map of Israel, Golan Heights sheets, explanatory notes."
+   ],
+   "confidence": "low"
+  },
+  "volcanic-cone": {
+   "name_en": "Volcanic cone (Quaternary)",
+   "name_he": "חרוט וולקני",
+   "rank": "volcanic",
+   "group": null,
+   "age": "Pleistocene",
+   "age_ma": null,
+   "lithology": "Basaltic scoria, cinders, bombs and tuff building a cone.",
+   "thickness_m": null,
+   "fossils": "None (igneous rock).",
+   "environment": "Scoria cone",
+   "type_locality": null,
+   "notes": "Quaternary scoria cones, mainly the chain of cones in the northern and central Golan (e.g. Avital, Bental, Odem, Hermonit).",
+   "sources": [
+    "Sneh, A., Bartov, Y., Rosensaft, M., 1998. Geological Map of Israel, 1:200,000. Geological Survey of Israel."
+   ],
+   "confidence": "medium"
+  },
+  "ramon-basalt": {
+   "name_en": "Ramon Basalt",
+   "name_he": "בזלת רמון",
+   "rank": "volcanic",
+   "group": "Kurnub Group",
+   "age": "Early Cretaceous (Aptian)",
+   "age_ma": [
+    121.4,
+    113
+   ],
+   "lithology": "Dark alkali basalt flows and pyroclastics, interbedded with the Kurnub sandstones.",
+   "thickness_m": null,
+   "fossils": "None (igneous rock).",
+   "environment": "Continental subaerial lava flows and vents",
+   "type_locality": "Makhtesh Ramon",
+   "notes": "Part of the Early Cretaceous Ramon magmatic complex exposed in the floor of Makhtesh Ramon. The GSI 1:50,000 map also delineates a basalt lava lake filling a collapse caldera within this complex.",
+   "sources": [
+    "Segev, A., Weissbrod, T., Lang, B., 2005. 40Ar/39Ar dating of the Aptian-Albian igneous rocks in Makhtesh Ramon (Negev, Israel) and its stratigraphic implications. Cretaceous Research 26.",
+    "GSI 1:50,000 Geological Map of Israel, Har Ramon sheet, explanatory notes.",
+    "Sneh, A., Bartov, Y., Rosensaft, M., 1998. Geological Map of Israel, 1:200,000. Geological Survey of Israel."
+   ],
+   "confidence": "medium"
+  },
+  "mesozoic-intrusives": {
+   "name_en": "Mesozoic intrusive rocks",
+   "name_he": "סלעי מחדר מזוזואים",
+   "rank": "intrusion",
+   "group": null,
+   "age": "Late Jurassic-Early Cretaceous",
+   "age_ma": [
+    150,
+    113
+   ],
+   "lithology": "Alkaline intrusives: dikes, sills, laccoliths and plugs of basanite, gabbro, essexite, syenite and trachyte; often altered.",
+   "thickness_m": null,
+   "fossils": "None (igneous rock).",
+   "environment": "Shallow intrusions",
+   "type_locality": "Makhtesh Ramon",
+   "notes": "Best exposed in Makhtesh Ramon (Gavnunim, Har Arif), where syenite-trachyte bodies are dated ~123 Ma; older trachytic bodies are kaolinized. Heat from intrusions baked the host sandstone (e.g. prismatic 'Carpentry' sandstone at HaMinsara). Mapped laccoliths are dome-shaped intrusions that arched the overlying strata.",
+   "sources": [
+    "Segev, A., Weissbrod, T., Lang, B., 2005. 40Ar/39Ar dating of the Aptian-Albian igneous rocks in Makhtesh Ramon (Negev, Israel) and its stratigraphic implications. Cretaceous Research 26.",
+    "GSI 1:50,000 Geological Map of Israel, Har Ramon sheet, explanatory notes.",
+    "Sneh, A., Bartov, Y., Rosensaft, M., 1998. Geological Map of Israel, 1:200,000. Geological Survey of Israel."
+   ],
+   "confidence": "medium"
+  },
+  "shen-ramon": {
+   "name_en": "Shen Ramon intrusion",
+   "name_he": "שן רמון",
+   "rank": "intrusion",
+   "group": null,
+   "age": "Early Cretaceous",
+   "age_ma": null,
+   "lithology": "Dark alkaline igneous intrusive body.",
+   "thickness_m": null,
+   "fossils": "None (igneous rock).",
+   "environment": "Shallow intrusion",
+   "type_locality": "Shen Ramon, western Makhtesh Ramon",
+   "notes": "A conspicuous dark hill ('Ramon's Tooth') in the western makhtesh formed of magma that solidified underground and was exhumed by erosion.",
+   "sources": [
+    "GSI 1:50,000 Geological Map of Israel, Har Ramon sheet, explanatory notes."
+   ],
+   "confidence": "low"
+  },
+  "diatreme-breccia": {
+   "name_en": "Mesozoic diatreme volcanic breccia",
+   "name_he": "ברקציה וולקנית של דיאטרמה",
+   "rank": "volcanic",
+   "group": null,
+   "age": "Mesozoic",
+   "age_ma": null,
+   "lithology": "Volcanic breccia filling explosion pipes: angular fragments of host rock and volcanic material in a tuffaceous matrix.",
+   "thickness_m": null,
+   "fossils": "None (igneous rock).",
+   "environment": "Explosive vent (diatreme)",
+   "type_locality": null,
+   "notes": "Pipe-shaped vent fills cutting the sedimentary sequence; common in the Makhtesh Ramon magmatic complex.",
+   "sources": [
+    "GSI 1:50,000 Geological Map of Israel, Har Ramon sheet, explanatory notes.",
+    "Sneh, A., Bartov, Y., Rosensaft, M., 1998. Geological Map of Israel, 1:200,000. Geological Survey of Israel."
+   ],
+   "confidence": "low"
+  },
+  "lower-cretaceous-volcanics": {
+   "name_en": "Lower Cretaceous volcanics and sedimentary sequence",
+   "name_he": "סלעים וולקנוקלסטים",
+   "rank": "lithology",
+   "group": "Kurnub Group",
+   "age": "Early Cretaceous",
+   "age_ma": [
+    145,
+    100.5
+   ],
+   "lithology": "Basalt flows, tuffs and volcaniclastic beds interbedded with sandstone, shale and limestone.",
+   "thickness_m": null,
+   "fossils": "Rare in the volcanic beds; sedimentary interbeds may contain plant remains or marine fossils.",
+   "environment": "Continental to shallow-marine with intermittent volcanism",
+   "type_locality": null,
+   "notes": "Early Cretaceous volcanism of the Levant magmatic province, exposed in northern Israel (Galilee, Hermon, Samaria) and the Negev (Makhtesh Ramon).",
+   "sources": [
+    "Sneh, A., Bartov, Y., Rosensaft, M., 1998. Geological Map of Israel, 1:200,000. Geological Survey of Israel."
+   ],
+   "confidence": "medium"
+  },
+  "tayassir": {
+   "name_en": "Tayassir Volcanics",
+   "name_he": "וולקני תיאסיר",
+   "rank": "volcanic",
+   "group": "Kurnub Group",
+   "age": "Early Cretaceous",
+   "age_ma": [
+    145,
+    100.5
+   ],
+   "lithology": "Basalt flows and volcaniclastic rocks.",
+   "thickness_m": null,
+   "fossils": "None (igneous rock).",
+   "environment": "Subaerial to shallow-marine volcanism",
+   "type_locality": "Tayasir area, northern Samaria (near Tubas)",
+   "notes": "Lower Cretaceous volcanics exposed in the northeastern Samaria anticlines.",
+   "sources": [
+    "Sneh, A., Bartov, Y., Rosensaft, M., 1998. Geological Map of Israel, 1:200,000. Geological Survey of Israel."
+   ],
+   "confidence": "low"
+  },
+  "upper-cretaceous-volcanics": {
+   "name_en": "Upper Cretaceous volcanics (undifferentiated)",
+   "name_he": "וולקניים, קרטיקון עליון",
+   "rank": "lithology",
+   "group": "Judea Group",
+   "age": "Late Albian-Campanian",
+   "age_ma": [
+    105,
+    80
+   ],
+   "lithology": "Basalt, tuff, pyroclastic breccia and volcaniclastics, interbedded with carbonates.",
+   "thickness_m": null,
+   "fossils": "None (igneous rock).",
+   "environment": "Submarine to emergent volcanic islands on a carbonate platform",
+   "type_locality": "Mount Carmel",
+   "notes": "Mostly the Mount Carmel and Umm el Fahm volcanic centres. Weathered tuffs give dark soils; the Kishon river alluvium sourced from these volcanics yields the mineral 'Carmel sapphire' and other xenocrysts.",
+   "sources": [
+    "Segev, A. et al., 2002. Stratigraphic, geochronologic and paleomagnetic constraints on Late Cretaceous volcanism in northern Israel. Israel Journal of Earth Sciences 51.",
+    "Sneh, A., Bartov, Y., Rosensaft, M., 1998. Geological Map of Israel, 1:200,000. Geological Survey of Israel."
+   ],
+   "confidence": "medium"
+  },
+  "tavasim": {
+   "name_en": "Tavasim Tuff",
+   "name_he": "טוף טווסים",
+   "rank": "volcanic",
+   "group": "Judea Group",
+   "age": "Late Albian-Early Cenomanian",
+   "age_ma": [
+    105,
+    98
+   ],
+   "lithology": "Pyroclastic tuff and lapilli tuff, partly reworked, interbedded with carbonates.",
+   "thickness_m": null,
+   "fossils": "None in the tuff itself; dated by calcareous nannofossils in borehole cores.",
+   "environment": "Submarine/littoral volcanism on a carbonate platform",
+   "type_locality": "Tavasim area, Mount Carmel",
+   "notes": "One of the older Carmel volcanic units (V2), dated biostratigraphically as Late Albian to Early Cenomanian.",
+   "sources": [
+    "Segev, A. et al., 2002. Stratigraphic, geochronologic and paleomagnetic constraints on Late Cretaceous volcanism in northern Israel. Israel Journal of Earth Sciences 51."
+   ],
+   "confidence": "medium"
+  },
+  "maharal": {
+   "name_en": "Kerem Maharal Tuff",
+   "name_he": "טוף מהרל",
+   "rank": "volcanic",
+   "group": "Judea Group",
+   "age": "Early Cenomanian",
+   "age_ma": [
+    100,
+    96
+   ],
+   "lithology": "Pyroclastic tuff and breccia with amphibole crystals.",
+   "thickness_m": null,
+   "fossils": "None (igneous rock).",
+   "environment": "Volcanic islands/atolls on a carbonate platform",
+   "type_locality": "Kerem Maharal, southern Mount Carmel",
+   "notes": "Oldest Cenomanian volcanic unit of Mount Carmel, at the base of the Chalk Complex; amphibole Ar-Ar age ~97 Ma.",
+   "sources": [
+    "Segev, A. et al., 2002. Stratigraphic, geochronologic and paleomagnetic constraints on Late Cretaceous volcanism in northern Israel. Israel Journal of Earth Sciences 51."
+   ],
+   "confidence": "medium"
+  },
+  "shefeya": {
+   "name_en": "Shefeya Volcanics",
+   "name_he": "וולקני שפייה",
+   "rank": "volcanic",
+   "group": "Judea Group",
+   "age": "Cenomanian",
+   "age_ma": null,
+   "lithology": "Basaltic tuff, pyroclastics and lava.",
+   "thickness_m": null,
+   "fossils": "None (igneous rock).",
+   "environment": "Submarine to emergent volcanism",
+   "type_locality": "Shefeya, near Zikhron Ya'akov, southern Carmel",
+   "notes": "Late Cretaceous volcanic unit of southern Mount Carmel; age within the Cenomanian not verified.",
+   "sources": [
+    "Sneh, A., Bartov, Y., Rosensaft, M., 1998. Geological Map of Israel, 1:200,000. Geological Survey of Israel."
+   ],
+   "confidence": "low"
+  },
+  "bat-shelomo": {
+   "name_en": "Bat Shelomo Tuff",
+   "name_he": "טוף בת שלמה",
+   "rank": "volcanic",
+   "group": "Mount Scopus Group",
+   "age": "Santonian-Campanian",
+   "age_ma": [
+    84,
+    80
+   ],
+   "lithology": "Pyroclastic tuff with amphibole.",
+   "thickness_m": null,
+   "fossils": "None (igneous rock).",
+   "environment": "Volcanic vent within a chalk sea",
+   "type_locality": "Bat Shelomo, southern Carmel",
+   "notes": "The youngest Mesozoic volcanic unit in the Carmel area (amphibole Ar-Ar ~82 Ma), so it is Senonian rather than Cenomanian.",
+   "sources": [
+    "Segev, A. et al., 2002. Stratigraphic, geochronologic and paleomagnetic constraints on Late Cretaceous volcanism in northern Israel. Israel Journal of Earth Sciences 51."
+   ],
+   "confidence": "medium"
+  },
+  "umm-el-fahm": {
+   "name_en": "Umm el Fahm Tuff",
+   "name_he": "טוף אום אל פחם",
+   "rank": "volcanic",
+   "group": "Judea Group",
+   "age": "Cenomanian",
+   "age_ma": null,
+   "lithology": "Pyroclastic tuff, partly altered.",
+   "thickness_m": null,
+   "fossils": "None (igneous rock).",
+   "environment": "Submarine/emergent volcanism on a carbonate platform",
+   "type_locality": "Umm el Fahm, Ramat Menashe/Wadi Ara",
+   "notes": "Cretaceous volcanic unit of the Umm el Fahm uplift; the 'd' in the symbol suggests GSI assigns it to the Daliyya Formation.",
+   "sources": [
+    "Sneh, A., Bartov, Y., Rosensaft, M., 1998. Geological Map of Israel, 1:200,000. Geological Survey of Israel."
+   ],
+   "confidence": "low"
+  },
+  "me-ammi": {
+   "name_en": "Me Ammi Basalt",
+   "name_he": "בזלת מי-עמי",
+   "rank": "volcanic",
+   "group": "Judea Group",
+   "age": "Cenomanian",
+   "age_ma": null,
+   "lithology": "Basalt flows/intrusions.",
+   "thickness_m": null,
+   "fossils": "None (igneous rock).",
+   "environment": "Submarine/emergent volcanism on a carbonate platform",
+   "type_locality": "Me Ammi, Umm el Fahm area",
+   "notes": "Cretaceous basalt of the Umm el Fahm uplift, associated with the Umm el Fahm Tuff.",
+   "sources": [
+    "Sneh, A., Bartov, Y., Rosensaft, M., 1998. Geological Map of Israel, 1:200,000. Geological Survey of Israel."
+   ],
+   "confidence": "low"
+  },
+  "triassic-basalt": {
+   "name_en": "Triassic basalt (Saharonim Basalt)",
+   "name_he": "בזלת טריאסית",
+   "rank": "intrusion",
+   "group": null,
+   "age": "Late Triassic-Early Jurassic",
+   "age_ma": [
+    213,
+    202
+   ],
+   "lithology": "Basalt bodies within gypsum layers of the Mohilla Formation.",
+   "thickness_m": null,
+   "fossils": "None (igneous rock).",
+   "environment": "Shallow intrusions (sills) in evaporitic sediments",
+   "type_locality": "Near En Saharonim, southeastern Makhtesh Ramon",
+   "notes": "Small discontinuous bodies; Ar-Ar/K-Ar ages ~213-202 Ma and contact maturation of overlying clays indicate shallow intrusion rather than flows.",
+   "sources": [
+    "Baer, G. et al., 1995. The Saharonim Basalt: a late Triassic-early Jurassic intrusion in southeastern Makhtesh Ramon, Israel. Israel Journal of Earth Sciences 44.",
+    "GSI 1:50,000 Geological Map of Israel, Har Ramon sheet, explanatory notes."
+   ],
+   "confidence": "medium"
+  }
+ },
+ "map50k": {
+  "325": [
+   "golan"
+  ],
+  "226": [
+   "golan"
+  ],
+  "253": [
+   "golan"
+  ],
+  "252": [
+   "golan"
+  ],
+  "152": [
+   "raqad"
+  ],
+  "324": [
+   "avital"
+  ],
+  "230": [
+   "brekhat-ram"
+  ],
+  "153": [
+   "golan"
+  ],
+  "154": [
+   "golan"
+  ],
+  "322": [
+   "odem"
+  ],
+  "258": [
+   "golan"
+  ],
+  "155": [
+   "yarmouk"
+  ],
+  "225": [
+   "hazbani"
+  ],
+  "339": [
+   "ortal"
+  ],
+  "227": [
+   "shievan",
+   "ortal"
+  ],
+  "265": [
+   "amud"
+  ],
+  "102": [
+   "dalton"
+  ],
+  "9": [
+   "neogene-basalt"
+  ],
+  "372": [
+   "en-yahav"
+  ],
+  "224": [
+   "meshki"
+  ],
+  "281": [
+   "yarda"
+  ],
+  "157": [
+   "ortal"
+  ],
+  "158": [
+   "bene-yehuda"
+  ],
+  "361": [
+   "dalton"
+  ],
+  "142": [
+   "cover-basalt"
+  ],
+  "160": [
+   "fejjas"
+  ],
+  "144": [
+   "intermediate-basalt"
+  ],
+  "147": [
+   "lower-basalt"
+  ],
+  "408": [
+   "bat-shelomo"
+  ],
+  "344": [
+   "umm-el-fahm"
+  ],
+  "345": [
+   "me-ammi"
+  ],
+  "407": [
+   "shefeya"
+  ],
+  "405": [
+   "tavasim"
+  ],
+  "404": [
+   "maharal"
+  ],
+  "379": [
+   "volcanic-vent"
+  ],
+  "380": [
+   "volcanic-vent"
+  ],
+  "375": [
+   "volcanic-vent"
+  ],
+  "376": [
+   "volcanic-vent"
+  ],
+  "377": [
+   "volcanic-vent"
+  ],
+  "378": [
+   "volcanic-vent"
+  ],
+  "527": [
+   "volcanic-vent"
+  ],
+  "109": [
+   "lower-cretaceous-volcanics"
+  ],
+  "203": [
+   "neogene-intrusives"
+  ],
+  "219": [
+   "tayassir"
+  ],
+  "236": [
+   "lower-cretaceous-volcanics"
+  ],
+  "196": [
+   "ramon-basalt"
+  ],
+  "235": [
+   "mesozoic-intrusives"
+  ],
+  "88": [
+   "diatreme-breccia"
+  ],
+  "89": [
+   "lower-cretaceous-volcanics",
+   "mesozoic-intrusives"
+  ],
+  "514": [
+   "ramon-basalt"
+  ],
+  "262": [
+   "mesozoic-intrusives"
+  ],
+  "513": [
+   "shen-ramon"
+  ],
+  "507": [
+   "triassic-basalt"
+  ]
+ },
+ "map200k": {
+  "1016": [
+   "volcanic-cone"
+  ],
+  "1017": [
+   "waara"
+  ],
+  "1018": [
+   "golan",
+   "raqad"
+  ],
+  "1019": [
+   "cover-basalt",
+   "ortal"
+  ],
+  "1020": [
+   "lower-basalt",
+   "intermediate-basalt"
+  ],
+  "1021": [
+   "neogene-basalt"
+  ],
+  "1022": [
+   "upper-cretaceous-volcanics"
+  ],
+  "1023": [
+   "lower-cretaceous-volcanics",
+   "tayassir"
+  ],
+  "1077": [
+   "mesozoic-intrusives",
+   "diatreme-breccia"
+  ],
+  "1078": [
+   "neogene-intrusives"
+  ],
+  "1081": [
+   "yarmouk"
+  ],
+  "1082": [
+   "yarda"
+  ],
+  "1083": [
+   "hazbani"
+  ],
+  "1084": [
+   "dalton"
+  ]
+ }
+}

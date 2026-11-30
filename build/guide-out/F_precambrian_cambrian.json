@@ -1,0 +1,1599 @@
+{
+ "formations": {
+  "yam-suf-group": {
+   "name_en": "Yam Suf Group",
+   "name_he": "חבורת ים סוף",
+   "rank": "group",
+   "group": null,
+   "age": "Cambrian",
+   "age_ma": [
+    530,
+    490
+   ],
+   "lithology": "Arkosic conglomerate and sandstone, dolomite, shale and siltstone, subarkose and quartz arenite; overall upward-fining then coarsening clastic succession with a carbonate interval (Timna Fm.)",
+   "thickness_m": null,
+   "fossils": "Sparse; mainly trace fossils. Cambrian trilobites are known from the equivalent Burj Fm. in Jordan.",
+   "environment": "Fluvial (braided) to coastal and shallow-marine/intertidal, recording the Cambrian transgression from the north",
+   "type_locality": "Timna and Elat region, southern Arava",
+   "notes": "Formations, bottom to top: Amudei Shelomo, Timna, Shehoret, Netafim. Lies unconformably on the peneplained Precambrian basement; the flat contact is spectacularly visible at Timna and around Elat. Equivalent to the Ram Group (Salib, Burj, Umm Ishrin, Disi) in Jordan.",
+   "sources": [
+    "Sneh, A., Bartov, Y., Rosensaft, M., 1998. Geological Map of Israel, 1:200,000. Geological Survey of Israel.",
+    "Geological Survey of Israel, 1:50,000 Geological Map of Israel, Elat sheet, explanatory notes.",
+    "Beyth, M., Eyal, Y., Garfunkel, Z., 2014. The geology of the northern tip of the Arabian-Nubian Shield. Journal of African Earth Sciences 99, 332-341."
+   ],
+   "confidence": "medium"
+  },
+  "amudei-shelomo": {
+   "name_en": "Amudei Shelomo Formation",
+   "name_he": "תצורת עמודי שלמה",
+   "rank": "formation",
+   "group": "Yam Suf Group",
+   "age": "Early Cambrian",
+   "age_ma": [
+    530,
+    510
+   ],
+   "lithology": "Pebbly arkose and arkosic sandstone with conglomerate lenses; red, brown and purple, cross-bedded",
+   "thickness_m": null,
+   "fossils": "Unfossiliferous",
+   "environment": "Braided-river (alluvial) deposits on the eroded basement",
+   "type_locality": "Amudei Shelomo (Solomon's Pillars), Timna Valley",
+   "notes": "Sculpted by weathering into 'Solomon's Pillars' at Timna Park, its namesake. Rests directly on the deeply weathered Precambrian granitoids.",
+   "sources": [
+    "Sneh, A., Bartov, Y., Rosensaft, M., 1998. Geological Map of Israel, 1:200,000. Geological Survey of Israel.",
+    "Geological Survey of Israel, 1:50,000 Geological Map of Israel, Elat sheet, explanatory notes.",
+    "Beyth, M., Eyal, Y., Garfunkel, Z., 2014. The geology of the northern tip of the Arabian-Nubian Shield. Journal of African Earth Sciences 99, 332-341."
+   ],
+   "confidence": "medium"
+  },
+  "timna": {
+   "name_en": "Timna Formation",
+   "name_he": "תצורת תמנע",
+   "rank": "formation",
+   "group": "Yam Suf Group",
+   "age": "Early to Middle Cambrian",
+   "age_ma": [
+    515,
+    500
+   ],
+   "lithology": "Dolomite and sandy dolomite, shale, siltstone and subarkose; dolomites pass laterally into manganese-rich sandstones",
+   "thickness_m": null,
+   "fossils": "Sparse; trace fossils. Cambrian trilobites occur in the equivalent Burj Fm. in Jordan.",
+   "environment": "Shallow marine to tidal-flat (first marine incursion of the Cambrian sea)",
+   "type_locality": "Timna Valley",
+   "notes": "Host of the Cu and Mn mineralization of Timna; ancient copper mines and smelting sites cut it. Where the sandy facies develops it is 2-3 times thinner than the dolomitic facies.",
+   "sources": [
+    "Sneh, A., Bartov, Y., Rosensaft, M., 1998. Geological Map of Israel, 1:200,000. Geological Survey of Israel.",
+    "Geological Survey of Israel, 1:50,000 Geological Map of Israel, Elat sheet, explanatory notes.",
+    "Beyth, M., Eyal, Y., Garfunkel, Z., 2014. The geology of the northern tip of the Arabian-Nubian Shield. Journal of African Earth Sciences 99, 332-341."
+   ],
+   "confidence": "medium"
+  },
+  "shehoret": {
+   "name_en": "Shehoret Formation",
+   "name_he": "תצורת שחורת",
+   "rank": "formation",
+   "group": "Yam Suf Group",
+   "age": "Middle Cambrian",
+   "age_ma": [
+    509,
+    497
+   ],
+   "lithology": "Fine-grained subarkose and siltstone, cross-bedded; colourful (white, red, purple, variegated)",
+   "thickness_m": null,
+   "fossils": "Rare; mainly trace fossils",
+   "environment": "Coastal, intertidal to fluvial-deltaic",
+   "type_locality": "Nahal Shehoret, north of Elat",
+   "notes": "GSI 1:50,000 maps divide it into Variegated (רב גוני), White (לבן) and Multicolored (צבעוני) members, all folded into this entry. Forms the colourful sandstone cliffs and canyons of Nahal Shehoret and Timna.",
+   "sources": [
+    "Sneh, A., Bartov, Y., Rosensaft, M., 1998. Geological Map of Israel, 1:200,000. Geological Survey of Israel.",
+    "Geological Survey of Israel, 1:50,000 Geological Map of Israel, Elat sheet, explanatory notes.",
+    "Beyth, M., Eyal, Y., Garfunkel, Z., 2014. The geology of the northern tip of the Arabian-Nubian Shield. Journal of African Earth Sciences 99, 332-341."
+   ],
+   "confidence": "medium"
+  },
+  "netafim": {
+   "name_en": "Netafim Formation",
+   "name_he": "תצורת נטפים",
+   "rank": "formation",
+   "group": "Yam Suf Group",
+   "age": "Middle to Late Cambrian",
+   "age_ma": [
+    505,
+    490
+   ],
+   "lithology": "Quartz arenite (mature, light-coloured quartz sandstone)",
+   "thickness_m": null,
+   "fossils": "Rare",
+   "environment": "Coastal, intertidal",
+   "type_locality": "Netafim area, Elat mountains",
+   "notes": "Uppermost unit of the Yam Suf Group in Israel; overlain unconformably by Lower Cretaceous (Kurnub) sandstones. Named after the Netafim area near Elat.",
+   "sources": [
+    "Sneh, A., Bartov, Y., Rosensaft, M., 1998. Geological Map of Israel, 1:200,000. Geological Survey of Israel.",
+    "Geological Survey of Israel, 1:50,000 Geological Map of Israel, Elat sheet, explanatory notes.",
+    "Beyth, M., Eyal, Y., Garfunkel, Z., 2014. The geology of the northern tip of the Arabian-Nubian Shield. Journal of African Earth Sciences 99, 332-341."
+   ],
+   "confidence": "low"
+  },
+  "elat-schist": {
+   "name_en": "Elat Schist",
+   "name_he": "שיסט אילת",
+   "rank": "lithology",
+   "group": null,
+   "age": "Neoproterozoic (Tonian); protolith ~800 Ma or older",
+   "age_ma": [
+    950,
+    780
+   ],
+   "lithology": "Metapelitic and psammitic schist (quartz-biotite-muscovite, with garnet, staurolite, sillimanite locally), amphibolite-facies",
+   "thickness_m": null,
+   "fossils": "None (metamorphic rock)",
+   "environment": "Island-arc-margin sediments metamorphosed during the first orogenic phase",
+   "type_locality": "Elat mountains",
+   "notes": "Oldest rock in Israel; dark, finely foliated, sparkling with mica. Intruded by numerous dikes and by the Elat granites; well exposed in the Elat mountains (Nahal Shelomo, Nahal Netafim).",
+   "sources": [
+    "Sneh, A., Bartov, Y., Rosensaft, M., 1998. Geological Map of Israel, 1:200,000. Geological Survey of Israel.",
+    "Geological Survey of Israel, 1:50,000 Geological Map of Israel, Elat sheet, explanatory notes.",
+    "Beyth, M., Eyal, Y., Garfunkel, Z., 2014. The geology of the northern tip of the Arabian-Nubian Shield. Journal of African Earth Sciences 99, 332-341."
+   ],
+   "confidence": "medium"
+  },
+  "roded-schist": {
+   "name_en": "Roded Schist",
+   "name_he": "שיסט רודד",
+   "rank": "lithology",
+   "group": null,
+   "age": "Neoproterozoic",
+   "age_ma": [
+    950,
+    620
+   ],
+   "lithology": "Pelitic to psammitic schist of the Roded block",
+   "thickness_m": null,
+   "fossils": "None (metamorphic rock)",
+   "environment": "Metasediments of the arc stage",
+   "type_locality": "Roded block (Nahal Roded), north of Elat",
+   "notes": "Part of the Roded metamorphic complex together with Roded gneiss, migmatite and amphibolite; correlated with the Elat Schist.",
+   "sources": [
+    "Sneh, A., Bartov, Y., Rosensaft, M., 1998. Geological Map of Israel, 1:200,000. Geological Survey of Israel.",
+    "Geological Survey of Israel, 1:50,000 Geological Map of Israel, Elat sheet, explanatory notes.",
+    "Beyth, M., Eyal, Y., Garfunkel, Z., 2014. The geology of the northern tip of the Arabian-Nubian Shield. Journal of African Earth Sciences 99, 332-341."
+   ],
+   "confidence": "low"
+  },
+  "taba-gneiss": {
+   "name_en": "Taba Gneiss",
+   "name_he": "גנייס טאבה",
+   "rank": "lithology",
+   "group": null,
+   "age": "Neoproterozoic (Tonian)",
+   "age_ma": [
+    800,
+    740
+   ],
+   "lithology": "Banded orthogneiss (granitic to tonalitic), quartz-feldspar-biotite",
+   "thickness_m": null,
+   "fossils": "None (metamorphic rock)",
+   "environment": "Deformed arc granitoids",
+   "type_locality": "Taba area, south of Elat",
+   "notes": "Exposed near the Taba border crossing and the southern Elat coast. Strongly banded light-dark gneiss cut by dikes.",
+   "sources": [
+    "Sneh, A., Bartov, Y., Rosensaft, M., 1998. Geological Map of Israel, 1:200,000. Geological Survey of Israel.",
+    "Geological Survey of Israel, 1:50,000 Geological Map of Israel, Elat sheet, explanatory notes.",
+    "Beyth, M., Eyal, Y., Garfunkel, Z., 2014. The geology of the northern tip of the Arabian-Nubian Shield. Journal of African Earth Sciences 99, 332-341."
+   ],
+   "confidence": "medium"
+  },
+  "roded-gneiss": {
+   "name_en": "Roded Gneiss",
+   "name_he": "גנייס רודד",
+   "rank": "lithology",
+   "group": null,
+   "age": "Neoproterozoic",
+   "age_ma": [
+    800,
+    620
+   ],
+   "lithology": "Quartz-dioritic to granitic gneiss",
+   "thickness_m": null,
+   "fossils": "None (metamorphic rock)",
+   "environment": "Deformed plutonic rocks",
+   "type_locality": "Roded block",
+   "notes": "Includes the Roded quartz-diorite gneiss of the 1:200,000 legend.",
+   "sources": [
+    "Sneh, A., Bartov, Y., Rosensaft, M., 1998. Geological Map of Israel, 1:200,000. Geological Survey of Israel.",
+    "Geological Survey of Israel, 1:50,000 Geological Map of Israel, Elat sheet, explanatory notes.",
+    "Beyth, M., Eyal, Y., Garfunkel, Z., 2014. The geology of the northern tip of the Arabian-Nubian Shield. Journal of African Earth Sciences 99, 332-341."
+   ],
+   "confidence": "low"
+  },
+  "granitic-gneiss": {
+   "name_en": "Granitic Gneiss",
+   "name_he": "גנייס גרניטי",
+   "rank": "lithology",
+   "group": null,
+   "age": "Neoproterozoic (Tonian)",
+   "age_ma": [
+    800,
+    740
+   ],
+   "lithology": "Foliated granitic orthogneiss (Elat granitic gneiss)",
+   "thickness_m": null,
+   "fossils": "None (metamorphic rock)",
+   "environment": "Deformed arc granitoids",
+   "type_locality": null,
+   "notes": "Light-coloured, banded; part of the old metamorphic basement of the Elat massif.",
+   "sources": [
+    "Sneh, A., Bartov, Y., Rosensaft, M., 1998. Geological Map of Israel, 1:200,000. Geological Survey of Israel.",
+    "Geological Survey of Israel, 1:50,000 Geological Map of Israel, Elat sheet, explanatory notes.",
+    "Beyth, M., Eyal, Y., Garfunkel, Z., 2014. The geology of the northern tip of the Arabian-Nubian Shield. Journal of African Earth Sciences 99, 332-341."
+   ],
+   "confidence": "medium"
+  },
+  "roded-migmatite": {
+   "name_en": "Roded Migmatite",
+   "name_he": "מיגמטיט רודד",
+   "rank": "lithology",
+   "group": null,
+   "age": "Neoproterozoic",
+   "age_ma": null,
+   "lithology": "Migmatite: schist/gneiss with granitic leucosome veins and lenses",
+   "thickness_m": null,
+   "fossils": "None (metamorphic rock)",
+   "environment": "Partial melting at high-grade metamorphism",
+   "type_locality": "Roded block",
+   "notes": "Swirled light and dark banding; part of the Roded metamorphic complex.",
+   "sources": [
+    "Sneh, A., Bartov, Y., Rosensaft, M., 1998. Geological Map of Israel, 1:200,000. Geological Survey of Israel.",
+    "Geological Survey of Israel, 1:50,000 Geological Map of Israel, Elat sheet, explanatory notes.",
+    "Beyth, M., Eyal, Y., Garfunkel, Z., 2014. The geology of the northern tip of the Arabian-Nubian Shield. Journal of African Earth Sciences 99, 332-341."
+   ],
+   "confidence": "low"
+  },
+  "amphibolite": {
+   "name_en": "Amphibolite (metabasite)",
+   "name_he": "אמפיבוליט (מטהבזיט)",
+   "rank": "lithology",
+   "group": null,
+   "age": "Neoproterozoic",
+   "age_ma": null,
+   "lithology": "Dark hornblende-plagioclase amphibolite and metagabbro",
+   "thickness_m": null,
+   "fossils": "None (metamorphic rock)",
+   "environment": "Metamorphosed basic intrusions/flows",
+   "type_locality": null,
+   "notes": "Generic 1:200,000 unit covering the Shahmon and Roded amphibolites.",
+   "sources": [
+    "Sneh, A., Bartov, Y., Rosensaft, M., 1998. Geological Map of Israel, 1:200,000. Geological Survey of Israel.",
+    "Geological Survey of Israel, 1:50,000 Geological Map of Israel, Elat sheet, explanatory notes.",
+    "Beyth, M., Eyal, Y., Garfunkel, Z., 2014. The geology of the northern tip of the Arabian-Nubian Shield. Journal of African Earth Sciences 99, 332-341."
+   ],
+   "confidence": "medium"
+  },
+  "shahmon-amphibolite": {
+   "name_en": "Shahmon Amphibolite (metagabbro)",
+   "name_he": "אמפיבוליט שחמון",
+   "rank": "lithology",
+   "group": null,
+   "age": "Neoproterozoic (Cryogenian)",
+   "age_ma": [
+    650,
+    640
+   ],
+   "lithology": "Amphibolite and metagabbro, dark green to black",
+   "thickness_m": null,
+   "fossils": "None (metamorphic rock)",
+   "environment": "Metamorphosed basic intrusion (late arc stage)",
+   "type_locality": "Har Shahmon, Elat",
+   "notes": "Dated ~640-650 Ma. Dark bodies within the Elat granite/schist terrain near the Shahmon neighbourhood of Elat.",
+   "sources": [
+    "Sneh, A., Bartov, Y., Rosensaft, M., 1998. Geological Map of Israel, 1:200,000. Geological Survey of Israel.",
+    "Geological Survey of Israel, 1:50,000 Geological Map of Israel, Elat sheet, explanatory notes.",
+    "Beyth, M., Eyal, Y., Garfunkel, Z., 2014. The geology of the northern tip of the Arabian-Nubian Shield. Journal of African Earth Sciences 99, 332-341."
+   ],
+   "confidence": "medium"
+  },
+  "roded-amphibolite": {
+   "name_en": "Roded Amphibolite",
+   "name_he": "אמפיבוליט רודד",
+   "rank": "lithology",
+   "group": null,
+   "age": "Neoproterozoic",
+   "age_ma": null,
+   "lithology": "Amphibolite (metabasite)",
+   "thickness_m": null,
+   "fossils": "None (metamorphic rock)",
+   "environment": "Metamorphosed basic rock",
+   "type_locality": "Roded block",
+   "notes": "Part of the Roded metamorphic complex.",
+   "sources": [
+    "Sneh, A., Bartov, Y., Rosensaft, M., 1998. Geological Map of Israel, 1:200,000. Geological Survey of Israel.",
+    "Geological Survey of Israel, 1:50,000 Geological Map of Israel, Elat sheet, explanatory notes.",
+    "Beyth, M., Eyal, Y., Garfunkel, Z., 2014. The geology of the northern tip of the Arabian-Nubian Shield. Journal of African Earth Sciences 99, 332-341."
+   ],
+   "confidence": "low"
+  },
+  "roded-quartz-diorite": {
+   "name_en": "Roded Quartz Diorite",
+   "name_he": "קוורץ דיוריט רודד",
+   "rank": "intrusion",
+   "group": null,
+   "age": "Neoproterozoic (Cryogenian-Ediacaran)",
+   "age_ma": [
+    640,
+    630
+   ],
+   "lithology": "Medium-grained hornblende-biotite quartz diorite, partly gneissic",
+   "thickness_m": null,
+   "fossils": "None (igneous rock)",
+   "environment": "Calc-alkaline batholithic intrusion",
+   "type_locality": "Roded block",
+   "notes": "Emplaced ~630-640 Ma during the batholithic stage.",
+   "sources": [
+    "Sneh, A., Bartov, Y., Rosensaft, M., 1998. Geological Map of Israel, 1:200,000. Geological Survey of Israel.",
+    "Geological Survey of Israel, 1:50,000 Geological Map of Israel, Elat sheet, explanatory notes.",
+    "Beyth, M., Eyal, Y., Garfunkel, Z., 2014. The geology of the northern tip of the Arabian-Nubian Shield. Journal of African Earth Sciences 99, 332-341."
+   ],
+   "confidence": "medium"
+  },
+  "elat-granite": {
+   "name_en": "Elat Granite",
+   "name_he": "גרניט אילת",
+   "rank": "intrusion",
+   "group": null,
+   "age": "Neoproterozoic (Ediacaran)",
+   "age_ma": [
+    635,
+    610
+   ],
+   "lithology": "Coarse-grained, calc-alkaline, peraluminous biotite granite, often slightly gneissic",
+   "thickness_m": null,
+   "fossils": "None (igneous rock)",
+   "environment": "Post-collisional calc-alkaline pluton",
+   "type_locality": "Elat mountains",
+   "notes": "Dated ~620 Ma. Pink-grey coarse granite weathering to grus and rounded tors; widespread in the Elat mountains.",
+   "sources": [
+    "Sneh, A., Bartov, Y., Rosensaft, M., 1998. Geological Map of Israel, 1:200,000. Geological Survey of Israel.",
+    "Geological Survey of Israel, 1:50,000 Geological Map of Israel, Elat sheet, explanatory notes.",
+    "Beyth, M., Eyal, Y., Garfunkel, Z., 2014. The geology of the northern tip of the Arabian-Nubian Shield. Journal of African Earth Sciences 99, 332-341."
+   ],
+   "confidence": "medium"
+  },
+  "shahmon-granite": {
+   "name_en": "Shahmon Granite",
+   "name_he": "גרניט שחמון",
+   "rank": "intrusion",
+   "group": null,
+   "age": "Neoproterozoic (Cryogenian-Ediacaran)",
+   "age_ma": [
+    640,
+    620
+   ],
+   "lithology": "Fine- to medium-grained gneissic granite",
+   "thickness_m": null,
+   "fossils": "None (igneous rock)",
+   "environment": "Calc-alkaline batholithic intrusion",
+   "type_locality": "Shahmon, Elat",
+   "notes": "Formerly lumped with the coarser Elat granite.",
+   "sources": [
+    "Sneh, A., Bartov, Y., Rosensaft, M., 1998. Geological Map of Israel, 1:200,000. Geological Survey of Israel.",
+    "Geological Survey of Israel, 1:50,000 Geological Map of Israel, Elat sheet, explanatory notes.",
+    "Beyth, M., Eyal, Y., Garfunkel, Z., 2014. The geology of the northern tip of the Arabian-Nubian Shield. Journal of African Earth Sciences 99, 332-341."
+   ],
+   "confidence": "medium"
+  },
+  "yehoshafat-granite": {
+   "name_en": "Yehoshafat Granite",
+   "name_he": "גרניט יהושפט",
+   "rank": "intrusion",
+   "group": null,
+   "age": "Neoproterozoic (Ediacaran)",
+   "age_ma": [
+    610,
+    600
+   ],
+   "lithology": "Pink to red alkaline (alkali-feldspar) granite",
+   "thickness_m": null,
+   "fossils": "None (igneous rock)",
+   "environment": "Intracratonic, extensional alkaline intrusion",
+   "type_locality": "Har Yehoshafat, Elat mountains",
+   "notes": "Dated ~605 Ma; intrudes the Elat granite. Reddish, blocky outcrops.",
+   "sources": [
+    "Sneh, A., Bartov, Y., Rosensaft, M., 1998. Geological Map of Israel, 1:200,000. Geological Survey of Israel.",
+    "Geological Survey of Israel, 1:50,000 Geological Map of Israel, Elat sheet, explanatory notes.",
+    "Beyth, M., Eyal, Y., Garfunkel, Z., 2014. The geology of the northern tip of the Arabian-Nubian Shield. Journal of African Earth Sciences 99, 332-341."
+   ],
+   "confidence": "medium"
+  },
+  "roded-granite-porphyry": {
+   "name_en": "Roded Granite Porphyry",
+   "name_he": "גרניט פורפיר רודד",
+   "rank": "intrusion",
+   "group": null,
+   "age": "Neoproterozoic (Ediacaran)",
+   "age_ma": [
+    610,
+    580
+   ],
+   "lithology": "Granite porphyry: feldspar and quartz phenocrysts in a fine matrix",
+   "thickness_m": null,
+   "fossils": "None (igneous rock)",
+   "environment": "Shallow intrusion of the extensional stage",
+   "type_locality": "Roded block",
+   "notes": "Part of the late alkaline-to-calc-alkaline magmatism.",
+   "sources": [
+    "Sneh, A., Bartov, Y., Rosensaft, M., 1998. Geological Map of Israel, 1:200,000. Geological Survey of Israel.",
+    "Geological Survey of Israel, 1:50,000 Geological Map of Israel, Elat sheet, explanatory notes.",
+    "Beyth, M., Eyal, Y., Garfunkel, Z., 2014. The geology of the northern tip of the Arabian-Nubian Shield. Journal of African Earth Sciences 99, 332-341."
+   ],
+   "confidence": "low"
+  },
+  "timna-granite": {
+   "name_en": "Timna Alkali Granite",
+   "name_he": "גרניט תמנע אלקלי",
+   "rank": "intrusion",
+   "group": null,
+   "age": "Neoproterozoic (Ediacaran)",
+   "age_ma": [
+    610,
+    580
+   ],
+   "lithology": "Pink-red alkali-feldspar granite",
+   "thickness_m": null,
+   "fossils": "None (igneous rock)",
+   "environment": "Extensional alkaline intrusion",
+   "type_locality": "Timna Valley",
+   "notes": "Part of the Timna igneous complex exposed in the core of the Timna Valley, beneath the Cambrian unconformity.",
+   "sources": [
+    "Sneh, A., Bartov, Y., Rosensaft, M., 1998. Geological Map of Israel, 1:200,000. Geological Survey of Israel.",
+    "Geological Survey of Israel, 1:50,000 Geological Map of Israel, Elat sheet, explanatory notes.",
+    "Beyth, M., Eyal, Y., Garfunkel, Z., 2014. The geology of the northern tip of the Arabian-Nubian Shield. Journal of African Earth Sciences 99, 332-341."
+   ],
+   "confidence": "medium"
+  },
+  "timna-granite-porphyry": {
+   "name_en": "Timna Granite Porphyry",
+   "name_he": "גרניט פורפיר תמנע",
+   "rank": "intrusion",
+   "group": null,
+   "age": "Neoproterozoic (Ediacaran)",
+   "age_ma": [
+    610,
+    580
+   ],
+   "lithology": "Granite porphyry",
+   "thickness_m": null,
+   "fossils": "None (igneous rock)",
+   "environment": "Shallow intrusion",
+   "type_locality": "Timna Valley",
+   "notes": "Part of the Timna igneous complex. Mapping of 50k unit 'Granite porphyry' (γpt) to Timna is inferred from the symbol.",
+   "sources": [
+    "Sneh, A., Bartov, Y., Rosensaft, M., 1998. Geological Map of Israel, 1:200,000. Geological Survey of Israel.",
+    "Geological Survey of Israel, 1:50,000 Geological Map of Israel, Elat sheet, explanatory notes.",
+    "Beyth, M., Eyal, Y., Garfunkel, Z., 2014. The geology of the northern tip of the Arabian-Nubian Shield. Journal of African Earth Sciences 99, 332-341."
+   ],
+   "confidence": "low"
+  },
+  "timna-monzodiorite": {
+   "name_en": "Timna Monzodiorite",
+   "name_he": "מונזודיוריט תמנע",
+   "rank": "intrusion",
+   "group": null,
+   "age": "Neoproterozoic (Ediacaran)",
+   "age_ma": [
+    620,
+    600
+   ],
+   "lithology": "Grey, medium-grained monzodiorite",
+   "thickness_m": null,
+   "fossils": "None (igneous rock)",
+   "environment": "Plutonic intrusion",
+   "type_locality": "Timna Valley",
+   "notes": "Main mafic-intermediate member of the Timna igneous complex; forms the dark lowlands of the Timna core.",
+   "sources": [
+    "Sneh, A., Bartov, Y., Rosensaft, M., 1998. Geological Map of Israel, 1:200,000. Geological Survey of Israel.",
+    "Geological Survey of Israel, 1:50,000 Geological Map of Israel, Elat sheet, explanatory notes.",
+    "Beyth, M., Eyal, Y., Garfunkel, Z., 2014. The geology of the northern tip of the Arabian-Nubian Shield. Journal of African Earth Sciences 99, 332-341."
+   ],
+   "confidence": "low"
+  },
+  "quartz-monzodiorite": {
+   "name_en": "Quartz Monzodiorite",
+   "name_he": "קוורץ מונזודיוריט",
+   "rank": "intrusion",
+   "group": null,
+   "age": "Neoproterozoic (Ediacaran)",
+   "age_ma": null,
+   "lithology": "Quartz monzodiorite",
+   "thickness_m": null,
+   "fossils": "None (igneous rock)",
+   "environment": "Plutonic intrusion",
+   "type_locality": null,
+   "notes": "Intermediate plutonic rock of the Timna igneous complex.",
+   "sources": [
+    "Sneh, A., Bartov, Y., Rosensaft, M., 1998. Geological Map of Israel, 1:200,000. Geological Survey of Israel.",
+    "Geological Survey of Israel, 1:50,000 Geological Map of Israel, Elat sheet, explanatory notes.",
+    "Beyth, M., Eyal, Y., Garfunkel, Z., 2014. The geology of the northern tip of the Arabian-Nubian Shield. Journal of African Earth Sciences 99, 332-341."
+   ],
+   "confidence": "low"
+  },
+  "olivine-norite": {
+   "name_en": "Olivine Norite",
+   "name_he": "אוליבין נוריט",
+   "rank": "intrusion",
+   "group": null,
+   "age": "Neoproterozoic",
+   "age_ma": null,
+   "lithology": "Olivine norite (olivine-orthopyroxene gabbroic rock), dark",
+   "thickness_m": null,
+   "fossils": "None (igneous rock)",
+   "environment": "Mafic plutonic intrusion",
+   "type_locality": null,
+   "notes": "Small mafic body; mapped on the Timna area 1:50,000 legend.",
+   "sources": [
+    "Sneh, A., Bartov, Y., Rosensaft, M., 1998. Geological Map of Israel, 1:200,000. Geological Survey of Israel.",
+    "Geological Survey of Israel, 1:50,000 Geological Map of Israel, Elat sheet, explanatory notes.",
+    "Beyth, M., Eyal, Y., Garfunkel, Z., 2014. The geology of the northern tip of the Arabian-Nubian Shield. Journal of African Earth Sciences 99, 332-341."
+   ],
+   "confidence": "low"
+  },
+  "gabbro-diorite": {
+   "name_en": "Gabbro, diorite and other basic rocks",
+   "name_he": "גברו, דיוריט וסלעים בסיסיים אחרים",
+   "rank": "lithology",
+   "group": null,
+   "age": "Neoproterozoic",
+   "age_ma": null,
+   "lithology": "Gabbro, norite, diorite",
+   "thickness_m": null,
+   "fossils": "None (igneous rock)",
+   "environment": "Mafic plutonic intrusions",
+   "type_locality": null,
+   "notes": "Generic 1:200,000 unit.",
+   "sources": [
+    "Sneh, A., Bartov, Y., Rosensaft, M., 1998. Geological Map of Israel, 1:200,000. Geological Survey of Israel."
+   ],
+   "confidence": "medium"
+  },
+  "syenite-monzonite": {
+   "name_en": "Syenite, monzonite and other intermediate rocks",
+   "name_he": "סייניט, מונזוניט וסלעי ביניים אחרים",
+   "rank": "lithology",
+   "group": null,
+   "age": "Neoproterozoic",
+   "age_ma": null,
+   "lithology": "Syenite, quartz syenite, monzonite, monzodiorite",
+   "thickness_m": null,
+   "fossils": "None (igneous rock)",
+   "environment": "Intermediate plutonic intrusions",
+   "type_locality": null,
+   "notes": "Generic 1:200,000 unit; includes Amram and Timna intermediate plutons.",
+   "sources": [
+    "Sneh, A., Bartov, Y., Rosensaft, M., 1998. Geological Map of Israel, 1:200,000. Geological Survey of Israel."
+   ],
+   "confidence": "medium"
+  },
+  "amram-monzonite": {
+   "name_en": "Amram Monzonite",
+   "name_he": "מונזוניט עמרם",
+   "rank": "intrusion",
+   "group": null,
+   "age": "Neoproterozoic (Ediacaran)",
+   "age_ma": [
+    610,
+    580
+   ],
+   "lithology": "Monzonite",
+   "thickness_m": null,
+   "fossils": "None (igneous rock)",
+   "environment": "Plutonic part of the Amram igneous complex",
+   "type_locality": "Har Amram",
+   "notes": "Part of the late-Neoproterozoic Amram massif, south of Timna.",
+   "sources": [
+    "Sneh, A., Bartov, Y., Rosensaft, M., 1998. Geological Map of Israel, 1:200,000. Geological Survey of Israel.",
+    "Geological Survey of Israel, 1:50,000 Geological Map of Israel, Elat sheet, explanatory notes.",
+    "Beyth, M., Eyal, Y., Garfunkel, Z., 2014. The geology of the northern tip of the Arabian-Nubian Shield. Journal of African Earth Sciences 99, 332-341."
+   ],
+   "confidence": "low"
+  },
+  "amram-quartz-syenite": {
+   "name_en": "Amram Quartz Syenite",
+   "name_he": "קוורץ סיאניט עמרם",
+   "rank": "intrusion",
+   "group": null,
+   "age": "Neoproterozoic (Ediacaran)",
+   "age_ma": [
+    610,
+    580
+   ],
+   "lithology": "Quartz syenite",
+   "thickness_m": null,
+   "fossils": "None (igneous rock)",
+   "environment": "Plutonic part of the Amram igneous complex",
+   "type_locality": "Har Amram",
+   "notes": "Part of the Amram massif.",
+   "sources": [
+    "Sneh, A., Bartov, Y., Rosensaft, M., 1998. Geological Map of Israel, 1:200,000. Geological Survey of Israel.",
+    "Geological Survey of Israel, 1:50,000 Geological Map of Israel, Elat sheet, explanatory notes.",
+    "Beyth, M., Eyal, Y., Garfunkel, Z., 2014. The geology of the northern tip of the Arabian-Nubian Shield. Journal of African Earth Sciences 99, 332-341."
+   ],
+   "confidence": "low"
+  },
+  "amram-granite-porphyry": {
+   "name_en": "Amram Granite Porphyry",
+   "name_he": "גרניט פורפיר עמרם",
+   "rank": "intrusion",
+   "group": null,
+   "age": "Neoproterozoic (Ediacaran)",
+   "age_ma": [
+    610,
+    580
+   ],
+   "lithology": "Granite porphyry",
+   "thickness_m": null,
+   "fossils": "None (igneous rock)",
+   "environment": "Shallow intrusion",
+   "type_locality": "Har Amram",
+   "notes": "Part of the Amram massif.",
+   "sources": [
+    "Sneh, A., Bartov, Y., Rosensaft, M., 1998. Geological Map of Israel, 1:200,000. Geological Survey of Israel.",
+    "Geological Survey of Israel, 1:50,000 Geological Map of Israel, Elat sheet, explanatory notes.",
+    "Beyth, M., Eyal, Y., Garfunkel, Z., 2014. The geology of the northern tip of the Arabian-Nubian Shield. Journal of African Earth Sciences 99, 332-341."
+   ],
+   "confidence": "low"
+  },
+  "amram-rhyolite": {
+   "name_en": "Amram Rhyolite",
+   "name_he": "ריוליט עמרם",
+   "rank": "volcanic",
+   "group": null,
+   "age": "Neoproterozoic (Ediacaran)",
+   "age_ma": [
+    610,
+    580
+   ],
+   "lithology": "Rhyolite flows and quartz porphyry, red to purple",
+   "thickness_m": null,
+   "fossils": "None (igneous rock)",
+   "environment": "Subaerial silicic volcanism of the extensional stage",
+   "type_locality": "Har Amram",
+   "notes": "Forms the rugged, dark-red peaks of Har Amram and the Amram Pillars area.",
+   "sources": [
+    "Sneh, A., Bartov, Y., Rosensaft, M., 1998. Geological Map of Israel, 1:200,000. Geological Survey of Israel.",
+    "Geological Survey of Israel, 1:50,000 Geological Map of Israel, Elat sheet, explanatory notes.",
+    "Beyth, M., Eyal, Y., Garfunkel, Z., 2014. The geology of the northern tip of the Arabian-Nubian Shield. Journal of African Earth Sciences 99, 332-341."
+   ],
+   "confidence": "low"
+  },
+  "amram-ignimbrites": {
+   "name_en": "Amram Ignimbrites and Agglomerates",
+   "name_he": "איגנימבריטים ואגלומרטים",
+   "rank": "volcanic",
+   "group": null,
+   "age": "Neoproterozoic (Ediacaran)",
+   "age_ma": [
+    610,
+    580
+   ],
+   "lithology": "Ignimbrites (welded tuffs) and volcanic agglomerates",
+   "thickness_m": null,
+   "fossils": "None (igneous rock)",
+   "environment": "Explosive silicic volcanism",
+   "type_locality": "Har Amram",
+   "notes": "Pyroclastic part of the Amram volcanic sequence; key 'amram' assignment inferred from symbol πai.",
+   "sources": [
+    "Sneh, A., Bartov, Y., Rosensaft, M., 1998. Geological Map of Israel, 1:200,000. Geological Survey of Israel.",
+    "Geological Survey of Israel, 1:50,000 Geological Map of Israel, Elat sheet, explanatory notes.",
+    "Beyth, M., Eyal, Y., Garfunkel, Z., 2014. The geology of the northern tip of the Arabian-Nubian Shield. Journal of African Earth Sciences 99, 332-341."
+   ],
+   "confidence": "low"
+  },
+  "rhyolitic-quartz-porphyry": {
+   "name_en": "Rhyolitic Quartz Porphyry",
+   "name_he": "קוורץ פורפיר ריוליטי",
+   "rank": "lithology",
+   "group": null,
+   "age": "Neoproterozoic (Ediacaran)",
+   "age_ma": [
+    610,
+    580
+   ],
+   "lithology": "Rhyolite and quartz porphyry",
+   "thickness_m": null,
+   "fossils": "None (igneous rock)",
+   "environment": "Silicic volcanism and shallow intrusions",
+   "type_locality": null,
+   "notes": "Generic 1:200,000 unit.",
+   "sources": [
+    "Sneh, A., Bartov, Y., Rosensaft, M., 1998. Geological Map of Israel, 1:200,000. Geological Survey of Israel."
+   ],
+   "confidence": "medium"
+  },
+  "ramat-yotam-volcanics": {
+   "name_en": "Ramat Yotam Silicic Volcanic Rocks",
+   "name_he": "סלעים וולקנים חמוצים של רמת יותם",
+   "rank": "volcanic",
+   "group": null,
+   "age": "Neoproterozoic (Ediacaran)",
+   "age_ma": [
+    610,
+    580
+   ],
+   "lithology": "Silicic volcanic rocks: rhyolite, ignimbrite, tuff",
+   "thickness_m": null,
+   "fossils": "None (igneous rock)",
+   "environment": "Subaerial silicic volcanism",
+   "type_locality": "Ramat Yotam, north of Elat",
+   "notes": "Part of the late-Neoproterozoic volcanic cover of the Elat area.",
+   "sources": [
+    "Sneh, A., Bartov, Y., Rosensaft, M., 1998. Geological Map of Israel, 1:200,000. Geological Survey of Israel.",
+    "Geological Survey of Israel, 1:50,000 Geological Map of Israel, Elat sheet, explanatory notes.",
+    "Beyth, M., Eyal, Y., Garfunkel, Z., 2014. The geology of the northern tip of the Arabian-Nubian Shield. Journal of African Earth Sciences 99, 332-341."
+   ],
+   "confidence": "low"
+  },
+  "givat-shehoret-volcanics": {
+   "name_en": "Givat Shehoret Volcanic Complex",
+   "name_he": "קומפלקס וולקני אנדזיטי וטרכיטי של גבעת שחורת",
+   "rank": "volcanic",
+   "group": null,
+   "age": "Neoproterozoic (Ediacaran)",
+   "age_ma": [
+    610,
+    580
+   ],
+   "lithology": "Andesitic and trachytic flows, tuffs and volcaniclastics",
+   "thickness_m": null,
+   "fossils": "None (igneous rock)",
+   "environment": "Subaerial intermediate volcanism",
+   "type_locality": "Givot Shehoret, Elat region",
+   "notes": "Studied in detail by GSI (Peltz, 1995). Dark volcanic hills north of Elat.",
+   "sources": [
+    "Sneh, A., Bartov, Y., Rosensaft, M., 1998. Geological Map of Israel, 1:200,000. Geological Survey of Israel.",
+    "Geological Survey of Israel, 1:50,000 Geological Map of Israel, Elat sheet, explanatory notes.",
+    "Peltz, S., 1995. Lithology and volcanic stratigraphy of Givot Shehoret, Elat region. Geological Survey of Israel Report TR-GSI/10/95."
+   ],
+   "confidence": "low"
+  },
+  "basalt-andesite-flows": {
+   "name_en": "Basalt, Andesite and Trachyte Flows and Tuffs",
+   "name_he": "קילוחי בזלת אנדזיטית וטרכיטית וטוף",
+   "rank": "volcanic",
+   "group": null,
+   "age": "Neoproterozoic (Ediacaran)",
+   "age_ma": [
+    610,
+    580
+   ],
+   "lithology": "Basaltic, andesitic and trachytic lava flows and tuffs",
+   "thickness_m": null,
+   "fossils": "None (igneous rock)",
+   "environment": "Subaerial volcanism",
+   "type_locality": null,
+   "notes": "Late-Neoproterozoic mafic-intermediate volcanics interbedded with the molasse conglomerates.",
+   "sources": [
+    "Sneh, A., Bartov, Y., Rosensaft, M., 1998. Geological Map of Israel, 1:200,000. Geological Survey of Israel.",
+    "Geological Survey of Israel, 1:50,000 Geological Map of Israel, Elat sheet, explanatory notes.",
+    "Beyth, M., Eyal, Y., Garfunkel, Z., 2014. The geology of the northern tip of the Arabian-Nubian Shield. Journal of African Earth Sciences 99, 332-341."
+   ],
+   "confidence": "low"
+  },
+  "dyke-country": {
+   "name_en": "Dyke Country",
+   "name_he": "אזור דייקים",
+   "rank": "lithology",
+   "group": null,
+   "age": "Neoproterozoic (mostly Ediacaran, ~610-585 Ma)",
+   "age_ma": [
+    610,
+    585
+   ],
+   "lithology": "Dense dike swarms (andesite, dacite, rhyolite, basalt, composite dikes) making up most of the rock, with screens of schist and granite",
+   "thickness_m": null,
+   "fossils": "None (igneous rock)",
+   "environment": "Crustal extension with intense dike intrusion",
+   "type_locality": null,
+   "notes": "Area where dikes are so dense the host rock is barely visible; striking parallel dark and red stripes on the hills of the Elat mountains.",
+   "sources": [
+    "Sneh, A., Bartov, Y., Rosensaft, M., 1998. Geological Map of Israel, 1:200,000. Geological Survey of Israel.",
+    "Geological Survey of Israel, 1:50,000 Geological Map of Israel, Elat sheet, explanatory notes.",
+    "Beyth, M., Eyal, Y., Garfunkel, Z., 2014. The geology of the northern tip of the Arabian-Nubian Shield. Journal of African Earth Sciences 99, 332-341."
+   ],
+   "confidence": "medium"
+  },
+  "elat-conglomerate": {
+   "name_en": "Elat Conglomerate",
+   "name_he": "קונגלומרט אילת",
+   "rank": "formation",
+   "group": null,
+   "age": "Late Neoproterozoic (Ediacaran), ~580 Ma",
+   "age_ma": [
+    590,
+    575
+   ],
+   "lithology": "Poorly sorted polymict conglomerate with boulders of local granite, schist and volcanics; arkosic sandstone lenses",
+   "thickness_m": null,
+   "fossils": "Unfossiliferous",
+   "environment": "Alluvial-fan molasse in fault-bounded basins",
+   "type_locality": "Elat mountains",
+   "notes": "Its youngest zircons (~580 Ma) mark the end of igneous activity in the region. Later cut by dikes and overlain by volcanics.",
+   "sources": [
+    "Sneh, A., Bartov, Y., Rosensaft, M., 1998. Geological Map of Israel, 1:200,000. Geological Survey of Israel.",
+    "Geological Survey of Israel, 1:50,000 Geological Map of Israel, Elat sheet, explanatory notes.",
+    "Beyth, M., Eyal, Y., Garfunkel, Z., 2014. The geology of the northern tip of the Arabian-Nubian Shield. Journal of African Earth Sciences 99, 332-341."
+   ],
+   "confidence": "medium"
+  },
+  "roded-conglomerate": {
+   "name_en": "Roded Conglomerate",
+   "name_he": "קונגלומרט רודד",
+   "rank": "formation",
+   "group": null,
+   "age": "Late Neoproterozoic (Ediacaran)",
+   "age_ma": null,
+   "lithology": "Polymict conglomerate (molasse)",
+   "thickness_m": null,
+   "fossils": "Unfossiliferous",
+   "environment": "Alluvial-fan molasse",
+   "type_locality": "Roded area",
+   "notes": "Correlated with the Elat Conglomerate on the 1:200,000 map.",
+   "sources": [
+    "Sneh, A., Bartov, Y., Rosensaft, M., 1998. Geological Map of Israel, 1:200,000. Geological Survey of Israel.",
+    "Geological Survey of Israel, 1:50,000 Geological Map of Israel, Elat sheet, explanatory notes.",
+    "Beyth, M., Eyal, Y., Garfunkel, Z., 2014. The geology of the northern tip of the Arabian-Nubian Shield. Journal of African Earth Sciences 99, 332-341."
+   ],
+   "confidence": "low"
+  },
+  "mapalim": {
+   "name_en": "Mapalim Formation",
+   "name_he": "תצורת מפלים",
+   "rank": "formation",
+   "group": null,
+   "age": "Late Neoproterozoic (Ediacaran)",
+   "age_ma": null,
+   "lithology": null,
+   "thickness_m": null,
+   "fossils": "Unfossiliferous",
+   "environment": "Late-Neoproterozoic volcano-sedimentary/molasse sequence (inferred)",
+   "type_locality": null,
+   "notes": "Mapped with the late-Precambrian conglomerates on the GSI 1:50,000 Elat sheet; lithology details not verified.",
+   "sources": [
+    "Sneh, A., Bartov, Y., Rosensaft, M., 1998. Geological Map of Israel, 1:200,000. Geological Survey of Israel.",
+    "Geological Survey of Israel, 1:50,000 Geological Map of Israel, Elat sheet, explanatory notes.",
+    "Beyth, M., Eyal, Y., Garfunkel, Z., 2014. The geology of the northern tip of the Arabian-Nubian Shield. Journal of African Earth Sciences 99, 332-341."
+   ],
+   "confidence": "low"
+  },
+  "abu-saqa-schist": {
+   "name_en": "Abu Saq'a Schist (Jordan)",
+   "name_he": "שיסט אבו-סקעא",
+   "rank": "lithology",
+   "group": null,
+   "age": "Neoproterozoic",
+   "age_ma": null,
+   "lithology": "Schist (metasediments)",
+   "thickness_m": null,
+   "fossils": "None (metamorphic rock)",
+   "environment": null,
+   "type_locality": null,
+   "notes": "Aqaba Complex, SW Jordan; correlative of the Elat Schist.",
+   "sources": [
+    "Sneh, A., Bartov, Y., Rosensaft, M., 1998. Geological Map of Israel, 1:200,000. Geological Survey of Israel."
+   ],
+   "confidence": "low"
+  },
+  "abu-barqa": {
+   "name_en": "Abu Barqa Metasediments (Jordan)",
+   "name_he": "מטהסדימנטים אבו-ברקה",
+   "rank": "lithology",
+   "group": null,
+   "age": "Neoproterozoic",
+   "age_ma": null,
+   "lithology": "Metamorphosed sedimentary rocks",
+   "thickness_m": null,
+   "fossils": "None (metamorphic rock)",
+   "environment": null,
+   "type_locality": null,
+   "notes": "Aqaba Complex, Wadi Araba margin.",
+   "sources": [
+    "Sneh, A., Bartov, Y., Rosensaft, M., 1998. Geological Map of Israel, 1:200,000. Geological Survey of Israel."
+   ],
+   "confidence": "low"
+  },
+  "buseinat-gneiss": {
+   "name_en": "Buseinat Gneiss (Jordan)",
+   "name_he": "גנייס בוסיינט",
+   "rank": "lithology",
+   "group": null,
+   "age": "Neoproterozoic",
+   "age_ma": null,
+   "lithology": "Gneiss",
+   "thickness_m": null,
+   "fossils": "None (metamorphic rock)",
+   "environment": null,
+   "type_locality": null,
+   "notes": "Aqaba Complex.",
+   "sources": [
+    "Sneh, A., Bartov, Y., Rosensaft, M., 1998. Geological Map of Israel, 1:200,000. Geological Survey of Israel."
+   ],
+   "confidence": "low"
+  },
+  "duhayla-hornblendite": {
+   "name_en": "Duhayla Hornblendite (Jordan)",
+   "name_he": "הורנבלנדיט דוחיילה",
+   "rank": "intrusion",
+   "group": null,
+   "age": "Neoproterozoic",
+   "age_ma": null,
+   "lithology": "Hornblendite (ultramafic)",
+   "thickness_m": null,
+   "fossils": "None (igneous rock)",
+   "environment": null,
+   "type_locality": null,
+   "notes": "Aqaba Complex.",
+   "sources": [
+    "Sneh, A., Bartov, Y., Rosensaft, M., 1998. Geological Map of Israel, 1:200,000. Geological Survey of Israel."
+   ],
+   "confidence": "low"
+  },
+  "darba-tonalite": {
+   "name_en": "Darba Tonalite (Jordan)",
+   "name_he": "טונליט דרבה",
+   "rank": "intrusion",
+   "group": null,
+   "age": "Neoproterozoic",
+   "age_ma": null,
+   "lithology": "Tonalite",
+   "thickness_m": null,
+   "fossils": "None (igneous rock)",
+   "environment": null,
+   "type_locality": null,
+   "notes": "Aqaba Complex.",
+   "sources": [
+    "Sneh, A., Bartov, Y., Rosensaft, M., 1998. Geological Map of Israel, 1:200,000. Geological Survey of Israel."
+   ],
+   "confidence": "low"
+  },
+  "thaur-gabbro": {
+   "name_en": "Thaur Gabbro (Jordan)",
+   "name_he": "גברו תאור",
+   "rank": "intrusion",
+   "group": null,
+   "age": "Neoproterozoic",
+   "age_ma": null,
+   "lithology": "Gabbro",
+   "thickness_m": null,
+   "fossils": "None (igneous rock)",
+   "environment": null,
+   "type_locality": null,
+   "notes": "Aqaba Complex.",
+   "sources": [
+    "Sneh, A., Bartov, Y., Rosensaft, M., 1998. Geological Map of Israel, 1:200,000. Geological Survey of Israel."
+   ],
+   "confidence": "low"
+  },
+  "rahma-granitoid": {
+   "name_en": "Rahma Foliated Granitoid (Jordan)",
+   "name_he": "גרניטואיד רחמה",
+   "rank": "intrusion",
+   "group": null,
+   "age": "Neoproterozoic",
+   "age_ma": null,
+   "lithology": "Foliated granitoid",
+   "thickness_m": null,
+   "fossils": "None (igneous rock)",
+   "environment": null,
+   "type_locality": null,
+   "notes": "Aqaba Complex.",
+   "sources": [
+    "Sneh, A., Bartov, Y., Rosensaft, M., 1998. Geological Map of Israel, 1:200,000. Geological Survey of Israel."
+   ],
+   "confidence": "low"
+  },
+  "rumman-granodiorite": {
+   "name_en": "Rumman Granodiorite (Jordan)",
+   "name_he": "גרנודיוריט רומן",
+   "rank": "intrusion",
+   "group": null,
+   "age": "Neoproterozoic",
+   "age_ma": null,
+   "lithology": "Granodiorite",
+   "thickness_m": null,
+   "fossils": "None (igneous rock)",
+   "environment": null,
+   "type_locality": null,
+   "notes": "Aqaba Complex.",
+   "sources": [
+    "Sneh, A., Bartov, Y., Rosensaft, M., 1998. Geological Map of Israel, 1:200,000. Geological Survey of Israel."
+   ],
+   "confidence": "low"
+  },
+  "rachel-quartz-diorite": {
+   "name_en": "Rachel Hornblende Quartz Diorite (Jordan)",
+   "name_he": "הורנבלנדה קוורץ דיוריט רחל",
+   "rank": "intrusion",
+   "group": null,
+   "age": "Neoproterozoic",
+   "age_ma": null,
+   "lithology": "Hornblende quartz diorite",
+   "thickness_m": null,
+   "fossils": "None (igneous rock)",
+   "environment": null,
+   "type_locality": null,
+   "notes": "Aqaba Complex.",
+   "sources": [
+    "Sneh, A., Bartov, Y., Rosensaft, M., 1998. Geological Map of Israel, 1:200,000. Geological Survey of Israel."
+   ],
+   "confidence": "low"
+  },
+  "yutum-granite": {
+   "name_en": "Yutum Granite (Jordan)",
+   "name_he": "גרניט יותום",
+   "rank": "intrusion",
+   "group": null,
+   "age": "Neoproterozoic",
+   "age_ma": null,
+   "lithology": "Granite",
+   "thickness_m": null,
+   "fossils": "None (igneous rock)",
+   "environment": null,
+   "type_locality": null,
+   "notes": "Aqaba Complex; extensive around Aqaba.",
+   "sources": [
+    "Sneh, A., Bartov, Y., Rosensaft, M., 1998. Geological Map of Israel, 1:200,000. Geological Survey of Israel."
+   ],
+   "confidence": "low"
+  },
+  "minshar-monzogranite": {
+   "name_en": "Minshar Monzogranite (Jordan)",
+   "name_he": "מונזוגרניט מינשר",
+   "rank": "intrusion",
+   "group": null,
+   "age": "Neoproterozoic",
+   "age_ma": null,
+   "lithology": "Monzogranite",
+   "thickness_m": null,
+   "fossils": "None (igneous rock)",
+   "environment": null,
+   "type_locality": null,
+   "notes": "Aqaba Complex.",
+   "sources": [
+    "Sneh, A., Bartov, Y., Rosensaft, M., 1998. Geological Map of Israel, 1:200,000. Geological Survey of Israel."
+   ],
+   "confidence": "low"
+  },
+  "sammaniya-microgranite": {
+   "name_en": "Sammaniya Microgranite (Jordan)",
+   "name_he": "מיקרוגרניט סמנייה",
+   "rank": "intrusion",
+   "group": null,
+   "age": "Neoproterozoic",
+   "age_ma": null,
+   "lithology": "Microgranite",
+   "thickness_m": null,
+   "fossils": "None (igneous rock)",
+   "environment": null,
+   "type_locality": null,
+   "notes": "Late Neoproterozoic.",
+   "sources": [
+    "Sneh, A., Bartov, Y., Rosensaft, M., 1998. Geological Map of Israel, 1:200,000. Geological Survey of Israel."
+   ],
+   "confidence": "low"
+  },
+  "urf-porphyry": {
+   "name_en": "Urf Porphyry (Jordan)",
+   "name_he": "פורפיר עורף",
+   "rank": "intrusion",
+   "group": null,
+   "age": "Neoproterozoic",
+   "age_ma": null,
+   "lithology": "Porphyry (subvolcanic)",
+   "thickness_m": null,
+   "fossils": "None (igneous rock)",
+   "environment": null,
+   "type_locality": null,
+   "notes": "Late Neoproterozoic.",
+   "sources": [
+    "Sneh, A., Bartov, Y., Rosensaft, M., 1998. Geological Map of Israel, 1:200,000. Geological Survey of Israel."
+   ],
+   "confidence": "low"
+  },
+  "qunai-diorite": {
+   "name_en": "Qunai Diorite (Jordan)",
+   "name_he": "דיוריט קוניי",
+   "rank": "intrusion",
+   "group": null,
+   "age": "Neoproterozoic",
+   "age_ma": null,
+   "lithology": "Diorite",
+   "thickness_m": null,
+   "fossils": "None (igneous rock)",
+   "environment": null,
+   "type_locality": null,
+   "notes": "Late Neoproterozoic.",
+   "sources": [
+    "Sneh, A., Bartov, Y., Rosensaft, M., 1998. Geological Map of Israel, 1:200,000. Geological Survey of Israel."
+   ],
+   "confidence": "low"
+  },
+  "finan-granite": {
+   "name_en": "Finan Granite (Jordan)",
+   "name_he": "גרניט פינן",
+   "rank": "intrusion",
+   "group": null,
+   "age": "Neoproterozoic",
+   "age_ma": null,
+   "lithology": "Granite",
+   "thickness_m": null,
+   "fossils": "None (igneous rock)",
+   "environment": null,
+   "type_locality": null,
+   "notes": "Araba Complex, Feinan area on the eastern Arava margin.",
+   "sources": [
+    "Sneh, A., Bartov, Y., Rosensaft, M., 1998. Geological Map of Israel, 1:200,000. Geological Survey of Israel."
+   ],
+   "confidence": "low"
+  },
+  "ahaymir-volcanics": {
+   "name_en": "Ahaymir Volcanics (Jordan)",
+   "name_he": "וולקני אחיימיר",
+   "rank": "volcanic",
+   "group": null,
+   "age": "Neoproterozoic",
+   "age_ma": null,
+   "lithology": "Volcanic rocks",
+   "thickness_m": null,
+   "fossils": "None (igneous rock)",
+   "environment": null,
+   "type_locality": null,
+   "notes": "Araba Complex (late Neoproterozoic).",
+   "sources": [
+    "Sneh, A., Bartov, Y., Rosensaft, M., 1998. Geological Map of Israel, 1:200,000. Geological Survey of Israel."
+   ],
+   "confidence": "low"
+  },
+  "ghuwayr-volcanics": {
+   "name_en": "Ghuwayr Volcanics (Jordan)",
+   "name_he": "וולקני גוווייר",
+   "rank": "volcanic",
+   "group": null,
+   "age": "Neoproterozoic",
+   "age_ma": null,
+   "lithology": "Volcanic rocks",
+   "thickness_m": null,
+   "fossils": "None (igneous rock)",
+   "environment": null,
+   "type_locality": null,
+   "notes": "Araba Complex (late Neoproterozoic), Feinan area.",
+   "sources": [
+    "Sneh, A., Bartov, Y., Rosensaft, M., 1998. Geological Map of Israel, 1:200,000. Geological Survey of Israel."
+   ],
+   "confidence": "low"
+  },
+  "saramouj-conglomerate": {
+   "name_en": "Saramouj Conglomerate (Jordan)",
+   "name_he": "קונגלומרט סרמוג'",
+   "rank": "formation",
+   "group": null,
+   "age": "Neoproterozoic",
+   "age_ma": null,
+   "lithology": "Polymict conglomerate (molasse)",
+   "thickness_m": null,
+   "fossils": "Unfossiliferous",
+   "environment": "Alluvial molasse",
+   "type_locality": null,
+   "notes": "Araba Complex; broadly comparable to the Elat Conglomerate.",
+   "sources": [
+    "Sneh, A., Bartov, Y., Rosensaft, M., 1998. Geological Map of Israel, 1:200,000. Geological Survey of Israel."
+   ],
+   "confidence": "low"
+  },
+  "hayalla": {
+   "name_en": "Hayalla Formation (Jordan)",
+   "name_he": "תצורת היילה",
+   "rank": "formation",
+   "group": null,
+   "age": "Neoproterozoic",
+   "age_ma": null,
+   "lithology": "Sedimentary/volcaniclastic rocks",
+   "thickness_m": null,
+   "fossils": "Unfossiliferous",
+   "environment": null,
+   "type_locality": null,
+   "notes": "Araba Complex; mapped with the Saramouj Conglomerate.",
+   "sources": [
+    "Sneh, A., Bartov, Y., Rosensaft, M., 1998. Geological Map of Israel, 1:200,000. Geological Survey of Israel."
+   ],
+   "confidence": "low"
+  },
+  "muffaraqad-conglomerate": {
+   "name_en": "Muffaraqad Conglomerate (Jordan)",
+   "name_he": "קונגלומרט מופרקד",
+   "rank": "formation",
+   "group": null,
+   "age": "Neoproterozoic",
+   "age_ma": null,
+   "lithology": "Conglomerate",
+   "thickness_m": null,
+   "fossils": "Unfossiliferous",
+   "environment": null,
+   "type_locality": null,
+   "notes": "Late Neoproterozoic.",
+   "sources": [
+    "Sneh, A., Bartov, Y., Rosensaft, M., 1998. Geological Map of Israel, 1:200,000. Geological Survey of Israel."
+   ],
+   "confidence": "low"
+  },
+  "salib": {
+   "name_en": "Salib Arkosic Sandstone Formation (Jordan)",
+   "name_he": "תצורת אבן חול ארקוזה סליב",
+   "rank": "formation",
+   "group": null,
+   "age": "Early Cambrian",
+   "age_ma": [
+    530,
+    510
+   ],
+   "lithology": "Arkosic sandstone and conglomerate",
+   "thickness_m": null,
+   "fossils": "Unfossiliferous",
+   "environment": "Fluvial",
+   "type_locality": null,
+   "notes": "Base of the Ram Group; equivalent of the Amudei Shelomo Fm.",
+   "sources": [
+    "Sneh, A., Bartov, Y., Rosensaft, M., 1998. Geological Map of Israel, 1:200,000. Geological Survey of Israel."
+   ],
+   "confidence": "medium"
+  },
+  "burj": {
+   "name_en": "Burj Dolomite-Shale Formation (Jordan)",
+   "name_he": "תצורת דולומיט ופצלים בורג'",
+   "rank": "formation",
+   "group": null,
+   "age": "Early to Middle Cambrian",
+   "age_ma": [
+    515,
+    500
+   ],
+   "lithology": "Dolomite, limestone, shale and siltstone",
+   "thickness_m": null,
+   "fossils": "Cambrian trilobites and trace fossils",
+   "environment": "Shallow marine",
+   "type_locality": null,
+   "notes": "Equivalent of the Timna Fm.; hosts the Cu-Mn ores of Feinan.",
+   "sources": [
+    "Sneh, A., Bartov, Y., Rosensaft, M., 1998. Geological Map of Israel, 1:200,000. Geological Survey of Israel."
+   ],
+   "confidence": "medium"
+  },
+  "umm-ishrin": {
+   "name_en": "Umm Ishrin Sandstone Formation (Jordan)",
+   "name_he": "תצורת אבן חול אום-אישרין",
+   "rank": "formation",
+   "group": null,
+   "age": "Cambrian",
+   "age_ma": [
+    509,
+    490
+   ],
+   "lithology": "Red-brown, cross-bedded sandstone",
+   "thickness_m": null,
+   "fossils": "Rare; trace fossils",
+   "environment": "Braided fluvial to coastal",
+   "type_locality": null,
+   "notes": "Forms the towering cliffs of Wadi Rum; broadly equivalent to the Shehoret Fm.",
+   "sources": [
+    "Sneh, A., Bartov, Y., Rosensaft, M., 1998. Geological Map of Israel, 1:200,000. Geological Survey of Israel."
+   ],
+   "confidence": "medium"
+  },
+  "disi": {
+   "name_en": "Disi Sandstone Formation (Jordan)",
+   "name_he": "תצורת אבן חול דיסי",
+   "rank": "formation",
+   "group": null,
+   "age": "Late Cambrian to Early Ordovician",
+   "age_ma": [
+    497,
+    470
+   ],
+   "lithology": "White to pale, mature quartz arenite",
+   "thickness_m": null,
+   "fossils": "Rare; trace fossils",
+   "environment": "Braided fluvial to shallow marine",
+   "type_locality": null,
+   "notes": "Caps the Wadi Rum massifs; the Disi aquifer is a major Jordanian groundwater source.",
+   "sources": [
+    "Sneh, A., Bartov, Y., Rosensaft, M., 1998. Geological Map of Israel, 1:200,000. Geological Survey of Israel."
+   ],
+   "confidence": "medium"
+  },
+  "permian-triassic-jordan": {
+   "name_en": "Permian and Triassic (Jordan)",
+   "name_he": "פרם וטריאס (ירדן)",
+   "rank": "unit",
+   "group": null,
+   "age": "Permian-Triassic",
+   "age_ma": [
+    298.9,
+    201.4
+   ],
+   "lithology": "Undifferentiated sandstone, shale and carbonate of Permian-Triassic age (Jordan side of the map)",
+   "thickness_m": null,
+   "fossils": null,
+   "environment": null,
+   "type_locality": null,
+   "notes": "Composite map unit on the Jordanian side; see Israeli Triassic units for comparison.",
+   "sources": [
+    "Sneh, A., Bartov, Y., Rosensaft, M., 1998. Geological Map of Israel, 1:200,000. Geological Survey of Israel."
+   ],
+   "confidence": "low"
+  },
+  "cenomanian-senonian-jordan": {
+   "name_en": "Cenomanian - Turonian - Senonian (Jordan)",
+   "name_he": "קנומן - טורון - סנון (ירדן)",
+   "rank": "unit",
+   "group": null,
+   "age": "Late Cretaceous",
+   "age_ma": [
+    100.5,
+    66
+   ],
+   "lithology": "Undifferentiated limestone, dolomite, marl and chert (Jordan side of the map)",
+   "thickness_m": null,
+   "fossils": null,
+   "environment": null,
+   "type_locality": null,
+   "notes": "Composite map unit on the Jordanian side; equivalent to the Judea and Mount Scopus groups in Israel.",
+   "sources": [
+    "Sneh, A., Bartov, Y., Rosensaft, M., 1998. Geological Map of Israel, 1:200,000. Geological Survey of Israel."
+   ],
+   "confidence": "low"
+  }
+ },
+ "map50k": {
+  "367": [
+   "netafim"
+  ],
+  "368": [
+   "shehoret"
+  ],
+  "369": [
+   "shehoret"
+  ],
+  "370": [
+   "shehoret"
+  ],
+  "107": [
+   "shehoret"
+  ],
+  "105": [
+   "timna"
+  ],
+  "108": [
+   "amudei-shelomo"
+  ],
+  "119": [
+   "quartz-monzodiorite"
+  ],
+  "106": [
+   "timna-granite"
+  ],
+  "118": [
+   "olivine-norite"
+  ],
+  "113": [
+   "timna-monzodiorite"
+  ],
+  "496": [
+   "dyke-country"
+  ],
+  "492": [
+   "amram-rhyolite"
+  ],
+  "472": [
+   "amram-ignimbrites"
+  ],
+  "494": [
+   "elat-conglomerate"
+  ],
+  "499": [
+   "ramat-yotam-volcanics"
+  ],
+  "503": [
+   "timna-granite-porphyry"
+  ],
+  "493": [
+   "roded-conglomerate"
+  ],
+  "497": [
+   "mapalim"
+  ],
+  "501": [
+   "givat-shehoret-volcanics"
+  ],
+  "495": [
+   "basalt-andesite-flows"
+  ],
+  "487": [
+   "yehoshafat-granite"
+  ],
+  "488": [
+   "shahmon-granite"
+  ],
+  "490": [
+   "amram-granite-porphyry"
+  ],
+  "475": [
+   "amram-monzonite"
+  ],
+  "476": [
+   "amram-quartz-syenite"
+  ],
+  "491": [
+   "elat-granite"
+  ],
+  "489": [
+   "roded-granite-porphyry"
+  ],
+  "482": [
+   "roded-quartz-diorite"
+  ],
+  "172": [
+   "shahmon-amphibolite"
+  ],
+  "502": [
+   "roded-amphibolite"
+  ],
+  "486": [
+   "roded-migmatite"
+  ],
+  "479": [
+   "granitic-gneiss"
+  ],
+  "477": [
+   "taba-gneiss"
+  ],
+  "478": [
+   "roded-gneiss"
+  ],
+  "481": [
+   "elat-schist"
+  ],
+  "480": [
+   "roded-schist"
+  ]
+ },
+ "map200k": {
+  "1063": [
+   "permian-triassic-jordan"
+  ],
+  "1064": [
+   "disi"
+  ],
+  "1069": [
+   "umm-ishrin",
+   "salib"
+  ],
+  "1070": [
+   "shehoret",
+   "netafim"
+  ],
+  "1071": [
+   "amudei-shelomo",
+   "timna"
+  ],
+  "1072": [
+   "salib",
+   "burj"
+  ],
+  "1073": [
+   "yam-suf-group"
+  ],
+  "1089": [
+   "qunai-diorite"
+  ],
+  "1090": [
+   "ahaymir-volcanics"
+  ],
+  "1091": [
+   "finan-granite"
+  ],
+  "1092": [
+   "saramouj-conglomerate",
+   "hayalla"
+  ],
+  "1093": [
+   "ghuwayr-volcanics"
+  ],
+  "1094": [
+   "yutum-granite"
+  ],
+  "1095": [
+   "rachel-quartz-diorite"
+  ],
+  "1096": [
+   "urf-porphyry"
+  ],
+  "1097": [
+   "rahma-granitoid"
+  ],
+  "1098": [
+   "rumman-granodiorite"
+  ],
+  "1099": [
+   "abu-barqa",
+   "buseinat-gneiss"
+  ],
+  "1100": [
+   "abu-saqa-schist"
+  ],
+  "1101": [
+   "cenomanian-senonian-jordan"
+  ],
+  "1118": [
+   "elat-granite",
+   "roded-granite-porphyry",
+   "timna-granite-porphyry"
+  ],
+  "1119": [
+   "rhyolitic-quartz-porphyry"
+  ],
+  "1121": [
+   "sammaniya-microgranite"
+  ],
+  "1123": [
+   "granitic-gneiss"
+  ],
+  "1124": [
+   "taba-gneiss",
+   "roded-quartz-diorite",
+   "roded-gneiss",
+   "roded-schist",
+   "roded-migmatite"
+  ],
+  "1128": [
+   "elat-schist"
+  ],
+  "1129": [
+   "amphibolite"
+  ],
+  "1131": [
+   "basalt-andesite-flows"
+  ],
+  "1133": [
+   "elat-conglomerate",
+   "roded-conglomerate"
+  ],
+  "1134": [
+   "timna-granite",
+   "shahmon-granite",
+   "yehoshafat-granite",
+   "amram-granite-porphyry"
+  ],
+  "1135": [
+   "roded-quartz-diorite"
+  ],
+  "1136": [
+   "syenite-monzonite"
+  ],
+  "1137": [
+   "gabbro-diorite"
+  ],
+  "1150": [
+   "darba-tonalite"
+  ],
+  "1151": [
+   "duhayla-hornblendite"
+  ],
+  "1152": [
+   "thaur-gabbro"
+  ],
+  "1154": [
+   "muffaraqad-conglomerate"
+  ],
+  "1155": [
+   "minshar-monzogranite"
+  ]
+ }
+}

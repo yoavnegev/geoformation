@@ -1,0 +1,15 @@
+{
+  "name": "Geoformation — Israel geology",
+  "short_name": "Geoformation",
+  "description": "Which geological formation am I standing on? Offline, Israel, GSI 1:50,000 map.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f6efe4",
+  "theme_color": "#5b3a1e",
+  "icons": [
+    { "src": "icons/icon.svg", "sizes": "any", "type": "image/svg+xml" },
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png" }
+  ]
+}

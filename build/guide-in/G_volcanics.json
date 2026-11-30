@@ -1,0 +1,408 @@
+{
+ "units50k": [
+  {
+   "code": 325,
+   "symbol": "Qβu",
+   "name": "Uzeir basalt",
+   "name_he": "בזלת עוזייר"
+  },
+  {
+   "code": 226,
+   "symbol": "Qβgs",
+   "name": "Sa'ar basalt flows",
+   "name_he": "קילוחי בזלת סער"
+  },
+  {
+   "code": 253,
+   "symbol": "Qβaw",
+   "name": "En Awwazim flow",
+   "name_he": "קילוחי עין אווזים"
+  },
+  {
+   "code": 252,
+   "symbol": "Qβg",
+   "name": "Golan basalt flows (Muweissa and En Zivan flows)",
+   "name_he": "קילוחי בזלת הגולן (קילוחי מוייסה ועין זיוון)"
+  },
+  {
+   "code": 152,
+   "symbol": "Qβgr",
+   "name": "Raqad Basalt",
+   "name_he": "בזלת רקד"
+  },
+  {
+   "code": 324,
+   "symbol": "Qτga",
+   "name": "Avital Tuff",
+   "name_he": "טוף אביטל"
+  },
+  {
+   "code": 230,
+   "symbol": "Qτgb",
+   "name": "Brekhat Ram Tuff",
+   "name_he": "טוף בריכת רם"
+  },
+  {
+   "code": 153,
+   "symbol": "Qβge",
+   "name": "En Zivan basalt flows",
+   "name_he": "קילוחי בזלת עין זיוון"
+  },
+  {
+   "code": 154,
+   "symbol": "Qβgm",
+   "name": "Muweisse basalt flows",
+   "name_he": "קילוחי בזלת מוייסה"
+  },
+  {
+   "code": 322,
+   "symbol": "Qσgo",
+   "name": "Odem scoria",
+   "name_he": "סקוריה אודם"
+  },
+  {
+   "code": 258,
+   "symbol": "Qβgk",
+   "name": "Keramim basalt",
+   "name_he": "בזלת כרמים"
+  },
+  {
+   "code": 155,
+   "symbol": "Qβoy",
+   "name": "Yarmouk Basalt",
+   "name_he": "בזלת הירמוך"
+  },
+  {
+   "code": 225,
+   "symbol": "Qβoh",
+   "name": "Hazbani basalt flows",
+   "name_he": "קילוחי בזלת החצבני"
+  },
+  {
+   "code": 339,
+   "symbol": "Qβod",
+   "name": "Ortal Fm. Dalwe flows",
+   "name_he": "תצורת אורטל, קילוחי דלווה"
+  },
+  {
+   "code": 227,
+   "symbol": "PQσos",
+   "name": "Shievan Scoria",
+   "name_he": "סקוריה שיבן"
+  },
+  {
+   "code": 265,
+   "symbol": "Pβa",
+   "name": "Amud Basalt",
+   "name_he": "בזלת עמוד"
+  },
+  {
+   "code": 102,
+   "symbol": "Pβd",
+   "name": "Dalton Basalt",
+   "name_he": "בזלת דלתון"
+  },
+  {
+   "code": 9,
+   "symbol": "βn",
+   "name": "Neogene basalts",
+   "name_he": "בזלת נאוגנית"
+  },
+  {
+   "code": 372,
+   "symbol": "EYv",
+   "name": "En Yahav volcanics",
+   "name_he": "וולקני עין יהב"
+  },
+  {
+   "code": 224,
+   "symbol": "Pβm",
+   "name": "Meshki basalt flows",
+   "name_he": "קילוחי בזלת משקי"
+  },
+  {
+   "code": 281,
+   "symbol": "PQβry",
+   "name": "Yarda/Ruman basalt flows",
+   "name_he": "ירדה/רומן זרמי בזלת"
+  },
+  {
+   "code": 157,
+   "symbol": "PQβyd",
+   "name": "Yehudiyya & Dalwe basalt flows",
+   "name_he": "קילוחי יהודיה ודלווה"
+  },
+  {
+   "code": 158,
+   "symbol": "Pσcb",
+   "name": "Bene Yehuda scoria",
+   "name_he": "סקוריה בני יהודה"
+  },
+  {
+   "code": 361,
+   "symbol": "Pσd",
+   "name": "Dalton scoria & Tuff",
+   "name_he": " "
+  },
+  {
+   "code": 142,
+   "symbol": "Pβc",
+   "name": "Cover Basalt",
+   "name_he": "בזלת הכיסוי"
+  },
+  {
+   "code": 160,
+   "symbol": "Pβf",
+   "name": "Fejjas Tuff",
+   "name_he": "טוף פג'ס"
+  },
+  {
+   "code": 144,
+   "symbol": "Mβi",
+   "name": "Intermediate basalt",
+   "name_he": "בזלת תיכונה"
+  },
+  {
+   "code": 147,
+   "symbol": "Mβl",
+   "name": "Lower Basalt",
+   "name_he": "בזלת תחתונה"
+  },
+  {
+   "code": 408,
+   "symbol": "Kuτb",
+   "name": "Bat Shelomo Tuff",
+   "name_he": "טוף בת שלמה"
+  },
+  {
+   "code": 344,
+   "symbol": "Kτdf",
+   "name": "Umm el Fahm Tuff",
+   "name_he": "טוף אום אל פחם"
+  },
+  {
+   "code": 345,
+   "symbol": "Kβdm",
+   "name": "Me Ammi basalt",
+   "name_he": "בזלת מי- עמי"
+  },
+  {
+   "code": 407,
+   "symbol": "Kuvs",
+   "name": "Shefeya volcanics",
+   "name_he": "וולקני שפייה"
+  },
+  {
+   "code": 405,
+   "symbol": "Kuτt",
+   "name": "Tavasim tuff",
+   "name_he": "טוף טווסים"
+  },
+  {
+   "code": 404,
+   "symbol": "Kuτm",
+   "name": "Maharal tuff",
+   "name_he": "טוף מהרל"
+  },
+  {
+   "code": 379,
+   "symbol": "V(V)",
+   "name": "V(V) -",
+   "name_he": " "
+  },
+  {
+   "code": 380,
+   "symbol": "V(IV-V)",
+   "name": "V(IV-V) -",
+   "name_he": " "
+  },
+  {
+   "code": 375,
+   "symbol": "V(I)",
+   "name": "V(I) -",
+   "name_he": " "
+  },
+  {
+   "code": 376,
+   "symbol": "V(II)",
+   "name": "V(II) -",
+   "name_he": " "
+  },
+  {
+   "code": 377,
+   "symbol": "V(III)",
+   "name": "V(III) -",
+   "name_he": " "
+  },
+  {
+   "code": 378,
+   "symbol": "V(IV)",
+   "name": "V(IV) -",
+   "name_he": " "
+  },
+  {
+   "code": 527,
+   "symbol": "VV",
+   "name": "Volcanic Vent",
+   "name_he": null
+  },
+  {
+   "code": 109,
+   "symbol": "Klβv",
+   "name": "Kl  volcaniclastic",
+   "name_he": "סלעים וולקנוקלסטים"
+  },
+  {
+   "code": 203,
+   "symbol": "in",
+   "name": "Neogene Intrusive rocks",
+   "name_he": " "
+  },
+  {
+   "code": 219,
+   "symbol": "Klβt",
+   "name": "Tayassir volcanics",
+   "name_he": "וולקני תיאסיר"
+  },
+  {
+   "code": 236,
+   "symbol": "Klβ",
+   "name": "Low. Cretaceous volcanics & sed. Sequence",
+   "name_he": " "
+  },
+  {
+   "code": 196,
+   "symbol": "Klβr",
+   "name": "Ramon Basalt",
+   "name_he": "בזלת רמון"
+  },
+  {
+   "code": 235,
+   "symbol": "im",
+   "name": "Mesozoic Intrusive rocks",
+   "name_he": "סלעי מחדר מזוזואים"
+  },
+  {
+   "code": 88,
+   "symbol": "imvb",
+   "name": "Mesozoic diatreme volcanic breccia",
+   "name_he": " "
+  },
+  {
+   "code": 89,
+   "symbol": "Klβ+im",
+   "name": "Low. Cretaceous volcanics & sed. Sequence + Mesozoic intrusions",
+   "name_he": " "
+  },
+  {
+   "code": 514,
+   "symbol": "Klβrc",
+   "name": "Ramon basalt lava lake (caldera)",
+   "name_he": " "
+  },
+  {
+   "code": 262,
+   "symbol": "im (L)",
+   "name": "Mesozoic Intrusive rocks (Laccolith)",
+   "name_he": "סלעי מחדר מזוזואים (לקולית)"
+  },
+  {
+   "code": 513,
+   "symbol": "im (S)",
+   "name": "Mesozoic Intrusive rocks (Shen Ramon)",
+   "name_he": "סלעי מחדר מזוזואים (שן רמון)"
+  },
+  {
+   "code": 507,
+   "symbol": "Trβ",
+   "name": "Triassic basalt",
+   "name_he": "בזלת טריאסית"
+  }
+ ],
+ "units200k": [
+  {
+   "code": 1016,
+   "symbol": "v",
+   "name": "Volcanic cone - (Quaternary)",
+   "name_he": "חרוט וולקני (קוורטר)"
+  },
+  {
+   "code": 1017,
+   "symbol": "βqw",
+   "name": "Wa`ara Basalt - (Quaternary)",
+   "name_he": "בזלת וערה (קוורטר)"
+  },
+  {
+   "code": 1018,
+   "symbol": "βqg",
+   "name": "Golan Basalt; Raqqad Basalt - (Quaternary)",
+   "name_he": "בזלת גולן; בזלת רקד (קוורטר)"
+  },
+  {
+   "code": 1019,
+   "symbol": "βc",
+   "name": "Cover Basalt and Dalwe Basalt - (Pliocene - Pleistocene)",
+   "name_he": "בזלת כיסוי ובזלת דלווה (פליוקן- פלייסטוקן)"
+  },
+  {
+   "code": 1020,
+   "symbol": "βm",
+   "name": "Lower Basalt and part of Intermediate Basalt - (Miocene)",
+   "name_he": "בזלת תחתונה וחלק מבזלת אמצעית (מיוקן)"
+  },
+  {
+   "code": 1021,
+   "symbol": "βn",
+   "name": "Volcanic rock units, undifferentiated - (Miocene and Pliocene)",
+   "name_he": "יחידות סלע וולקני, לא מופרדות (מיוקן- פליוקן)"
+  },
+  {
+   "code": 1022,
+   "symbol": "βuc",
+   "name": "Volcanic rock units, undifferentiated - (Upper Cretaceous)",
+   "name_he": "יחידות סלע וולקני, לא מחולקות (קרטיקון עליון)"
+  },
+  {
+   "code": 1023,
+   "symbol": "βlc",
+   "name": "Basalt flows and volcaniclastics; Tayasir Volcanics - (Lower Cretaceous)",
+   "name_he": "קילוחי בזלת ווולקנוקלסטים, וולקני תייסיר (קרטיקון תחתו"
+  },
+  {
+   "code": 1077,
+   "symbol": "im",
+   "name": "Intrusions and volcaniclastic rocks - (Mesozoic)",
+   "name_he": "סלעי מחדר ווולקנוקלסטים (מזוזואיקון)"
+  },
+  {
+   "code": 1078,
+   "symbol": "in",
+   "name": "Intrusive and pyroclastic rocks - (Miocene)",
+   "name_he": "סלעי מחדר ופירוקלסטים (מיוקן)"
+  },
+  {
+   "code": 1081,
+   "symbol": "βqy",
+   "name": "Yarmouk Basalt; Naharayim Basalt - (Quaternary)",
+   "name_he": "בזלת ירמוק, בזלת נהריים (קוורטר)"
+  },
+  {
+   "code": 1082,
+   "symbol": "βqyr",
+   "name": "Yarda Basalt - (Quaternary)",
+   "name_he": "בזלת ירדה (קוורטר)"
+  },
+  {
+   "code": 1083,
+   "symbol": "βqh",
+   "name": "Hasbani Basalt - (Quaternary)",
+   "name_he": "בזלת חצבני (פליוקן)"
+  },
+  {
+   "code": 1084,
+   "symbol": "βpd",
+   "name": "Dalton Basalt - (Pliocene)",
+   "name_he": "בזלת דלתון (פליוקן)"
+  }
+ ]
+}

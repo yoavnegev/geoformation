@@ -1,0 +1,36 @@
+{
+  "fetchedAt": "2026-11-30T10:15:23.596Z",
+  "source": "https://egozi.gsi.gov.il/arcgis/rest/services/Hosted",
+  "layers": {
+    "geo50k": {
+      "path": "Map50000toc/FeatureServer/13",
+      "count": 1820,
+      "lastEditDate": 1791897491151
+    },
+    "sheets": {
+      "path": "Map50000toc/FeatureServer/12",
+      "count": 80,
+      "lastEditDate": 1791897478703
+    },
+    "geo200k": {
+      "path": "Israel_200000_2014_geology/FeatureServer/5",
+      "count": 8450,
+      "lastEditDate": 1756792697470
+    },
+    "groups": {
+      "path": "Israel_200000_2014_Derivatives/FeatureServer/1",
+      "count": 5675,
+      "lastEditDate": 1751966084142
+    },
+    "litho": {
+      "path": "Israel_200000_2014_Derivatives/FeatureServer/3",
+      "count": 6309,
+      "lastEditDate": 1751966085681
+    },
+    "hydro": {
+      "path": "Israel_200000_2014_Derivatives/FeatureServer/5",
+      "count": 6098,
+      "lastEditDate": 1751966088828
+    }
+  }
+}

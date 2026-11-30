@@ -1,0 +1,2095 @@
+{
+ "geo50k": {
+  "field": "code_geo50",
+  "values": {
+   "1": {
+    "color": "rgb(245,245,245)",
+    "label": "Al - Alluvium, colluvium, soil"
+   },
+   "2": {
+    "color": "rgb(204,255,143)",
+    "label": "Kuw - Weradim Fm."
+   },
+   "3": {
+    "color": "rgb(179,235,0)",
+    "label": "Kuks - Kefar Sha`ul Fm."
+   },
+   "4": {
+    "color": "rgb(128,255,0)",
+    "label": "Kub - Bina Fm."
+   },
+   "5": {
+    "color": "rgb(163,255,130)",
+    "label": "Kua - Amminadav Fm."
+   },
+   "6": {
+    "color": "rgb(255,209,122)",
+    "label": "Eav - Avedat Gr."
+   },
+   "7": {
+    "color": "rgb(230,232,232)",
+    "label": "Qna - Nahshon Cgl."
+   },
+   "9": {
+    "color": "rgb(237,49,36)",
+    "label": "βn - Neogene basalts"
+   },
+   "10": {
+    "color": "rgb(232,214,102)",
+    "label": "Nb - Bet Nir Cgl."
+   },
+   "11": {
+    "color": "rgb(194,181,0)",
+    "label": "Kuez - En Zetim Fm."
+   },
+   "12": {
+    "color": "rgb(115,223,255)",
+    "label": "Nz - Ziqlag Fm."
+   },
+   "13": {
+    "color": "rgb(242,234,187)",
+    "label": "Qh - Red sands, loam (hamra)"
+   },
+   "14": {
+    "color": "rgb(171,158,79)",
+    "label": "Kubm - Bet Meir Fm."
+   },
+   "15": {
+    "color": "rgb(255,204,112)",
+    "label": "Kumo - Moza Fm."
+   },
+   "16": {
+    "color": "rgb(230,232,232)",
+    "label": "Q2 - Terrace cgl., intermediate"
+   },
+   "17": {
+    "color": "rgb(255,199,168)",
+    "label": "Klke - Kesalon Fm."
+   },
+   "19": {
+    "color": "rgb(194,181,0)",
+    "label": "Kum - Menuha Fm."
+   },
+   "20": {
+    "color": "rgb(168,56,0)",
+    "label": "Qsa - Sabkha soil"
+   },
+   "21": {
+    "color": "rgb(230,232,232)",
+    "label": "Q3 - Terrace cgl., low"
+   },
+   "23": {
+    "color": "rgb(252,247,214)",
+    "label": "Qli - Lisan Fm."
+   },
+   "26": {
+    "color": "rgb(217,84,31)",
+    "label": "Kumi - Mishash Fm."
+   },
+   "27": {
+    "color": "rgb(179,235,0)",
+    "label": "Kuav - Avnon Fm."
+   },
+   "28": {
+    "color": "rgb(224,214,235)",
+    "label": "NQp - Pleshet Fm."
+   },
+   "29": {
+    "color": "rgb(128,255,0)",
+    "label": "Kun (d) - Nezer Fm. (dolostone & ls't)"
+   },
+   "30": {
+    "color": "rgb(235,227,222)",
+    "label": "- Landslide"
+   },
+   "31": {
+    "color": "rgb(232,224,214)",
+    "label": "NQs - Samra Fm."
+   },
+   "32": {
+    "color": "rgb(237,235,102)",
+    "label": "Kug - Ghareb Fm."
+   },
+   "33": {
+    "color": "rgb(56,158,0)",
+    "label": "Kud - Derorim Fm."
+   },
+   "34": {
+    "color": "rgb(194,217,48)",
+    "label": "Kush - Shivta Fm."
+   },
+   "35": {
+    "color": "rgb(255,204,112)",
+    "label": "Kuey (a) - En Yorqe`am (a)"
+   },
+   "36": {
+    "color": "rgb(230,232,232)",
+    "label": "Q1 - Terrace cgl., high"
+   },
+   "37": {
+    "color": "rgb(255,204,112)",
+    "label": "Kuey (b) - En Yorqe`am (b)"
+   },
+   "38": {
+    "color": "rgb(227,213,215)",
+    "label": "mz - Hatrurim Fm. Motled Zone (metamorphic)"
+   },
+   "39": {
+    "color": "rgb(204,222,143)",
+    "label": "Kls - Soreq Fm."
+   },
+   "40": {
+    "color": "rgb(130,176,0)",
+    "label": "Klgy - Giv`at Ye`arim Fm."
+   },
+   "41": {
+    "color": "rgb(161,214,181)",
+    "label": "Klt - Tammun Fm."
+   },
+   "42": {
+    "color": "rgb(176,181,120)",
+    "label": "Klk - Kefira Fm."
+   },
+   "43": {
+    "color": "rgb(189,214,204)",
+    "label": "Klq - Qatana Fm."
+   },
+   "44": {
+    "color": "rgb(117,173,153)",
+    "label": "Kle - En Qinya Fm."
+   },
+   "45": {
+    "color": "rgb(252,191,87)",
+    "label": "Ehmt - Horsha & Matred fms."
+   },
+   "46": {
+    "color": "rgb(230,232,232)",
+    "label": "NQc - Neogene-Quaternary conglomerate units"
+   },
+   "47": {
+    "color": "rgb(224,214,235)",
+    "label": "NQ ap - Pleshet & Ahuzam fms."
+   },
+   "48": {
+    "color": "rgb(255,212,120)",
+    "label": "Et - Timrat Fm."
+   },
+   "49": {
+    "color": "rgb(255,227,99)",
+    "label": "Ea - Adulam Fm."
+   },
+   "50": {
+    "color": "rgb(194,181,0)",
+    "label": "Kums - Mount Scopus Group"
+   },
+   "53": {
+    "color": "rgb(255,240,207)",
+    "label": "Qsz - Sede Zin Fm."
+   },
+   "55": {
+    "color": "rgb(218,214,204)",
+    "label": "Lc - Gres de base, Nabi Sa`id, Ein el Assad, Hidra, Rama"
+   },
+   "57": {
+    "color": "rgb(237,235,102)",
+    "label": "KTgt - Ghareb & Taqiye fms."
+   },
+   "58": {
+    "color": "rgb(181,181,0)",
+    "label": "Kumd - Menuha Fm. Dolomitized"
+   },
+   "59": {
+    "color": "rgb(252,191,87)",
+    "label": "Enhmt - Nizzana, Horsha & Matred fms."
+   },
+   "60": {
+    "color": "rgb(255,250,196)",
+    "label": "Qs - Dune sand"
+   },
+   "61": {
+    "color": "rgb(102,153,199)",
+    "label": "Jmm - Mahmal Fm."
+   },
+   "62": {
+    "color": "rgb(242,204,0)",
+    "label": "Tlt - Taqiye Fm."
+   },
+   "63": {
+    "color": "rgb(171,158,79)",
+    "label": "EOb - Bet Guvrin Fm."
+   },
+   "64": {
+    "color": "rgb(255,209,79)",
+    "label": "Emr - Maresha Fm."
+   },
+   "65": {
+    "color": "rgb(255,227,140)",
+    "label": "Eh - Horsha Fm."
+   },
+   "66": {
+    "color": "rgb(252,247,214)",
+    "label": "Qli(i) - Lisan Fm. (Iddan facies)"
+   },
+   "67": {
+    "color": "rgb(255,242,0)",
+    "label": "Nhi - Hazeva Fm. `top Cgl`"
+   },
+   "69": {
+    "color": "rgb(245,215,159)",
+    "label": "Npt - Patish Fm."
+   },
+   "70": {
+    "color": "rgb(153,139,125)",
+    "label": "- Slightly metamorphosed Neogene conglomerates"
+   },
+   "72": {
+    "color": "rgb(217,226,218)",
+    "label": "Qk - Calcareous sandstone (kurkar)"
+   },
+   "73": {
+    "color": "rgb(204,255,143)",
+    "label": "*Kut - Landslide of Tamar beds"
+   },
+   "74": {
+    "color": "rgb(163,255,130)",
+    "label": "*Kuza - Landslide of Zafit beds"
+   },
+   "75": {
+    "color": "rgb(255,212,120)",
+    "label": "En - Nizzana Fm."
+   },
+   "76": {
+    "color": "rgb(128,255,0)",
+    "label": "Kuog - Ora & Gerofit fms. (undivided)"
+   },
+   "77": {
+    "color": "rgb(250,163,79)",
+    "label": "Emt - Matred Fm."
+   },
+   "78": {
+    "color": "rgb(219,214,207)",
+    "label": "Na - Arava Fm."
+   },
+   "79": {
+    "color": "rgb(128,255,0)",
+    "label": "Kuge - Gerofit Fm."
+   },
+   "80": {
+    "color": "rgb(79,194,0)",
+    "label": "Kuz - Zihor Fm."
+   },
+   "81": {
+    "color": "rgb(179,235,0)",
+    "label": "Kuavd - Avnon Fm. (dolomitized)"
+   },
+   "84": {
+    "color": "rgb(204,173,107)",
+    "label": "Kuo - Ora Fm."
+   },
+   "85": {
+    "color": "rgb(126,172,97)",
+    "label": "Kuh - Hazera Fm."
+   },
+   "86": {
+    "color": "rgb(102,163,132)",
+    "label": "Klsa - Samar Fm."
+   },
+   "87": {
+    "color": "rgb(230,230,230)",
+    "label": "Nc - Neogene cgl."
+   },
+   "88": {
+    "color": "rgb(245,135,179)",
+    "label": "imvb - Mesozoic diatreme volcanic breccia"
+   },
+   "89": {
+    "color": "rgb(230,64,150)",
+    "label": "Klβ+im - Low. Cretaceous volcanics & sed. Sequence + Mesozoic intrusions"
+   },
+   "90": {
+    "color": "rgb(204,222,143)",
+    "label": "Kue - Eyal Fm."
+   },
+   "92": {
+    "color": "rgb(128,255,0)",
+    "label": "Kun - Nezer Fm."
+   },
+   "93": {
+    "color": "rgb(176,181,120)",
+    "label": "Kumh - Menuha Fm. Har Zefat Mbr."
+   },
+   "94": {
+    "color": "rgb(0,0,0)",
+    "label": "Nak - Arava Fm. Kuntila mbr."
+   },
+   "95": {
+    "color": "rgb(232,227,218)",
+    "label": "Nas - Arava Fm. Sagi mbr."
+   },
+   "101": {
+    "color": "rgb(230,232,232)",
+    "label": "Qc - Terrace cgl."
+   },
+   "102": {
+    "color": "rgb(242,99,92)",
+    "label": "Pβd - Dalton Basalt"
+   },
+   "103": {
+    "color": "rgb(168,201,120)",
+    "label": "Klam - Amir Fm."
+   },
+   "104": {
+    "color": "rgb(155,190,192)",
+    "label": "Klav - Avrona Fm."
+   },
+   "105": {
+    "color": "rgb(224,224,175)",
+    "label": "Pyt - Timna Fm."
+   },
+   "106": {
+    "color": "rgb(194,95,156)",
+    "label": "γt - Alkali granite Timna"
+   },
+   "107": {
+    "color": "rgb(199,50,50)",
+    "label": "Pys - Shehoret Fm."
+   },
+   "108": {
+    "color": "rgb(156,126,95)",
+    "label": "Pya - Amudei Shlomo Fm."
+   },
+   "109": {
+    "color": "rgb(165,0,165)",
+    "label": "Klβv - Kl  volcaniclastic"
+   },
+   "110": {
+    "color": "rgb(213,213,213)",
+    "label": "ME - Mining efluens"
+   },
+   "111": {
+    "color": "rgb(168,56,0)",
+    "label": "Qp - Playa"
+   },
+   "112": {
+    "color": "rgb(255,227,140)",
+    "label": "Enh - Nizzana & Horsha fms."
+   },
+   "113": {
+    "color": "rgb(84,42,129)",
+    "label": "δt - Monzodiorite"
+   },
+   "114": {
+    "color": "rgb(230,232,232)",
+    "label": "MΤ - Mine Tailings"
+   },
+   "115": {
+    "color": "rgb(245,245,245)",
+    "label": "Qs+Qp - Qs+Qp"
+   },
+   "116": {
+    "color": "rgb(245,245,245)",
+    "label": "Al+Qp - Al+Qp"
+   },
+   "117": {
+    "color": "rgb(210,207,61)",
+    "label": "Nr - Raham cgl."
+   },
+   "118": {
+    "color": "rgb(48,99,255)",
+    "label": "δ - Olivine Norite"
+   },
+   "119": {
+    "color": "rgb(65,132,121)",
+    "label": "σ - Quartz Monzodiorite"
+   },
+   "120": {
+    "color": "rgb(255,199,168)",
+    "label": "Kuyi - Yirka Fm."
+   },
+   "122": {
+    "color": "rgb(204,222,143)",
+    "label": "Kuy - Yanuh Fm."
+   },
+   "123": {
+    "color": "rgb(255,212,120)",
+    "label": "*En - Landslide of Nizzana beds"
+   },
+   "124": {
+    "color": "rgb(217,84,31)",
+    "label": "*Kumi - Landslide of Mishash beds"
+   },
+   "125": {
+    "color": "rgb(204,255,143)",
+    "label": "Kusa - Sakhnin Fm."
+   },
+   "126": {
+    "color": "rgb(201,227,0)",
+    "label": "Kude - Deir Hanna Fm."
+   },
+   "127": {
+    "color": "rgb(130,176,0)",
+    "label": "Klya - Yagur Fm."
+   },
+   "128": {
+    "color": "rgb(189,214,204)",
+    "label": "Klr - Rama Fm."
+   },
+   "129": {
+    "color": "rgb(0,140,128)",
+    "label": "Klei - Ein El Assad Fm."
+   },
+   "130": {
+    "color": "rgb(117,173,153)",
+    "label": "Kli - Hidra Fm. (incl. Asfuri Fm.)"
+   },
+   "131": {
+    "color": "rgb(122,204,200)",
+    "label": "Juk - Kidod Fm."
+   },
+   "132": {
+    "color": "rgb(219,214,207)",
+    "label": "Nqef - En Feshha Cgl"
+   },
+   "133": {
+    "color": "rgb(194,181,0)",
+    "label": "Kum2 - Menuha Fm.2"
+   },
+   "134": {
+    "color": "rgb(194,181,0)",
+    "label": "Kum1 - Menuha Fm.1"
+   },
+   "135": {
+    "color": "rgb(204,255,143)",
+    "label": "Kut2 - Tamar Fm.2"
+   },
+   "136": {
+    "color": "rgb(204,255,143)",
+    "label": "Kut1 - Tamar Fm.1"
+   },
+   "137": {
+    "color": "rgb(163,255,130)",
+    "label": "Kuza - Zafit Fm."
+   },
+   "138": {
+    "color": "rgb(255,204,112)",
+    "label": "Kuey - En Yorqeam Fm."
+   },
+   "139": {
+    "color": "rgb(130,176,0)",
+    "label": "Klhh - Hevyon Fm."
+   },
+   "140": {
+    "color": "rgb(199,235,250)",
+    "label": "Qt - Tufa (travertine)"
+   },
+   "141": {
+    "color": "rgb(230,232,232)",
+    "label": "Qw - Wadi Malih Cgl."
+   },
+   "142": {
+    "color": "rgb(237,48,36)",
+    "label": "Pβc - Cover Basalt"
+   },
+   "143": {
+    "color": "rgb(233,255,190)",
+    "label": "Mbi - Bira Fm."
+   },
+   "144": {
+    "color": "rgb(245,159,165)",
+    "label": "Mβi - Intermediate basalt"
+   },
+   "145": {
+    "color": "rgb(255,245,84)",
+    "label": "Mu - Umm Sabune Cgl"
+   },
+   "146": {
+    "color": "rgb(255,242,0)",
+    "label": "Mh - Hordos Fm."
+   },
+   "147": {
+    "color": "rgb(181,84,65)",
+    "label": "Mβl - Lower Basalt"
+   },
+   "148": {
+    "color": "rgb(255,212,120)",
+    "label": "Eme - Meroz Fm."
+   },
+   "149": {
+    "color": "rgb(250,163,79)",
+    "label": "Eiz+Ebk - Izre`el & Bar Kokhba fms."
+   },
+   "150": {
+    "color": "rgb(255,227,140)",
+    "label": "Eiz - Izre`el Fm."
+   },
+   "151": {
+    "color": "rgb(250,163,79)",
+    "label": "Ebk - Bar Kokhba Fm."
+   },
+   "152": {
+    "color": "rgb(255,94,23)",
+    "label": "Qβgr - Raqad Basalt"
+   },
+   "153": {
+    "color": "rgb(255,94,23)",
+    "label": "Qβge - En Zivan basalt flows"
+   },
+   "154": {
+    "color": "rgb(255,94,23)",
+    "label": "Qβgm - Muweisse basalt flows"
+   },
+   "155": {
+    "color": "rgb(242,99,92)",
+    "label": "Qβoy - Yarmouk Basalt"
+   },
+   "156": {
+    "color": "rgb(255,247,153)",
+    "label": "Pm - Mahanayim Marl"
+   },
+   "157": {
+    "color": "rgb(242,99,92)",
+    "label": "PQβyd - Yehudiyya & Dalwe basalt flows"
+   },
+   "158": {
+    "color": "rgb(237,0,140)",
+    "label": "Pσcb - Bene Yehuda scoria"
+   },
+   "160": {
+    "color": "rgb(247,186,205)",
+    "label": "Pβf - Fejjas Tuff"
+   },
+   "161": {
+    "color": "rgb(240,240,240)",
+    "label": "Q3-Al - Terrace cgl., low & Alluvium"
+   },
+   "162": {
+    "color": "rgb(232,217,171)",
+    "label": "Pg - Gesher Fm."
+   },
+   "163": {
+    "color": "rgb(255,235,84)",
+    "label": "Me - En Gev Fm."
+   },
+   "164": {
+    "color": "rgb(252,202,162)",
+    "label": "Os - Susita Fm."
+   },
+   "165": {
+    "color": "rgb(196,194,158)",
+    "label": "Of - Fiq Fm."
+   },
+   "167": {
+    "color": "rgb(204,255,143)",
+    "label": "Kut - Tamar Fm."
+   },
+   "169": {
+    "color": "rgb(255,242,0)",
+    "label": "Nh - Hazeva Fm."
+   },
+   "172": {
+    "color": "rgb(255,138,255)",
+    "label": "μs - Shahmon Amphibolite"
+   },
+   "178": {
+    "color": "rgb(255,242,0)",
+    "label": "Mhu - Hordos and Umm Sabune Cgl"
+   },
+   "179": {
+    "color": "rgb(242,234,187)",
+    "label": "Qz - Zehiha Fm."
+   },
+   "180": {
+    "color": "rgb(201,227,0)",
+    "label": "Kudr - Deir Hanna Fm., Rosh Haniqra & Ya'ara Mbr."
+   },
+   "181": {
+    "color": "rgb(230,232,232)",
+    "label": "NQg - Giv'at Oz Cgl."
+   },
+   "183": {
+    "color": "rgb(171,158,79)",
+    "label": "Kudk - Deir Hanna Fm., Karkara Mbr."
+   },
+   "184": {
+    "color": "rgb(230,232,232)",
+    "label": "Qbl - Betlehem Cgl."
+   },
+   "185": {
+    "color": "rgb(126,176,204)",
+    "label": "Jmh - Hermon Fm."
+   },
+   "186": {
+    "color": "rgb(115,223,255)",
+    "label": "*Nz - Landslide of Ziqlag beds"
+   },
+   "187": {
+    "color": "rgb(196,194,158)",
+    "label": "Eq - Qeziot Fm."
+   },
+   "188": {
+    "color": "rgb(255,250,217)",
+    "label": "Qls - Loess, fluvial & eolian"
+   },
+   "189": {
+    "color": "rgb(252,191,87)",
+    "label": "Ey - Nahal Yeter Fm."
+   },
+   "190": {
+    "color": "rgb(245,242,173)",
+    "label": "Klar - Arod Cgl."
+   },
+   "191": {
+    "color": "rgb(201,214,166)",
+    "label": "Klh - Hatira Fm."
+   },
+   "192": {
+    "color": "rgb(144,128,176)",
+    "label": "Trmg - Gevanim Fm."
+   },
+   "194": {
+    "color": "rgb(217,84,31)",
+    "label": "Kumm - Menuha & Mishash fms."
+   },
+   "195": {
+    "color": "rgb(255,227,99)",
+    "label": "Em - Mor Fm."
+   },
+   "196": {
+    "color": "rgb(230,64,150)",
+    "label": "Klβr - Ramon Basalt"
+   },
+   "197": {
+    "color": "rgb(232,183,114)",
+    "label": "En+ Ey - Nizzana & N. Yeter fms."
+   },
+   "198": {
+    "color": "rgb(156,194,186)",
+    "label": "Jli - Inmar Fm."
+   },
+   "199": {
+    "color": "rgb(250,186,143)",
+    "label": "Eha - Har Aqrav Fm."
+   },
+   "201": {
+    "color": "rgb(219,214,207)",
+    "label": "NQa - Ahuzam Cgl."
+   },
+   "203": {
+    "color": "rgb(237,49,30)",
+    "label": "in - Neogene Intrusive rocks"
+   },
+   "205": {
+    "color": "rgb(156,156,156)",
+    "label": "Mic - Indur Cgl."
+   },
+   "206": {
+    "color": "rgb(212,219,143)",
+    "label": "Kln - Nabi Said Formation"
+   },
+   "207": {
+    "color": "rgb(235,227,222)",
+    "label": "TLS - Slope movement material"
+   },
+   "208": {
+    "color": "rgb(117,173,153)",
+    "label": "Klir - Hidra, Asfuri & Rama fms."
+   },
+   "209": {
+    "color": "rgb(130,176,0)",
+    "label": "Klkam - Kamon Fm."
+   },
+   "210": {
+    "color": "rgb(255,250,196)",
+    "label": "Qsd - Sand dunes"
+   },
+   "211": {
+    "color": "rgb(255,250,196)",
+    "label": "Qss - Sand sheets"
+   },
+   "212": {
+    "color": "rgb(102,163,132)",
+    "label": "Kumk - Menuha Fm. Kabri Marl"
+   },
+   "213": {
+    "color": "rgb(194,181,0)",
+    "label": "Kuma - Menuha Fm. Ahihud Mbr."
+   },
+   "216": {
+    "color": "rgb(189,214,204)",
+    "label": "Klma - Mas'ada Fm."
+   },
+   "219": {
+    "color": "rgb(230,64,150)",
+    "label": "Klβt - Tayassir volcanics"
+   },
+   "220": {
+    "color": "rgb(84,186,71)",
+    "label": "Kj - Judea Group"
+   },
+   "221": {
+    "color": "rgb(255,242,0)",
+    "label": "Nkg - Kefar Giladi Fm."
+   },
+   "223": {
+    "color": "rgb(232,224,214)",
+    "label": "Qzg - Hazor & Gadot fms."
+   },
+   "224": {
+    "color": "rgb(245,159,165)",
+    "label": "Pβm - Meshki basalt flows"
+   },
+   "225": {
+    "color": "rgb(242,99,92)",
+    "label": "Qβoh - Hazbani basalt flows"
+   },
+   "226": {
+    "color": "rgb(255,122,10)",
+    "label": "Qβgs - Sa'ar basalt flows"
+   },
+   "227": {
+    "color": "rgb(237,0,140)",
+    "label": "PQσos - Shievan Scoria"
+   },
+   "228": {
+    "color": "rgb(194,217,48)",
+    "label": "Kud+Kush - Derorim & Shivta fms."
+   },
+   "230": {
+    "color": "rgb(247,178,173)",
+    "label": "Qτgb - Brekhat Ram Tuff"
+   },
+   "232": {
+    "color": "rgb(0,163,227)",
+    "label": "Jub - Be'er Sheva Fm."
+   },
+   "233": {
+    "color": "rgb(160,196,218)",
+    "label": "Juh - Haluza Fm."
+   },
+   "234": {
+    "color": "rgb(201,214,166)",
+    "label": "Klhn - Hatira and Nabi Sa'id fms."
+   },
+   "235": {
+    "color": "rgb(224,18,79)",
+    "label": "im - Mesozoic Intrusive rocks"
+   },
+   "236": {
+    "color": "rgb(230,64,150)",
+    "label": "Klβ - Low. Cretaceous volcanics & sed. Sequence"
+   },
+   "237": {
+    "color": "rgb(215,217,218)",
+    "label": "Qcs - Si'on Cgl."
+   },
+   "238": {
+    "color": "rgb(255,245,84)",
+    "label": "Nhq - Huqoq Fm."
+   },
+   "239": {
+    "color": "rgb(117,76,0)",
+    "label": "- Stratifaied Larnite rocks"
+   },
+   "240": {
+    "color": "rgb(147,69,153)",
+    "label": "- Ca- Al Silicates Olive rocks"
+   },
+   "241": {
+    "color": "rgb(0,173,153)",
+    "label": "- Calcite- Spurrite marble"
+   },
+   "242": {
+    "color": "rgb(227,213,215)",
+    "label": "mzlg - Mottled Zone, low grade metamorphic carbonates"
+   },
+   "243": {
+    "color": "rgb(201,201,204)",
+    "label": "Qm - Malaha Fm. (Peat)"
+   },
+   "244": {
+    "color": "rgb(230,230,230)",
+    "label": "Qf - Recent fan"
+   },
+   "245": {
+    "color": "rgb(230,194,159)",
+    "label": "Qaw - En Awwazim Cgl."
+   },
+   "247": {
+    "color": "rgb(215,217,218)",
+    "label": "Peg - Egel Cgl."
+   },
+   "248": {
+    "color": "rgb(232,224,214)",
+    "label": "Qhu - Hula Group"
+   },
+   "249": {
+    "color": "rgb(196,194,158)",
+    "label": "Eqr - Qeziot reef"
+   },
+   "250": {
+    "color": "rgb(255,212,97)",
+    "label": "Emn - Mor & Nizzana fms."
+   },
+   "251": {
+    "color": "rgb(255,212,97)",
+    "label": "Em+En - Mor + Nizzana fms."
+   },
+   "252": {
+    "color": "rgb(255,94,23)",
+    "label": "Qβg - Golan basalt flows (Muweissa and En Zivan flows)"
+   },
+   "253": {
+    "color": "rgb(242,99,92)",
+    "label": "Qβaw - En Awwazim flow"
+   },
+   "254": {
+    "color": "rgb(255,212,97)",
+    "label": "*Emn - Mor & Nizzana beds"
+   },
+   "256": {
+    "color": "rgb(250,186,143)",
+    "label": "Eq+Eha - Qeziot & Har Aqrav fms."
+   },
+   "257": {
+    "color": "rgb(250,204,209)",
+    "label": "Trms - Saharonim Fm."
+   },
+   "258": {
+    "color": "rgb(255,94,23)",
+    "label": "Qβgk - Keramim basalt"
+   },
+   "260": {
+    "color": "rgb(207,166,207)",
+    "label": "Trum - Mohila Fm."
+   },
+   "261": {
+    "color": "rgb(112,204,209)",
+    "label": "Jlam - Mishhor & Ardon fms."
+   },
+   "262": {
+    "color": "rgb(224,18,79)",
+    "label": "im (L) - Mesozoic Intrusive rocks (Laccolith)"
+   },
+   "263": {
+    "color": "rgb(252,202,162)",
+    "label": "Ol - Lakhish Fm."
+   },
+   "264": {
+    "color": "rgb(255,234,148)",
+    "label": "Ny - Yafo Fm."
+   },
+   "265": {
+    "color": "rgb(242,99,92)",
+    "label": "Pβa - Amud Basalt"
+   },
+   "266": {
+    "color": "rgb(255,240,112)",
+    "label": "NQr - Ravid Cgl."
+   },
+   "267": {
+    "color": "rgb(233,255,205)",
+    "label": "Nbg - Bira & Gesher fms. Undivided"
+   },
+   "268": {
+    "color": "rgb(209,15,255)",
+    "label": "Psk - Karbolet salt and shale Member"
+   },
+   "269": {
+    "color": "rgb(84,0,247)",
+    "label": "Psl - Lot salt Member"
+   },
+   "270": {
+    "color": "rgb(209,135,23)",
+    "label": "Psb - Benot Lot shale Member"
+   },
+   "271": {
+    "color": "rgb(140,255,171)",
+    "label": "Psm - Mearat Sedom salt Member"
+   },
+   "272": {
+    "color": "rgb(74,148,255)",
+    "label": "Psh - Hof shale and salt Member"
+   },
+   "273": {
+    "color": "rgb(255,138,255)",
+    "label": "Pskc - Karbolet caprock"
+   },
+   "274": {
+    "color": "rgb(179,145,255)",
+    "label": "Pslc - Lot caprock"
+   },
+   "275": {
+    "color": "rgb(209,255,235)",
+    "label": "Psmc - Mearat Sedom caprock"
+   },
+   "276": {
+    "color": "rgb(242,204,156)",
+    "label": "Qau - Amora Fm. Upper Mbr."
+   },
+   "281": {
+    "color": "rgb(242,99,92)",
+    "label": "PQβry - Yarda/Ruman basalt flows"
+   },
+   "283": {
+    "color": "rgb(181,166,158)",
+    "label": "Qy - Ye'elim Fm."
+   },
+   "284": {
+    "color": "rgb(217,207,199)",
+    "label": "Qas - Ashmura Fm."
+   },
+   "285": {
+    "color": "rgb(135,207,189)",
+    "label": "Qby - Gesher Bnot Ya'aqov Fm."
+   },
+   "287": {
+    "color": "rgb(217,226,218)",
+    "label": "Qkt - Tel Aviv calcarenite"
+   },
+   "288": {
+    "color": "rgb(255,242,0)",
+    "label": "Nhe - Heimar Cgl."
+   },
+   "289": {
+    "color": "rgb(201,227,0)",
+    "label": "Kukr - Khreibe Shamir (Juneidiya)"
+   },
+   "293": {
+    "color": "rgb(230,232,232)",
+    "label": "Qnh - Naharayim Fm."
+   },
+   "294": {
+    "color": "rgb(178,17,178)",
+    "label": "Trmr - Ra'af Fm."
+   },
+   "301": {
+    "color": "rgb(196,194,158)",
+    "label": "Qrg - Ramat Gerofit Cgl."
+   },
+   "302": {
+    "color": "rgb(232,214,102)",
+    "label": "Qbu - Biq`at Uvda Cgl."
+   },
+   "303": {
+    "color": "rgb(126,176,204)",
+    "label": "Jmz - Zohar Fm."
+   },
+   "304": {
+    "color": "rgb(217,84,31)",
+    "label": "Kumi1 - Mishash main chert"
+   },
+   "305": {
+    "color": "rgb(217,84,31)",
+    "label": "Kumi(p) - Mishash Fm. Main phosphorite"
+   },
+   "306": {
+    "color": "rgb(233,255,190)",
+    "label": "Nm - Mazar Fm."
+   },
+   "307": {
+    "color": "rgb(255,242,0)",
+    "label": "Nhz - Zefa Fm."
+   },
+   "308": {
+    "color": "rgb(201,214,166)",
+    "label": "m - Hatira Fm. (marine)"
+   },
+   "311": {
+    "color": "rgb(247,186,205)",
+    "label": "Em+Ep - Mor & Paran fms."
+   },
+   "312": {
+    "color": "rgb(255,242,0)",
+    "label": "Nhg - Gidron Mbr."
+   },
+   "313": {
+    "color": "rgb(255,242,0)",
+    "label": "Nhsm - Shahaq & Mashaq Mbr."
+   },
+   "314": {
+    "color": "rgb(199,235,250)",
+    "label": "Qd - Dead Sea Gr."
+   },
+   "315": {
+    "color": "rgb(199,235,250)",
+    "label": "Qsf - Seif Fm."
+   },
+   "316": {
+    "color": "rgb(194,181,0)",
+    "label": "Kum(u) - Menuha Fm. (upper)"
+   },
+   "317": {
+    "color": "rgb(194,181,0)",
+    "label": "Kum(l) - Menuha Fm. (lower)"
+   },
+   "318": {
+    "color": "rgb(255,242,0)",
+    "label": "Nhs - Shahaq Mbr."
+   },
+   "319": {
+    "color": "rgb(255,242,0)",
+    "label": "Nhm - Mashaq Mbr."
+   },
+   "320": {
+    "color": "rgb(255,94,23)",
+    "label": "Qasa - Amora Salt"
+   },
+   "321": {
+    "color": "rgb(176,120,13)",
+    "label": "Qal - Amora Fm. Lower Mbr."
+   },
+   "322": {
+    "color": "rgb(255,138,255)",
+    "label": "Qσgo - Odem scoria"
+   },
+   "324": {
+    "color": "rgb(247,178,173)",
+    "label": "Qτga - Avital Tuff"
+   },
+   "325": {
+    "color": "rgb(242,99,92)",
+    "label": "Qβu - Uzeir basalt"
+   },
+   "326": {
+    "color": "rgb(204,255,143)",
+    "label": "Kusb - Sahnin & Bina fms."
+   },
+   "328": {
+    "color": "rgb(245,245,245)",
+    "label": "R - Ruin"
+   },
+   "333": {
+    "color": "rgb(232,214,102)",
+    "label": "Nyt - Yatir Cgl."
+   },
+   "334": {
+    "color": "rgb(242,234,187)",
+    "label": "Qrl - Ruhama Loess & sand"
+   },
+   "337": {
+    "color": "rgb(230,232,232)",
+    "label": "Qc1 - Terrace cgl., high"
+   },
+   "338": {
+    "color": "rgb(230,232,232)",
+    "label": "Qc2 - Terrace cgl., low"
+   },
+   "339": {
+    "color": "rgb(242,99,92)",
+    "label": "Qβod - Ortal Fm. Dalwe flows"
+   },
+   "340": {
+    "color": "rgb(0,163,227)",
+    "label": "Jubh - Be'er Sheva & Haluza fms."
+   },
+   "341": {
+    "color": "rgb(0,0,0)",
+    "label": "Na(l) - Arava Fm. Lake sediments"
+   },
+   "342": {
+    "color": "rgb(217,207,199)",
+    "label": "Qze - Ze'elim Fm."
+   },
+   "343": {
+    "color": "rgb(111,55,148)",
+    "label": "- high grade metamorphic carbonates"
+   },
+   "344": {
+    "color": "rgb(232,118,173)",
+    "label": "Kτdf - Umm el Fahm Tuff"
+   },
+   "345": {
+    "color": "rgb(232,118,173)",
+    "label": "Kβdm - Me Ammi basalt"
+   },
+   "346": {
+    "color": "rgb(232,227,218)",
+    "label": "Nae - Arava Fm Edom facias"
+   },
+   "348": {
+    "color": "rgb(204,255,143)",
+    "label": "Kuw(y) - Weradim Fm. (Mizi Yahudi)"
+   },
+   "349": {
+    "color": "rgb(204,255,143)",
+    "label": "Kuw(a) - Weradim Fm. (Mizi Ahmar)"
+   },
+   "350": {
+    "color": "rgb(179,235,0)",
+    "label": "Kub (s) - Bina Fm. Sumaq Mbr."
+   },
+   "351": {
+    "color": "rgb(194,217,48)",
+    "label": "Kub (m) - Bina Fm. Muhraqa Mbr."
+   },
+   "352": {
+    "color": "rgb(164,255,71)",
+    "label": "Kumu - Muhraqa Fm."
+   },
+   "355": {
+    "color": "rgb(201,227,0)",
+    "label": "Kusr - Shamir Fm."
+   },
+   "356": {
+    "color": "rgb(201,227,0)",
+    "label": "Kukh - Khreibe Fm."
+   },
+   "358": {
+    "color": "rgb(189,255,130)",
+    "label": "Kubo - Bet Oren Fm."
+   },
+   "359": {
+    "color": "rgb(255,212,120)",
+    "label": "Et(l) - Timrat Fm. (lower)"
+   },
+   "360": {
+    "color": "rgb(255,212,120)",
+    "label": "Et(u) - Timrat Fm. (upper)"
+   },
+   "361": {
+    "color": "rgb(237,0,140)",
+    "label": "Pσd - Dalton scoria & Tuff"
+   },
+   "362": {
+    "color": "rgb(128,255,0)",
+    "label": "Kueh - En Hod Limestone"
+   },
+   "363": {
+    "color": "rgb(209,255,235)",
+    "label": "Quda - Daliyya Fm."
+   },
+   "367": {
+    "color": "rgb(209,135,23)",
+    "label": "Pyn - Netafim Fm."
+   },
+   "368": {
+    "color": "rgb(199,50,50)",
+    "label": "Pysv - Shehoret Fm. Variegated Mb."
+   },
+   "369": {
+    "color": "rgb(199,50,50)",
+    "label": "Pysw - Shehoret Fm. Whited Mb."
+   },
+   "370": {
+    "color": "rgb(199,50,50)",
+    "label": "Pysm - Shehoret Fm. Multicolored Mb."
+   },
+   "372": {
+    "color": "rgb(245,193,218)",
+    "label": "EYv - En Yahav volcanics"
+   },
+   "373": {
+    "color": "rgb(230,242,255)",
+    "label": "Al(g) - Soil, gyps."
+   },
+   "374": {
+    "color": "rgb(255,240,84)",
+    "label": "Nhh - Hufeira Fm."
+   },
+   "375": {
+    "color": "rgb(255,79,223)",
+    "label": "V(I) -"
+   },
+   "376": {
+    "color": "rgb(222,207,255)",
+    "label": "V(II) -"
+   },
+   "377": {
+    "color": "rgb(161,117,255)",
+    "label": "V(III) -"
+   },
+   "378": {
+    "color": "rgb(255,141,122)",
+    "label": "V(IV) -"
+   },
+   "379": {
+    "color": "rgb(255,141,122)",
+    "label": "V(V) -"
+   },
+   "380": {
+    "color": "rgb(255,141,122)",
+    "label": "V(IV-V) -"
+   },
+   "390": {
+    "color": "rgb(255,205,125)",
+    "label": "Emnh - Mor, Nizzana & Horsha fms."
+   },
+   "397": {
+    "color": "rgb(128,255,0)",
+    "label": "Kub(d) - Bina Fm. dolostone"
+   },
+   "398": {
+    "color": "rgb(128,255,0)",
+    "label": "Kub(l) - Bina Fm. limestone"
+   },
+   "399": {
+    "color": "rgb(204,222,143)",
+    "label": "Kui - Isfye Fm."
+   },
+   "400": {
+    "color": "rgb(204,222,143)",
+    "label": "Kui (l) - Isfye Fm. l'st"
+   },
+   "401": {
+    "color": "rgb(204,222,143)",
+    "label": "Kui (d) - Isfye Fm. dolostone"
+   },
+   "402": {
+    "color": "rgb(163,255,130)",
+    "label": "Kuar - Arqan Fm."
+   },
+   "403": {
+    "color": "rgb(204,255,143)",
+    "label": "Kuzi - Zikhron Fm."
+   },
+   "404": {
+    "color": "rgb(255,79,223)",
+    "label": "Kuτm - Maharal tuff"
+   },
+   "405": {
+    "color": "rgb(179,145,255)",
+    "label": "Kuτt - Tavasim tuff"
+   },
+   "406": {
+    "color": "rgb(166,61,68)",
+    "label": "Kuβr - Raqefet basalt"
+   },
+   "407": {
+    "color": "rgb(255,141,122)",
+    "label": "Kuvs - Shefeya volcanics"
+   },
+   "408": {
+    "color": "rgb(255,41,148)",
+    "label": "Kuτb - Bat Shelomo Tuff"
+   },
+   "409": {
+    "color": "rgb(189,214,204)",
+    "label": "Klty - Talme Yafe Fm."
+   },
+   "411": {
+    "color": "rgb(204,255,143)",
+    "label": "Kub1 - Bina Fm. lower Mbr."
+   },
+   "412": {
+    "color": "rgb(128,255,0)",
+    "label": "Kub2 - Bina Fm. upper Mbr."
+   },
+   "413": {
+    "color": "rgb(255,205,125)",
+    "label": "*Emnh - Mor, Nizzana & Horsha beds"
+   },
+   "415": {
+    "color": "rgb(232,224,214)",
+    "label": "Pe - Erk el Ahmar"
+   },
+   "420": {
+    "color": "rgb(179,235,0)",
+    "label": "Kuav+Kut - Avnon & Tamar fms."
+   },
+   "421": {
+    "color": "rgb(219,214,171)",
+    "label": "Na+Qz - Arava & Zehiha fms."
+   },
+   "422": {
+    "color": "rgb(130,176,0)",
+    "label": "Kuey+Klhh - Hevyon & En Yorqeam fms."
+   },
+   "472": {
+    "color": "rgb(255,94,23)",
+    "label": "πai - Ignimbrites & agglomerates"
+   },
+   "474": {
+    "color": "rgb(230,232,232)",
+    "label": "Qbc - Beach rocks & reefs"
+   },
+   "475": {
+    "color": "rgb(255,145,23)",
+    "label": "ςa - Amram Monzonite"
+   },
+   "476": {
+    "color": "rgb(250,162,80)",
+    "label": "qςa - Amram Quartz Syenite"
+   },
+   "477": {
+    "color": "rgb(255,199,168)",
+    "label": "νt - Taba Gneiss"
+   },
+   "478": {
+    "color": "rgb(250,204,209)",
+    "label": "νr - Roded Gneiss"
+   },
+   "479": {
+    "color": "rgb(247,178,173)",
+    "label": "νγ - Granitic Gneiss"
+   },
+   "480": {
+    "color": "rgb(74,148,255)",
+    "label": "σr - Roded Schist"
+   },
+   "481": {
+    "color": "rgb(199,235,250)",
+    "label": "σe - Elat Schist"
+   },
+   "482": {
+    "color": "rgb(255,41,148)",
+    "label": "qδr - Roded Quartz Diorite"
+   },
+   "485": {
+    "color": "rgb(176,181,120)",
+    "label": "Ne - Elot Fm."
+   },
+   "486": {
+    "color": "rgb(230,255,244)",
+    "label": "ηr - Roded Migmatite"
+   },
+   "487": {
+    "color": "rgb(232,118,173)",
+    "label": "γy - Yehoshafat Granite"
+   },
+   "488": {
+    "color": "rgb(214,99,82)",
+    "label": "γs - Shahmon Granite"
+   },
+   "489": {
+    "color": "rgb(207,166,207)",
+    "label": "γpr - Roded Granite Porphyry"
+   },
+   "490": {
+    "color": "rgb(247,178,173)",
+    "label": "γpa - Amram Granite Porphyry"
+   },
+   "491": {
+    "color": "rgb(247,186,205)",
+    "label": "γe - Elat Granite"
+   },
+   "492": {
+    "color": "rgb(255,120,23)",
+    "label": "πa - Amram Rhyolite"
+   },
+   "493": {
+    "color": "rgb(255,242,0)",
+    "label": "p∈cr - Roded cgl."
+   },
+   "494": {
+    "color": "rgb(255,245,84)",
+    "label": "p∈ce - Elat cgl."
+   },
+   "495": {
+    "color": "rgb(237,48,36)",
+    "label": "p∈β - Basalt&Andesitic&Trachitic flows&Tuffs"
+   },
+   "496": {
+    "color": "rgb(252,191,87)",
+    "label": "Δc - Dyke country"
+   },
+   "497": {
+    "color": "rgb(255,201,0)",
+    "label": "p∈cm - Mapalim Fm."
+   },
+   "498": {
+    "color": "rgb(163,255,130)",
+    "label": "Kuzy - Zafit & Yotvata mbrs."
+   },
+   "499": {
+    "color": "rgb(242,99,92)",
+    "label": "πry - Ramat Yotam Silicic Volcanic Rocks"
+   },
+   "500": {
+    "color": "rgb(213,213,213)",
+    "label": "Qga - Garof Fm."
+   },
+   "501": {
+    "color": "rgb(242,99,133)",
+    "label": "τgs - Givat Shehoret Andesitic&Trachytic Volcanic Complex"
+   },
+   "502": {
+    "color": "rgb(209,15,255)",
+    "label": "μr - Roded Amphibolite"
+   },
+   "503": {
+    "color": "rgb(84,42,129)",
+    "label": "γpt - Granite porphyry"
+   },
+   "505": {
+    "color": "rgb(242,234,187)",
+    "label": "Qn(r) - Nevatim Fm, red unit"
+   },
+   "507": {
+    "color": "rgb(186,52,121)",
+    "label": "Trβ - Triassic basalt"
+   },
+   "509": {
+    "color": "rgb(232,224,214)",
+    "label": "Qu - Ubeidiya Fm."
+   },
+   "510": {
+    "color": "rgb(230,255,244)",
+    "label": "- Sinkholes"
+   },
+   "511": {
+    "color": "rgb(230,232,232)",
+    "label": "Qfz(f) - Fazael Fm. fine clastics"
+   },
+   "512": {
+    "color": "rgb(230,232,232)",
+    "label": "Qfz(c) - Fazael Fm. coarse clastics"
+   },
+   "513": {
+    "color": "rgb(224,18,79)",
+    "label": "im (S) - Mesozoic Intrusive rocks (Shen Ramon)"
+   },
+   "514": {
+    "color": "rgb(230,64,150)",
+    "label": "Klβrc - Ramon basalt lava lake (caldera)"
+   },
+   "515": {
+    "color": "rgb(84,186,71)",
+    "label": "Kjd - Judea Group Dolomitized"
+   },
+   "526": {
+    "color": "rgb(128,255,0)",
+    "label": "KunR - Top Nezer Upper Mbr."
+   },
+   "527": {
+    "color": "rgb(246,136,180)",
+    "label": "VV - Volcanic Vent"
+   },
+   "530": {
+    "color": "rgb(235,227,222)",
+    "label": "- Gravel"
+   },
+   "604": {
+    "color": "rgb(229,232,232)",
+    "label": "Qec - Eden Cgl."
+   }
+  }
+ },
+ "geo200k": {
+  "field": "code",
+  "values": {
+   "1001": {
+    "color": "rgb(240,255,224)",
+    "label": "q , Alluvium - (Holocene)"
+   },
+   "1002": {
+    "color": "rgb(255,255,182)",
+    "label": "qs , Sand dunes - (Holocene)"
+   },
+   "1003": {
+    "color": "rgb(240,255,143)",
+    "label": "ql , Lisan Fm. - (Quaternary)"
+   },
+   "1004": {
+    "color": "rgb(219,219,200)",
+    "label": "ls , Landslide - (Quaternary)"
+   },
+   "1005": {
+    "color": "rgb(191,207,255)",
+    "label": "qk , Calcareous sandstone (\"kurkar\") - (Quaternary)"
+   },
+   "1006": {
+    "color": "rgb(255,245,235)",
+    "label": "qh , Red sand and loam (\"hamra\") - (Quaternary)"
+   },
+   "1007": {
+    "color": "rgb(209,255,255)",
+    "label": "qt , Travertine - (Quaternary)"
+   },
+   "1008": {
+    "color": "rgb(209,253,255)",
+    "label": "qt , Travertine (in Kurkar Group) - (Quaternary)"
+   },
+   "1009": {
+    "color": "rgb(209,255,224)",
+    "label": "qb , Benot Ya`akov Fm. - (Quaternary)"
+   },
+   "1010": {
+    "color": "rgb(224,255,161)",
+    "label": "qu , Gadot and Mishmar HaYarden fms.; Erq el Ahmar and Ubediye fms.; - (Pliocene-Pleistocene)"
+   },
+   "1011": {
+    "color": "rgb(255,240,222)",
+    "label": "qp , Playa deposits - (Quaternary)"
+   },
+   "1012": {
+    "color": "rgb(224,224,209)",
+    "label": "nqc , Conglomerate units, undivided - (Neogene - Quaternary)"
+   },
+   "1013": {
+    "color": "rgb(255,255,109)",
+    "label": "p , Bira and Gesher fms.; Kurdani Fm.; Pleshet Fm.; Mazar Fm. - (Pliocene)"
+   },
+   "1014": {
+    "color": "rgb(255,245,0)",
+    "label": "m , Hazeva Fm.; Hordos Fm.; Um Sabune Conglomerate; Kefar Gil`adi Fm. - (Miocene)"
+   },
+   "1015": {
+    "color": "rgb(255,223,143)",
+    "label": "mm , Ziqlag Fm.; Patish Fm.; Marine carbonate units in Lebanon - (Miocene)"
+   },
+   "1016": {
+    "color": "rgb(153,0,0)",
+    "label": "v , Volcanic cone - (Quaternary)"
+   },
+   "1017": {
+    "color": "rgb(240,0,16)",
+    "label": "βqw , Wa`ara Basalt - (Quaternary)"
+   },
+   "1018": {
+    "color": "rgb(240,32,17)",
+    "label": "βqg , Golan Basalt; Raqqad Basalt - (Quaternary)"
+   },
+   "1019": {
+    "color": "rgb(224,65,129)",
+    "label": "βc , Cover Basalt and Dalwe Basalt - (Pliocene - Pleistocene)"
+   },
+   "1020": {
+    "color": "rgb(209,0,112)",
+    "label": "βm , Lower Basalt and part of Intermediate Basalt - (Miocene)"
+   },
+   "1021": {
+    "color": "rgb(209,17,65)",
+    "label": "βn , Volcanic rock units, undifferentiated - (Miocene and Pliocene)"
+   },
+   "1022": {
+    "color": "rgb(191,0,48)",
+    "label": "βuc , Volcanic rock units, undifferentiated - (Upper Cretaceous)"
+   },
+   "1023": {
+    "color": "rgb(191,0,128)",
+    "label": "βlc , Basalt flows and volcaniclastics; Tayasir Volcanics - (Lower Cretaceous)"
+   },
+   "1024": {
+    "color": "rgb(240,191,127)",
+    "label": "ol , Lakhish Fm.; Susita Fm. - (Oligocene)"
+   },
+   "1025": {
+    "color": "rgb(255,210,182)",
+    "label": "ue , Bet Guvrin Fm.; Qeziot and Har Aqrav fms.; Fiq Fm. - (Upper Eocene)"
+   },
+   "1026": {
+    "color": "rgb(240,176,65)",
+    "label": "ebk , Bar Kokhba Fm. - (Middle Eocene)"
+   },
+   "1027": {
+    "color": "rgb(255,210,109)",
+    "label": "et , Timrat Fm.; Meroz and Yizre`el fms. - (Lower - Middle Eocene)"
+   },
+   "1028": {
+    "color": "rgb(240,170,0)",
+    "label": "ea , Adulam Fm.; Mor Fm. - (Lower Eocene)"
+   },
+   "1029": {
+    "color": "rgb(237,209,0)",
+    "label": "e , Eocene"
+   },
+   "1031": {
+    "color": "rgb(175,191,80)",
+    "label": "pa , Taqiye Fm. - (Paleocene)"
+   },
+   "1032": {
+    "color": "rgb(176,255,128)",
+    "label": "ma , Ghareb Fm. - (Maastrichtian)"
+   },
+   "1033": {
+    "color": "rgb(177,209,130)",
+    "label": "mp , Ghareb and Taqiye fms. (Maastrichtian - Paleocene)"
+   },
+   "1034": {
+    "color": "rgb(178,252,255)",
+    "label": "mz , Hatrurim Fm. (\"Mottled Zone\")"
+   },
+   "1037": {
+    "color": "rgb(255,168,109)",
+    "label": "ca , Mishash Fm. - (Campanian)"
+   },
+   "1038": {
+    "color": "rgb(198,224,25)",
+    "label": "sc , Menuha Fm. - (Coniacian - Campanian)"
+   },
+   "1039": {
+    "color": "rgb(198,240,25)",
+    "label": "con , Zihor Fm. - (Coniacian)"
+   },
+   "1040": {
+    "color": "rgb(174,255,0)",
+    "label": "sp , Mount Scopus Group - (Senonian - Paleocene)"
+   },
+   "1041": {
+    "color": "rgb(78,224,16)",
+    "label": "ts , Turonian - Santonian (Jordan)"
+   },
+   "1042": {
+    "color": "rgb(65,240,17)",
+    "label": "t , Bina Fm.; Derorim, Shivta and Nezer fms.; Ora and Gerofit fms. - (Turonian)"
+   },
+   "1043": {
+    "color": "rgb(96,255,33)",
+    "label": "ct , Cenomanian - Turonian in Lebanon"
+   },
+   "1045": {
+    "color": "rgb(113,240,17)",
+    "label": "c3 , Sakhnin and Yanuh fms.; Weradim Fm.; Tamar Fm. - (Cenomanian)"
+   },
+   "1046": {
+    "color": "rgb(143,240,79)",
+    "label": "c2 , Deir Hanna Fm.; Chalk and limestone rock units in Mt. Carmel; B. Meir, Moza, Amminadav and K. Shaul fms.; En Yorqe`am, Zafit and Avnon fms. - (Cenomanian)"
+   },
+   "1047": {
+    "color": "rgb(97,224,65)",
+    "label": "c1 , Yagur Fm; Kammon Fm.; G. Ye`arim, Soreq and Kesalon fms.; Hevyon Fm. - (Albian-Cenomanian)"
+   },
+   "1048": {
+    "color": "rgb(97,255,48)",
+    "label": "c , Albian - Cenomanian - (Jordan)"
+   },
+   "1050": {
+    "color": "rgb(176,144,63)",
+    "label": "lck , Kurnub Group - (Lower Cretaceous)"
+   },
+   "1051": {
+    "color": "rgb(79,176,111)",
+    "label": "lc , Nabi Sa`id, Ein el Assad, Hidra, Rama and Kefira fms. - (Lower Cretaceous)"
+   },
+   "1052": {
+    "color": "rgb(64,161,145)",
+    "label": "ju2 , Be`er Sheva and Haluza fms. - (Upper Jurassic)"
+   },
+   "1053": {
+    "color": "rgb(64,128,128)",
+    "label": "ju1 , Kidod Fm. - (Upper Jurassic)"
+   },
+   "1054": {
+    "color": "rgb(63,143,127)",
+    "label": "ju , Upper Jurassic"
+   },
+   "1055": {
+    "color": "rgb(255,255,75)",
+    "label": "ny , Yafo Fm. - (Pliocene)"
+   },
+   "1056": {
+    "color": "rgb(63,191,176)",
+    "label": "jm , Hermon Fm.; Mahmal Fm.; Zohar and Matmor fms. - (Middle Jurassic)"
+   },
+   "1057": {
+    "color": "rgb(90,250,245)",
+    "label": "jl1 , Mishhor and Ardon fms. - (Lower Jurassic)"
+   },
+   "1058": {
+    "color": "rgb(65,224,193)",
+    "label": "jl2 , Inmar Fm. - (Lower Jurassic)"
+   },
+   "1060": {
+    "color": "rgb(220,218,225)",
+    "label": "tr3 , Mohila Fm. - (Upper Triassic)"
+   },
+   "1061": {
+    "color": "rgb(143,159,191)",
+    "label": "tr2 , Saharonim Fm. - (Middle Triassic)"
+   },
+   "1062": {
+    "color": "rgb(144,128,176)",
+    "label": "tr1 , Gevanim Fm. - (Lower Triassic)"
+   },
+   "1063": {
+    "color": "rgb(143,96,143)",
+    "label": "tr , Permian and Triassic (Jordan)"
+   },
+   "1064": {
+    "color": "rgb(120,94,0)",
+    "label": "or , Disi Sandstone Fm. (Jordan) - (Ordovician)"
+   },
+   "1069": {
+    "color": "rgb(194,117,91)",
+    "label": "cb , Umm Ishrin Sandstone Fm. (Jordan), with Salib Fm. where Burj Fm. absent - (Cambrian)"
+   },
+   "1070": {
+    "color": "rgb(194,117,85)",
+    "label": "cb2 , Shehoret and Netafim fms. - (Cambrian)"
+   },
+   "1071": {
+    "color": "rgb(255,108,10)",
+    "label": "cb1 , Amudei Shelomo and Timna fms. - (Cambrian)"
+   },
+   "1072": {
+    "color": "rgb(255,108,0)",
+    "label": "cbb , Salib Arkosic Sandstone and Burj Dolomite-Shale fms. (Jordan) - (Cambrian)"
+   },
+   "1073": {
+    "color": "rgb(200,117,91)",
+    "label": "cby , Yam Suf Group - (Cambrian)"
+   },
+   "1075": {
+    "color": "rgb(255,255,64)",
+    "label": "ps , Sedom and Amora fms. - (Pliocene)"
+   },
+   "1076": {
+    "color": "rgb(240,222,31)",
+    "label": "emr , Maresha Fm. - (Middle Eocene)"
+   },
+   "1077": {
+    "color": "rgb(255,0,0)",
+    "label": "im , Intrusions and volcaniclastic rocks - (Mesozoic)"
+   },
+   "1078": {
+    "color": "rgb(255,0,255)",
+    "label": "in , Intrusive and pyroclastic rocks - (Miocene)"
+   },
+   "1079": {
+    "color": "rgb(255,210,72)",
+    "label": "enm , Nizzana, Horsha, Matred and Nahal Yeter fms. - (Lower - Middle Eocene)"
+   },
+   "1080": {
+    "color": "rgb(218,255,185)",
+    "label": "qsa , Samra Fm. - (Pliocene - Pleistocene)"
+   },
+   "1081": {
+    "color": "rgb(240,47,34)",
+    "label": "βqy , Yarmouk Basalt; Naharayim Basalt - (Quaternary)"
+   },
+   "1082": {
+    "color": "rgb(227,45,32)",
+    "label": "βqyr , Yarda Basalt - (Quaternary)"
+   },
+   "1083": {
+    "color": "rgb(224,52,72)",
+    "label": "βqh , Hasbani Basalt - (Quaternary)"
+   },
+   "1084": {
+    "color": "rgb(224,52,121)",
+    "label": "βpd , Dalton Basalt - (Pliocene)"
+   },
+   "1085": {
+    "color": "rgb(255,255,89)",
+    "label": "nql , Zehiha Fm.; Lacustrine deposits - (Neogene - Quaternary)"
+   },
+   "1089": {
+    "color": "rgb(200,50,100)",
+    "label": "δq , Qunai Diorite (Jordan) - (Precambrian)"
+   },
+   "1090": {
+    "color": "rgb(210,100,210)",
+    "label": "νa , Ahaymir Volcanics (Jordan) - (Precambrian)"
+   },
+   "1091": {
+    "color": "rgb(200,50,50)",
+    "label": "γf , Finan Granite (Jordan) - (Precambrian)"
+   },
+   "1092": {
+    "color": "rgb(180,180,0)",
+    "label": "πεσ , Saramouj Conglomerate and Hayalla Fm. (Jordan) - (Precambrian)"
+   },
+   "1093": {
+    "color": "rgb(140,85,95)",
+    "label": "νg , Ghuwayr Volcanics (Jordan) - (Precambrian)"
+   },
+   "1094": {
+    "color": "rgb(235,87,200)",
+    "label": "γy , Yutum Granite (Jordan) - (Precambrian)"
+   },
+   "1095": {
+    "color": "rgb(20,120,150)",
+    "label": "δr , Rachel Hornblende Quartz Diorite (Jordan) - (Precambrian)"
+   },
+   "1096": {
+    "color": "rgb(95,103,143)",
+    "label": "πu , Urf Porphyry (Jordan) - (Precambrian)"
+   },
+   "1097": {
+    "color": "rgb(150,30,60)",
+    "label": "μr , Rahma Foliated Granitoid (Jordan) - (Precambrian)"
+   },
+   "1098": {
+    "color": "rgb(80,186,147)",
+    "label": "γδr , Rumman Granodiorite  (Jordan)- (Precambrian)"
+   },
+   "1099": {
+    "color": "rgb(67,117,30)",
+    "label": "γνb , Abu Barqa Metasediments; Buseinat Gneiss (Jordan) - (Precambrian)"
+   },
+   "1100": {
+    "color": "rgb(56,117,64)",
+    "label": "μs , Abu Saq`a Schist (Jordan) - (Precambrian)"
+   },
+   "1101": {
+    "color": "rgb(85,255,33)",
+    "label": "cts , Cenomanian - Turonian - Senonian (Jordan)"
+   },
+   "1104": {
+    "color": "rgb(165,165,165)",
+    "label": "tr1r , Ra'af Fm. - (Lower Triassic)"
+   },
+   "1106": {
+    "color": "rgb(255,220,70)",
+    "label": "eav , Avedat Group - (Lower - Middle Eocene)"
+   },
+   "1118": {
+    "color": "rgb(255,94,218)",
+    "label": "γ , Elat Granite, Roded Granite Porphyry; Timna Granite Porphyry - (Precambrian)"
+   },
+   "1119": {
+    "color": "rgb(255,48,100)",
+    "label": "π , Rhyolitic Quartz Porphyry - (Precambrian)"
+   },
+   "1121": {
+    "color": "rgb(0,0,150)",
+    "label": "γs , Sammaniya Microgranite  (Jordan)- (Precambrian)"
+   },
+   "1123": {
+    "color": "rgb(217,89,35)",
+    "label": "γγν , Granitic Gneiss - (Precambrian)"
+   },
+   "1124": {
+    "color": "rgb(87,150,39)",
+    "label": "γν , Taba Gneiss; Roded Quartz Diorite Gneiss, Schist and Migmatites - (Precambrian)"
+   },
+   "1128": {
+    "color": "rgb(78,135,35)",
+    "label": "μ , Elat Schist - (Precambrian)"
+   },
+   "1129": {
+    "color": "rgb(118,145,214)",
+    "label": "α , Amphibolite (metabasite) - (Precambrian)"
+   },
+   "1131": {
+    "color": "rgb(206,17,65)",
+    "label": "βa , Andesite and Basalt flows - (Precambrian)"
+   },
+   "1133": {
+    "color": "rgb(94,138,113)",
+    "label": "πc , Elat Conglomerate, Roded Conglomerate - (Precambrian)"
+   },
+   "1134": {
+    "color": "rgb(217,54,54)",
+    "label": "γt , Timna Granite; Shahmon Granite; Yehoshafat Granite; Amram Granite Porphyry - (Precambrian)"
+   },
+   "1135": {
+    "color": "rgb(255,75,160)",
+    "label": "qδr , Roded Quartz Diorite - (Precambrian)"
+   },
+   "1136": {
+    "color": "rgb(153,125,176)",
+    "label": "σ , Syenite, Monzonite and other intermediate rocks - (Precambrian)"
+   },
+   "1137": {
+    "color": "rgb(80,120,90)",
+    "label": "δ , Gabbro, diorite and other basic rocks - (Precambrian)"
+   },
+   "1150": {
+    "color": "rgb(90,120,90)",
+    "label": "τd , Darba Tonalitic  (Jordan) - (Precambrian)"
+   },
+   "1151": {
+    "color": "rgb(0,120,120)",
+    "label": "μh , Duhayla Hornblendite (Jordan) - (Precambrian)"
+   },
+   "1152": {
+    "color": "rgb(70,120,120)",
+    "label": "γth , Thaur Gabbro  (Jordan) - (Precambrian)"
+   },
+   "1154": {
+    "color": "rgb(153,171,34)",
+    "label": "πεm , Muffaraqad Conglomerate (Jordan) - (Precambrian)"
+   },
+   "1155": {
+    "color": "rgb(135,110,150)",
+    "label": "μm , Minshar Monzogranite (Jordan) - (Precambrian)"
+   },
+   "1156": {
+    "color": "rgb(240,225,175)",
+    "label": "nqr , Ar Risha Gravel (Jordan) - (Neogene)"
+   },
+   "1161": {
+    "color": "rgb(207,196,163)",
+    "label": "qv , Kavul - (Quaternary)"
+   }
+  }
+ },
+ "groups": {
+  "field": "code_gr200",
+  "values": {
+   "1": {
+    "color": "rgb(240,255,143)",
+    "label": "Dead Sea Group (Pliocene - Pleistocene)"
+   },
+   "2": {
+    "color": "rgb(254,235,255)",
+    "label": "Kurkar Group (Pleistocene)"
+   },
+   "3": {
+    "color": "rgb(224,52,72)",
+    "label": "Bashan Group, volcanic rock units (Pliocene - Pleistocene)"
+   },
+   "4": {
+    "color": "rgb(255,245,0)",
+    "label": "Saqiye Group, upper part (Neogene)"
+   },
+   "5": {
+    "color": "rgb(240,170,0)",
+    "label": "Avedat Group (Lower - Middle Eocene)"
+   },
+   "6": {
+    "color": "rgb(198,224,25)",
+    "label": "Mount Scopus Group (Coniacian - Paleocene)"
+   },
+   "7": {
+    "color": "rgb(65,240,17)",
+    "label": "Judea Group, upper part (Albian - Coniacian)"
+   },
+   "8": {
+    "color": "rgb(176,179,63)",
+    "label": "Judea Group, lower part (Aptian - Albian)"
+   },
+   "9": {
+    "color": "rgb(176,144,63)",
+    "label": "Kurnub Group (Lower Cretaceous clastic rock units)"
+   },
+   "10": {
+    "color": "rgb(65,224,193)",
+    "label": "Arad Group (Jurassic)"
+   },
+   "11": {
+    "color": "rgb(144,128,176)",
+    "label": "Ramon Group (Triassic)"
+   },
+   "12": {
+    "color": "rgb(194,117,91)",
+    "label": "Yam Suf Group (Cambrian)"
+   },
+   "13": {
+    "color": "rgb(240,255,224)",
+    "label": "Recent deposits, including alluvium and soil"
+   },
+   "14": {
+    "color": "rgb(224,52,72)",
+    "label": "Neogene volcanic rocks (mainly in Jordan)"
+   },
+   "15": {
+    "color": "rgb(191,0,128)",
+    "label": "Mesozoic volcanic rocks"
+   },
+   "16": {
+    "color": "rgb(194,194,180)",
+    "label": "Conglomerate units (Neogene - Quaternary)"
+   },
+   "17": {
+    "color": "rgb(255,255,109)",
+    "label": "Pliocene rock units"
+   },
+   "18": {
+    "color": "rgb(255,0,0)",
+    "label": "Precambrian rock units"
+   },
+   "19": {
+    "color": "rgb(151,219,242)",
+    "label": "Sea"
+   },
+   "20": {
+    "color": "rgb(240,170,1)",
+    "label": "Eocene rock units, undivided"
+   },
+   "21": {
+    "color": "rgb(78,224,16)",
+    "label": "Ajlun and Belqa groups (Cretaceous, Jordan)"
+   },
+   "22": {
+    "color": "rgb(255,220,70)",
+    "label": "Saqiye Group, lower part (Upper Eocene - Oligocene)"
+   }
+  }
+ },
+ "litho": {
+  "field": "code_litho",
+  "values": {
+   "1": {
+    "color": "rgb(230,0,0)",
+    "label": "V , Volcanic"
+   },
+   "2": {
+    "color": "rgb(169,0,230)",
+    "label": "I , Igneus"
+   },
+   "3": {
+    "color": "rgb(97,224,65)",
+    "label": "LDM , Limestone and dolostone"
+   },
+   "4": {
+    "color": "rgb(198,224,25)",
+    "label": "C , Chalk"
+   },
+   "5": {
+    "color": "rgb(217,131,61)",
+    "label": "F , Chert"
+   },
+   "6": {
+    "color": "rgb(245,239,164)",
+    "label": "Ml , Very soft chalk"
+   },
+   "7": {
+    "color": "rgb(140,255,171)",
+    "label": "H , Halite"
+   },
+   "8": {
+    "color": "rgb(255,211,127)",
+    "label": "SS , Sandstone"
+   },
+   "9": {
+    "color": "rgb(247,215,225)",
+    "label": "KH , Kurkar & Hamra"
+   },
+   "10": {
+    "color": "rgb(232,227,219)",
+    "label": "Cg , Conglomerate"
+   },
+   "11": {
+    "color": "rgb(245,245,245)",
+    "label": "Al , Alluvium"
+   },
+   "12": {
+    "color": "rgb(255,255,0)",
+    "label": "S , Sand"
+   },
+   "13": {
+    "color": "rgb(151,219,242)",
+    "label": "Sea"
+   },
+   "15": {
+    "color": "rgb(235,227,222)",
+    "label": "LS , Landslide"
+   },
+   "17": {
+    "color": "rgb(78,78,78)",
+    "label": "Ca , Cavul"
+   },
+   "18": {
+    "color": "rgb(230,0,0)",
+    "label": "Sc , Scoria cones"
+   }
+  }
+ },
+ "hydro": {
+  "field": "code_hydro",
+  "values": {
+   "1": {
+    "color": "rgb(48,99,255)",
+    "label": "P Permeable"
+   },
+   "2": {
+    "color": "rgb(242,99,92)",
+    "label": "SP Semi permiable"
+   },
+   "3": {
+    "color": "rgb(255,247,153)",
+    "label": "IP Impermeable"
+   },
+   "4": {
+    "color": "rgb(217,84,31)",
+    "label": "MP Mixed permeability"
+   },
+   "5": {
+    "color": "rgb(245,245,245)",
+    "label": "Al Alluvium"
+   }
+  }
+ }
+}

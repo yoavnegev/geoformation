@@ -1,0 +1,414 @@
+{
+ "units50k": [
+  {
+   "code": 247,
+   "symbol": "Peg",
+   "name": "Egel Cgl.",
+   "name_he": "קונגלומרט עגל"
+  },
+  {
+   "code": 156,
+   "symbol": "Pm",
+   "name": "Mahanayim Marl",
+   "name_he": "חוואר מחניים"
+  },
+  {
+   "code": 415,
+   "symbol": "Pe",
+   "name": "Erk el Ahmar",
+   "name_he": " "
+  },
+  {
+   "code": 272,
+   "symbol": "Psh",
+   "name": "Hof shale and salt Member",
+   "name_he": "פרט פצלי חוף ומלח"
+  },
+  {
+   "code": 275,
+   "symbol": "Psmc",
+   "name": "Mearat Sedom caprock",
+   "name_he": " "
+  },
+  {
+   "code": 271,
+   "symbol": "Psm",
+   "name": "Mearat Sedom salt Member",
+   "name_he": "פרט מלח מערת סדום"
+  },
+  {
+   "code": 270,
+   "symbol": "Psb",
+   "name": "Benot Lot shale Member",
+   "name_he": "פרט פצלי בנות לוט"
+  },
+  {
+   "code": 274,
+   "symbol": "Pslc",
+   "name": "Lot caprock",
+   "name_he": " "
+  },
+  {
+   "code": 269,
+   "symbol": "Psl",
+   "name": "Lot salt Member",
+   "name_he": "פרט מלח לוט"
+  },
+  {
+   "code": 273,
+   "symbol": "Pskc",
+   "name": "Karbolet caprock",
+   "name_he": " "
+  },
+  {
+   "code": 268,
+   "symbol": "Psk",
+   "name": "Karbolet salt and shale Member",
+   "name_he": "פרט כרבולת מלח ופצלים"
+  },
+  {
+   "code": 31,
+   "symbol": "NQs",
+   "name": "Samra Fm.",
+   "name_he": "תצורת סמרה"
+  },
+  {
+   "code": 132,
+   "symbol": "Nqef",
+   "name": "En Feshha Cgl",
+   "name_he": "קונגלומרט עין פשחה"
+  },
+  {
+   "code": 266,
+   "symbol": "NQr",
+   "name": "Ravid Cgl.",
+   "name_he": "קונגלומרט רביד"
+  },
+  {
+   "code": 47,
+   "symbol": "NQ ap",
+   "name": "Pleshet & Ahuzam fms.",
+   "name_he": "תצורות פלשת ואחוזם"
+  },
+  {
+   "code": 201,
+   "symbol": "NQa",
+   "name": "Ahuzam Cgl.",
+   "name_he": "קונגלומרט אחוזם"
+  },
+  {
+   "code": 264,
+   "symbol": "Ny",
+   "name": "Yafo Fm.",
+   "name_he": "תצורת יפו"
+  },
+  {
+   "code": 267,
+   "symbol": "Nbg",
+   "name": "Bira & Gesher fms. Undivided",
+   "name_he": "תצורות בירה וגשר. לא מחולק"
+  },
+  {
+   "code": 162,
+   "symbol": "Pg",
+   "name": "Gesher Fm.",
+   "name_he": "תצורת גשר"
+  },
+  {
+   "code": 143,
+   "symbol": "Mbi",
+   "name": "Bira Fm.",
+   "name_he": "תצורת בירה"
+  },
+  {
+   "code": 181,
+   "symbol": "NQg",
+   "name": "Giv'at Oz Cgl.",
+   "name_he": "קונגלומרט גבעת עוז"
+  },
+  {
+   "code": 485,
+   "symbol": "Ne",
+   "name": "Elot Fm.",
+   "name_he": "תצורת אילות"
+  },
+  {
+   "code": 288,
+   "symbol": "Nhe",
+   "name": "Heimar Cgl.",
+   "name_he": "קונגלומרט חימר"
+  },
+  {
+   "code": 421,
+   "symbol": "Na+Qz",
+   "name": "Arava & Zehiha fms.",
+   "name_he": " "
+  },
+  {
+   "code": 341,
+   "symbol": "Na(l)",
+   "name": "Arava Fm. Lake sediments",
+   "name_he": "תצורת ערבה, משקעי אגם"
+  },
+  {
+   "code": 94,
+   "symbol": "Nak",
+   "name": "Arava Fm. Kuntila mbr.",
+   "name_he": " "
+  },
+  {
+   "code": 306,
+   "symbol": "Nm",
+   "name": "Mazar Fm.",
+   "name_he": "תצורת מזר"
+  },
+  {
+   "code": 95,
+   "symbol": "Nas",
+   "name": "Arava Fm. Sagi mbr.",
+   "name_he": " "
+  },
+  {
+   "code": 346,
+   "symbol": "Nae",
+   "name": "Arava Fm Edom facias",
+   "name_he": "תצורת ערבה, פציאס אדום"
+  },
+  {
+   "code": 78,
+   "symbol": "Na",
+   "name": "Arava Fm.",
+   "name_he": "תצורת ערבה"
+  },
+  {
+   "code": 87,
+   "symbol": "Nc",
+   "name": "Neogene cgl.",
+   "name_he": "קונגלומרט נאוגני"
+  },
+  {
+   "code": 46,
+   "symbol": "NQc",
+   "name": "Neogene-Quaternary conglomerate units",
+   "name_he": "יחידות קונגלומרט נאוגן-רביעון"
+  },
+  {
+   "code": 28,
+   "symbol": "NQp",
+   "name": "Pleshet Fm.",
+   "name_he": "תצורת פלשת"
+  },
+  {
+   "code": 333,
+   "symbol": "Nyt",
+   "name": "Yatir Cgl.",
+   "name_he": "קונגלומרט יתיר"
+  },
+  {
+   "code": 10,
+   "symbol": "Nb",
+   "name": "Bet Nir Cgl.",
+   "name_he": "קונגלומרט בית ניר"
+  },
+  {
+   "code": 69,
+   "symbol": "Npt",
+   "name": "Patish Fm.",
+   "name_he": "תצורת פטיש"
+  },
+  {
+   "code": 12,
+   "symbol": "Nz",
+   "name": "Ziqlag Fm.",
+   "name_he": "תצורת צקלג"
+  },
+  {
+   "code": 221,
+   "symbol": "Nkg",
+   "name": "Kefar Giladi Fm.",
+   "name_he": "תצורת כפר גלעדי"
+  },
+  {
+   "code": 238,
+   "symbol": "Nhq",
+   "name": "Huqoq Fm.",
+   "name_he": "תצורת חקוק"
+  },
+  {
+   "code": 178,
+   "symbol": "Mhu",
+   "name": "Hordos and Umm Sabune Cgl",
+   "name_he": "קונגלומרטים הורדוס ואום סבונה"
+  },
+  {
+   "code": 145,
+   "symbol": "Mu",
+   "name": "Umm Sabune Cgl",
+   "name_he": "קונגלומרט אום סבונה"
+  },
+  {
+   "code": 146,
+   "symbol": "Mh",
+   "name": "Hordos Fm.",
+   "name_he": "תצורת הורדוס"
+  },
+  {
+   "code": 163,
+   "symbol": "Me",
+   "name": "En Gev Fm.",
+   "name_he": "תצורת עין גב"
+  },
+  {
+   "code": 307,
+   "symbol": "Nhz",
+   "name": "Zefa Fm.",
+   "name_he": "תצורת צפע"
+  },
+  {
+   "code": 67,
+   "symbol": "Nhi",
+   "name": "Hazeva Fm. `top Cgl`",
+   "name_he": "תצורת חצבה, קונגלומרט עליון"
+  },
+  {
+   "code": 312,
+   "symbol": "Nhg",
+   "name": "Gidron Mbr.",
+   "name_he": "פרט גידרון"
+  },
+  {
+   "code": 313,
+   "symbol": "Nhsm",
+   "name": "Shahaq & Mashaq Mbr.",
+   "name_he": "פרטים שחק ומשק"
+  },
+  {
+   "code": 319,
+   "symbol": "Nhm",
+   "name": "Mashaq Mbr.",
+   "name_he": "פרט משק"
+  },
+  {
+   "code": 318,
+   "symbol": "Nhs",
+   "name": "Shahaq Mbr.",
+   "name_he": "פרט שחק"
+  },
+  {
+   "code": 169,
+   "symbol": "Nh",
+   "name": "Hazeva Fm.",
+   "name_he": "תצורת חצבה"
+  },
+  {
+   "code": 117,
+   "symbol": "Nr",
+   "name": "Raham cgl.",
+   "name_he": "קונגלומרט רחם"
+  },
+  {
+   "code": 374,
+   "symbol": "Nhh",
+   "name": "Hufeira Fm.",
+   "name_he": " "
+  },
+  {
+   "code": 164,
+   "symbol": "Os",
+   "name": "Susita Fm.",
+   "name_he": "תצורת סוסיתא"
+  },
+  {
+   "code": 205,
+   "symbol": "Mic",
+   "name": "Indur Cgl.",
+   "name_he": "קונגלומרט אנדור"
+  },
+  {
+   "code": 165,
+   "symbol": "Of",
+   "name": "Fiq Fm.",
+   "name_he": "תצורת פיק"
+  },
+  {
+   "code": 263,
+   "symbol": "Ol",
+   "name": "Lakhish Fm.",
+   "name_he": "תצורת לכיש"
+  },
+  {
+   "code": 186,
+   "symbol": "*Nz",
+   "name": "Landslide of Ziqlag beds",
+   "name_he": "גלישה של שכבות תצורת צקלג"
+  }
+ ],
+ "units200k": [
+  {
+   "code": 1010,
+   "symbol": "qu",
+   "name": "Gadot and Mishmar HaYarden fms.; Erq el Ahmar and Ubediye fms.; - (Pliocene-Pleistocene)",
+   "name_he": "תצורות גדות, משמר הירדן, ארק אל-אחמר ועובדייה (פליוקן- פ"
+  },
+  {
+   "code": 1012,
+   "symbol": "nqc",
+   "name": "Conglomerate units, undivided - (Neogene - Quaternary)",
+   "name_he": "יחידות קונגלומרט, לא מחולקות (ניאוגן- קוורטר)"
+  },
+  {
+   "code": 1013,
+   "symbol": "p",
+   "name": "Bira and Gesher fms.; Kurdani Fm.; Pleshet Fm.; Mazar Fm. - (Pliocene)",
+   "name_he": "תצורות בירה וגשר, תצורת כורדני, תצורת פלשת, תצורת מזר (פ"
+  },
+  {
+   "code": 1014,
+   "symbol": "m",
+   "name": "Hazeva Fm.; Hordos Fm.; Um Sabune Conglomerate; Kefar Gil`adi Fm. - (Miocene)",
+   "name_he": "תצורת חצבה, תצורת הורדוס, קונגלומרט אום סבונה, תצורת כפ"
+  },
+  {
+   "code": 1015,
+   "symbol": "mm",
+   "name": "Ziqlag Fm. - (Miocene)",
+   "name_he": "תצורת ציקלג (מיוקן)"
+  },
+  {
+   "code": 1024,
+   "symbol": "ol",
+   "name": "Lakhish Fm. - (Oligocene)",
+   "name_he": "תצורת לכיש (אוליגוקן)"
+  },
+  {
+   "code": 1055,
+   "symbol": "ny",
+   "name": "Yafo Fm. - (Pliocene)",
+   "name_he": "תצורת יפו (פליוקן)"
+  },
+  {
+   "code": 1075,
+   "symbol": "ps",
+   "name": "Sedom and Amora fms. - (Pliocene)",
+   "name_he": "תצורות סדום ועמורה (פליוקן)"
+  },
+  {
+   "code": 1080,
+   "symbol": "qsa",
+   "name": "Samra Fm. - (Pliocene - Pleistocene)",
+   "name_he": "תצורת סמרה (פליוקן - פלייסטוקן)"
+  },
+  {
+   "code": 1085,
+   "symbol": "nql",
+   "name": "Zehiha Fm.; Lacustrine deposits - (Neogene - Quaternary)",
+   "name_he": "תצורת צחיחה, משקעים לקוסטריים (נאוגן - קוורטר)"
+  },
+  {
+   "code": 1156,
+   "symbol": "nqr",
+   "name": "Ar Risha Gravel (Jordan) - (Neogene)",
+   "name_he": "חלוקי א-רישא (ירדן) (נאוגן)"
+  }
+ ]
+}

@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#5b3a1e">
+  <title>Geoformation — what rock am I on?</title>
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="icons/icon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="icons/icon-192.png">
+  <link rel="stylesheet" href="vendor/leaflet/leaflet.css">
+  <link rel="stylesheet" href="src/app.css">
+</head>
+<body>
+  <header class="bar">
+    <h1>Geoformation <span class="sub">Israel</span></h1>
+    <span id="net" class="pill" title="Network status"></span>
+  </header>
+
+  <form id="coord-form" class="controls" autocomplete="off">
+    <button type="button" id="btn-locate" class="primary" aria-pressed="false">📍 My location</button>
+    <input id="coord-input" inputmode="text" placeholder="31.7683, 35.2137" aria-label="Coordinates (lat, lon)">
+    <button type="submit">Go</button>
+  </form>
+
+  <div id="banner" class="banner" hidden></div>
+
+  <main>
+    <div id="map" role="application" aria-label="Geological map"></div>
+    <section id="result" class="card" aria-live="polite">
+      <p class="hint">Tap the map, enter coordinates, or use your location.</p>
+    </section>
+  </main>
+
+  <footer>
+    <details>
+      <summary>Data source, disclaimer &amp; citation</summary>
+      <p>Geology: <a href="https://egozi.gsi.gov.il/portal/apps/geologicalmapofisrael50000" target="_blank" rel="noopener">Geological Survey of Israel</a>, 1:50,000 map sheets; 1:200,000 map (2014) where 1:50,000 is missing. Data copy: <span id="data-date">…</span>.</p>
+      <p dir="rtl" lang="he">גיליונות המפה הגיאולוגית בקנ"מ 1:50,000 של ישראל נוצרו בידי מחברים שונים, בגישות שונות, במהלך 50 השנים האחרונות. המפה הגיאולוגית מתעדכנת מעת לעת ועל המשתמש לוודא שברשותו המידע העדכני.</p>
+      <p>The 1:50,000 sheets were compiled by different authors, with different approaches, over the last 50 years. The map is updated periodically; you must verify you have current information.</p>
+      <p dir="rtl" lang="he">ציטוט: המכון הגיאולוגי לישראל. מפה גיאולוגית בקנ"מ 1:50,000, ישראל.</p>
+      <p>Each result also shows its own sheet citation. Citation rules: <a href="https://www.gov.il/BlobFolder/reports/sneh-et-al-17-2026/he/report_2026_GSI-17-2026.pdf" target="_blank" rel="noopener">GSI report 17/2026</a>.</p>
+      <p>Formation descriptions (age details, fossils, thickness, environment) are an <strong>unverified</strong> summary of published stratigraphy, not GSI data.</p>
+    </details>
+  </footer>
+
+  <script src="vendor/leaflet/leaflet.js"></script>
+  <script type="module" src="src/app.js"></script>
+</body>
+</html>

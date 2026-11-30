@@ -1,0 +1,318 @@
+{
+ "units50k": [
+  {
+   "code": 17,
+   "symbol": "Klke",
+   "name": "Kesalon Fm.",
+   "name_he": "תצורת כסלון"
+  },
+  {
+   "code": 39,
+   "symbol": "Kls",
+   "name": "Soreq Fm.",
+   "name_he": "תצורת שורק"
+  },
+  {
+   "code": 40,
+   "symbol": "Klgy",
+   "name": "Giv`at Ye`arim Fm.",
+   "name_he": "תצורת גבעת יערים"
+  },
+  {
+   "code": 42,
+   "symbol": "Klk",
+   "name": "Kefira Fm.",
+   "name_he": "תצורת כפירה"
+  },
+  {
+   "code": 139,
+   "symbol": "Klhh",
+   "name": "Hevyon Fm.",
+   "name_he": "תצורת חביון"
+  },
+  {
+   "code": 209,
+   "symbol": "Klkam",
+   "name": "Kamon Fm.",
+   "name_he": "תצורת כמון"
+  },
+  {
+   "code": 409,
+   "symbol": "Klty",
+   "name": "Talme Yafe Fm.",
+   "name_he": null
+  },
+  {
+   "code": 127,
+   "symbol": "Klya",
+   "name": "Yagur Fm.",
+   "name_he": "תצורת יגור"
+  },
+  {
+   "code": 216,
+   "symbol": "Klma",
+   "name": "Mas'ada Fm.",
+   "name_he": "תצורת מסעדה"
+  },
+  {
+   "code": 208,
+   "symbol": "Klir",
+   "name": "Hidra, Asfuri & Rama fms.",
+   "name_he": "תצורות הידרה, אספורי ורמה"
+  },
+  {
+   "code": 128,
+   "symbol": "Klr",
+   "name": "Rama Fm.",
+   "name_he": "תצורת רמה"
+  },
+  {
+   "code": 130,
+   "symbol": "Kli",
+   "name": "Hidra Fm. (incl. Asfuri Fm.)",
+   "name_he": "תצורת הידרה (כולל תצורת עספורי)"
+  },
+  {
+   "code": 43,
+   "symbol": "Klq",
+   "name": "Qatana Fm.",
+   "name_he": "תצורת קטנה"
+  },
+  {
+   "code": 44,
+   "symbol": "Kle",
+   "name": "En Qinya Fm.",
+   "name_he": "תצורת עין קנייא"
+  },
+  {
+   "code": 41,
+   "symbol": "Klt",
+   "name": "Tammun Fm.",
+   "name_he": "תצורת טמון"
+  },
+  {
+   "code": 129,
+   "symbol": "Klei",
+   "name": "Ein El Assad Fm.",
+   "name_he": "תצורת עין אל אסד"
+  },
+  {
+   "code": 234,
+   "symbol": "Klhn",
+   "name": "Hatira and Nabi Sa'id fms.",
+   "name_he": "תצורות חתירה ונבי סעיד"
+  },
+  {
+   "code": 206,
+   "symbol": "Kln",
+   "name": "Nabi Said Formation",
+   "name_he": "תצורת נבי סעיד"
+  },
+  {
+   "code": 55,
+   "symbol": "Lc",
+   "name": "Gres de base, Nabi Sa`id, Ein el Assad, Hidra, Rama",
+   "name_he": "תצורות חול הבסיס, נבי סעיד, עין אל אסד, הידרה, ורמה"
+  },
+  {
+   "code": 86,
+   "symbol": "Klsa",
+   "name": "Samar Fm.",
+   "name_he": "תצורת סמרה"
+  },
+  {
+   "code": 104,
+   "symbol": "Klav",
+   "name": "Avrona Fm.",
+   "name_he": "תצורת עברונה"
+  },
+  {
+   "code": 103,
+   "symbol": "Klam",
+   "name": "Amir Fm.",
+   "name_he": "תצורת אמיר"
+  },
+  {
+   "code": 308,
+   "symbol": "m",
+   "name": "Hatira Fm. (marine)",
+   "name_he": "תצורת חתירה (ימי)"
+  },
+  {
+   "code": 191,
+   "symbol": "Klh",
+   "name": "Hatira Fm.",
+   "name_he": "תצורת חתירה"
+  },
+  {
+   "code": 190,
+   "symbol": "Klar",
+   "name": "Arod Cgl.",
+   "name_he": "קונגלומרט ערוד"
+  },
+  {
+   "code": 340,
+   "symbol": "Jubh",
+   "name": "Be'er Sheva & Haluza fms.",
+   "name_he": "תצורות באר שבע וחלוצה"
+  },
+  {
+   "code": 233,
+   "symbol": "Juh",
+   "name": "Haluza Fm.",
+   "name_he": "תצורת חלוצה"
+  },
+  {
+   "code": 232,
+   "symbol": "Jub",
+   "name": "Be'er Sheva Fm.",
+   "name_he": "תצורת באר שבע"
+  },
+  {
+   "code": 131,
+   "symbol": "Juk",
+   "name": "Kidod Fm.",
+   "name_he": "תצורת כידוד"
+  },
+  {
+   "code": 185,
+   "symbol": "Jmh",
+   "name": "Hermon Fm.",
+   "name_he": "תצורת חרמון"
+  },
+  {
+   "code": 303,
+   "symbol": "Jmz",
+   "name": "Zohar Fm.",
+   "name_he": "תצורת זהר"
+  },
+  {
+   "code": 61,
+   "symbol": "Jmm",
+   "name": "Mahmal Fm.",
+   "name_he": "תצורת מחמל"
+  },
+  {
+   "code": 198,
+   "symbol": "Jli",
+   "name": "Inmar Fm.",
+   "name_he": "תצורת אינמר"
+  },
+  {
+   "code": 261,
+   "symbol": "Jlam",
+   "name": "Mishhor & Ardon fms.",
+   "name_he": "תצורות משחור וארדון"
+  },
+  {
+   "code": 260,
+   "symbol": "Trum",
+   "name": "Mohila Fm.",
+   "name_he": "תצורת מוחילה"
+  },
+  {
+   "code": 257,
+   "symbol": "Trms",
+   "name": "Saharonim Fm.",
+   "name_he": "תצורת סהרונים"
+  },
+  {
+   "code": 192,
+   "symbol": "Trmg",
+   "name": "Gevanim Fm.",
+   "name_he": "תצורת גוונים"
+  },
+  {
+   "code": 294,
+   "symbol": "Trmr",
+   "name": "Ra'af Fm.",
+   "name_he": null
+  }
+ ],
+ "units200k": [
+  {
+   "code": 1047,
+   "symbol": "c1",
+   "name": "Yagur Fm; Kammon Fm.; G. Ye`arim, Soreq and Kesalon fms.; Hevyon Fm. - (Albian-Cenomanian)",
+   "name_he": "תצורת יגור, תצורת כמון, תצורות גבעת יערים, שורק וכסלון,"
+  },
+  {
+   "code": 1048,
+   "symbol": "c",
+   "name": "Albian - Cenomanian - (Jordan)",
+   "name_he": "אלביין- קנומן (ירדן)"
+  },
+  {
+   "code": 1050,
+   "symbol": "lck",
+   "name": "Kurnub Group - (Lower Cretaceous)",
+   "name_he": "חבורת כורנוב (קרטיקון תחתון)"
+  },
+  {
+   "code": 1051,
+   "symbol": "lc",
+   "name": "Nabi Sa`id, Ein el Assad, Hidra, Rama and Kefira fms. - (Lower Cretaceous)",
+   "name_he": "תצורות נבי-סעיד, עין אל אסד, הידרה. תצורות רמה וכפירה (קר"
+  },
+  {
+   "code": 1052,
+   "symbol": "ju2",
+   "name": "Be`er Sheva and Haluza fms. - (Upper Jurassic)",
+   "name_he": "תצורות באר שבע וחלוצה (יורא עליון)"
+  },
+  {
+   "code": 1053,
+   "symbol": "ju1",
+   "name": "Kidod Fm. - (Upper Jurassic)",
+   "name_he": "תצורת כידוד (יורא עליון)"
+  },
+  {
+   "code": 1054,
+   "symbol": "ju",
+   "name": "Upper Jurassic",
+   "name_he": "יורא עליון"
+  },
+  {
+   "code": 1056,
+   "symbol": "jm",
+   "name": "Hermon Fm.; Mahmal Fm.; Zohar and Matmor fms. - (Middle Jurassic)",
+   "name_he": "תצורת חרמון, תצורת מחמל, תצורות זוהר ומחמל (יורא תיכון)"
+  },
+  {
+   "code": 1057,
+   "symbol": "jl1",
+   "name": "Mishhor and Ardon fms. - (Lower Jurassic)",
+   "name_he": "תצורות מישחור וארדון (יורא תחתון)"
+  },
+  {
+   "code": 1058,
+   "symbol": "jl2",
+   "name": "Inmar Fm. - (Lower Jurassic)",
+   "name_he": "תצורת אינמר (יורא תחתון)"
+  },
+  {
+   "code": 1060,
+   "symbol": "tr3",
+   "name": "Mohila Fm. - (Upper Triassic)",
+   "name_he": "תצורת מוחילה (טריאס עליון)"
+  },
+  {
+   "code": 1061,
+   "symbol": "tr2",
+   "name": "Saharonim Fm. - (Middle Triassic)",
+   "name_he": "תצורת סהרונים (טריאס תיכון)"
+  },
+  {
+   "code": 1062,
+   "symbol": "tr1",
+   "name": "Gevanim Fm. - (Lower Triassic)",
+   "name_he": "תצורת גוונים (טריאס תחתון)"
+  },
+  {
+   "code": 1104,
+   "symbol": "tr1r",
+   "name": "Ra'af Fm. - (Lower Triassic)",
+   "name_he": "תצורת רעף (טריאס תחתון)"
+  }
+ ]
+}

@@ -1,0 +1,36 @@
+# Geoformation — what rock am I standing on? (Israel)
+
+An offline mobile web app (PWA). Give it your GPS position, a tap on the map, or typed coordinates. It shows you on the GSI geological map and tells you the formation you're on: age, rock types, fossils, thickness, depositional environment, and the citation for the map sheet.
+
+## Run locally
+```sh
+python3 -m http.server 8000   # then open http://localhost:8000
+```
+Browsers treat `localhost` as secure, so GPS and the service worker work there. Any other host must use HTTPS (GitHub Pages works).
+
+## How it works
+- **Map data** comes from the Geological Survey of Israel's public ArcGIS services. They're downloaded once into `data/` and shipped with the app:
+  - 1:50,000 `GeoFormation` polygons and sheet outlines (`Map50000toc` FeatureServer)
+  - 1:200,000 geology, used where the 1:50,000 sheets have gaps (e.g. Eilat)
+  - 1:200,000 derivative layers: rock group, lithology class and permeability
+- **Lookup** runs entirely in the browser: bbox prefilter, then point-in-polygon (`src/lookup.js`). It needs no network. When the GPS is inaccurate, the app also lists other units within the error radius (capped at 200 m).
+- **Formation guide** (`data/formations.json`) adds age, fossils, thickness and the rest. GSI's GIS data doesn't include these. The entries are an AI-written summary of published stratigraphy, and every one is marked **unverified** in the UI with a confidence level. A geologist should review them. Entries are built from `build/guide-out/*.json` by `scripts/build-guide.mjs`.
+- **Offline**: `sw.js` precaches the app and all data. Street-map tiles you have already viewed are cached too. When online, the app compares its copy with GSI's last edit date and shows a banner if GSI has updated the map since.
+
+## Refresh data
+```sh
+node scripts/fetch-data.mjs     # re-download GSI layers into build/raw (~5 min)
+node scripts/simplify-data.mjs  # simplify (5 m) + compact-encode into data/*.json
+node scripts/build-guide.mjs    # rebuild formations.json + symbol-map.json
+node --test test/*.test.js      # unit + data-integrity tests
+```
+Bump `VERSION` in `sw.js` after changing app files, so installed copies pick up the new version.
+
+## Disclaimer & citation (GSI terms)
+> גיליונות המפה הגיאולוגית בקנ"מ 1:50,000 של ישראל נוצרו בידי מחברים שונים, בגישות שונות, במהלך 50 השנים האחרונות. המפה הגיאולוגית מתעדכנת מעת לעת ועל המשתמש לוודא שברשותו המידע העדכני.
+
+Each result shows its own sheet citation. Because the app uses all the sheets, cite the map as a whole:
+
+**המכון הגיאולוגי לישראל. מפה גיאולוגית בקנ"מ 1:50,000, ישראל.** Full citation rules are in [GSI report 17/2026](https://www.gov.il/BlobFolder/reports/sneh-et-al-17-2026/he/report_2026_GSI-17-2026.pdf).
+
+Known data quirk: 91 of the 1,820 1:50,000 polygons have no geometry, even in GSI's native format. They're skipped.

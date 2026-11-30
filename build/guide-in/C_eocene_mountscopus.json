@@ -1,0 +1,414 @@
+{
+ "units50k": [
+  {
+   "code": 63,
+   "symbol": "EOb",
+   "name": "Bet Guvrin Fm.",
+   "name_he": "תצורת בית גוברין"
+  },
+  {
+   "code": 256,
+   "symbol": "Eq+Eha",
+   "name": "Qeziot & Har Aqrav fms.",
+   "name_he": "תצורות קציעות והר עקרב"
+  },
+  {
+   "code": 199,
+   "symbol": "Eha",
+   "name": "Har Aqrav Fm.",
+   "name_he": "תצורת הר עקרב"
+  },
+  {
+   "code": 249,
+   "symbol": "Eqr",
+   "name": "Qeziot reef",
+   "name_he": "שונית קציאות"
+  },
+  {
+   "code": 187,
+   "symbol": "Eq",
+   "name": "Qeziot Fm.",
+   "name_he": "תצורת קציעות"
+  },
+  {
+   "code": 6,
+   "symbol": "Eav",
+   "name": "Avedat Gr.",
+   "name_he": "חבורת עבדת"
+  },
+  {
+   "code": 149,
+   "symbol": "Eiz+Ebk",
+   "name": "Izre`el & Bar Kokhba fms.",
+   "name_he": "תצורות יזרעאל ובר כוכבא"
+  },
+  {
+   "code": 151,
+   "symbol": "Ebk",
+   "name": "Bar Kokhba Fm.",
+   "name_he": "תצורת בר כוכבא"
+  },
+  {
+   "code": 150,
+   "symbol": "Eiz",
+   "name": "Izre`el Fm.",
+   "name_he": "תצורת יזרעאל"
+  },
+  {
+   "code": 360,
+   "symbol": "Et(u)",
+   "name": "Timrat Fm. (upper)",
+   "name_he": " "
+  },
+  {
+   "code": 359,
+   "symbol": "Et(l)",
+   "name": "Timrat Fm. (lower)",
+   "name_he": " "
+  },
+  {
+   "code": 148,
+   "symbol": "Eme",
+   "name": "Meroz Fm.",
+   "name_he": "תצורת מרוז"
+  },
+  {
+   "code": 77,
+   "symbol": "Emt",
+   "name": "Matred Fm.",
+   "name_he": "תצורת מטרד"
+  },
+  {
+   "code": 64,
+   "symbol": "Emr",
+   "name": "Maresha Fm.",
+   "name_he": "תצורת מרשה"
+  },
+  {
+   "code": 48,
+   "symbol": "Et",
+   "name": "Timrat Fm.",
+   "name_he": "תצורת תמרת"
+  },
+  {
+   "code": 197,
+   "symbol": "En+ Ey",
+   "name": "Nizzana & N. Yeter fms.",
+   "name_he": "תצורות ניצנה ונחל יתר"
+  },
+  {
+   "code": 45,
+   "symbol": "Ehmt",
+   "name": "Horsha & Matred fms.",
+   "name_he": "תצורות חורשה ומטרד"
+  },
+  {
+   "code": 189,
+   "symbol": "Ey",
+   "name": "Nahal Yeter Fm.",
+   "name_he": "תצורת נחל יתר"
+  },
+  {
+   "code": 65,
+   "symbol": "Eh",
+   "name": "Horsha Fm.",
+   "name_he": "תצורת חורשה"
+  },
+  {
+   "code": 250,
+   "symbol": "Emn",
+   "name": "Mor & Nizzana fms.",
+   "name_he": "תצורות מור וניצנה"
+  },
+  {
+   "code": 251,
+   "symbol": "Em+En",
+   "name": "Mor + Nizzana fms.",
+   "name_he": "תצורות מור וניצנה"
+  },
+  {
+   "code": 254,
+   "symbol": "*Emn",
+   "name": "Mor & Nizzana beds",
+   "name_he": "שכבות מור וניצנה"
+  },
+  {
+   "code": 75,
+   "symbol": "En",
+   "name": "Nizzana Fm.",
+   "name_he": "תצורת ניצנה"
+  },
+  {
+   "code": 123,
+   "symbol": "*En",
+   "name": "Landslide of Nizzana beds",
+   "name_he": "גלישות של שכבות תצורת ניצנה"
+  },
+  {
+   "code": 112,
+   "symbol": "Enh",
+   "name": "Nizzana & Horsha fms.",
+   "name_he": "תצורת ניצנה וחורשה"
+  },
+  {
+   "code": 390,
+   "symbol": "Emnh",
+   "name": "Mor, Nizzana & Horsha fms.",
+   "name_he": " "
+  },
+  {
+   "code": 413,
+   "symbol": "*Emnh",
+   "name": "Mor, Nizzana & Horsha beds",
+   "name_he": " "
+  },
+  {
+   "code": 59,
+   "symbol": "Enhmt",
+   "name": "Nizzana, Horsha & Matred fms.",
+   "name_he": "תצורות ניצנה, חורשה ומטרד"
+  },
+  {
+   "code": 311,
+   "symbol": "Em+Ep",
+   "name": "Mor & Paran fms.",
+   "name_he": null
+  },
+  {
+   "code": 195,
+   "symbol": "Em",
+   "name": "Mor Fm.",
+   "name_he": "תצורת מור"
+  },
+  {
+   "code": 49,
+   "symbol": "Ea",
+   "name": "Adulam Fm.",
+   "name_he": "תצורת עדולם"
+  },
+  {
+   "code": 50,
+   "symbol": "Kums",
+   "name": "Mount Scopus Group",
+   "name_he": "חבורת הר הצופים"
+  },
+  {
+   "code": 57,
+   "symbol": "KTgt",
+   "name": "Ghareb & Taqiye fms.",
+   "name_he": "תצורות ע'רב וטקייה"
+  },
+  {
+   "code": 62,
+   "symbol": "Tlt",
+   "name": "Taqiye Fm.",
+   "name_he": "תצורת טקייה"
+  },
+  {
+   "code": 32,
+   "symbol": "Kug",
+   "name": "Ghareb Fm.",
+   "name_he": "תצורת ע'רב"
+  },
+  {
+   "code": 194,
+   "symbol": "Kumm",
+   "name": "Menuha & Mishash fms.",
+   "name_he": "תצורות מנוחה ומישאש"
+  },
+  {
+   "code": 26,
+   "symbol": "Kumi",
+   "name": "Mishash Fm.",
+   "name_he": "תצורת מישאש"
+  },
+  {
+   "code": 305,
+   "symbol": "Kumi(p)",
+   "name": "Mishash Fm. Main phosphorite",
+   "name_he": "תצורת מישאש (פוספוריט עיקרי)"
+  },
+  {
+   "code": 304,
+   "symbol": "Kumi1",
+   "name": "Mishash main chert",
+   "name_he": " "
+  },
+  {
+   "code": 58,
+   "symbol": "Kumd",
+   "name": "Menuha Fm. Dolomitized",
+   "name_he": "תצורת מנוחה (דולומיט)"
+  },
+  {
+   "code": 19,
+   "symbol": "Kum",
+   "name": "Menuha Fm.",
+   "name_he": "תצורת מנוחה"
+  },
+  {
+   "code": 316,
+   "symbol": "Kum(u)",
+   "name": "Menuha Fm. (upper)",
+   "name_he": "תצורת מנוחה (עליון)"
+  },
+  {
+   "code": 317,
+   "symbol": "Kum(l)",
+   "name": "Menuha Fm. (lower)",
+   "name_he": "תצורת מנוחה (תחתון)"
+  },
+  {
+   "code": 133,
+   "symbol": "Kum2",
+   "name": "Menuha Fm.2",
+   "name_he": "תצורת מנוחה. 2"
+  },
+  {
+   "code": 134,
+   "symbol": "Kum1",
+   "name": "Menuha Fm.1",
+   "name_he": "תצורת מנוחה. 1"
+  },
+  {
+   "code": 213,
+   "symbol": "Kuma",
+   "name": "Menuha Fm. Ahihud Mbr.",
+   "name_he": "תצורת מנוחה, פרט אחיהוד"
+  },
+  {
+   "code": 212,
+   "symbol": "Kumk",
+   "name": "Menuha Fm. Kabri Marl",
+   "name_he": "תצורת מנוחה, חוואר כברי"
+  },
+  {
+   "code": 93,
+   "symbol": "Kumh",
+   "name": "Menuha Fm. Har Zefat Mbr.",
+   "name_he": "תצורת מנוחה, פרט הר צפת"
+  },
+  {
+   "code": 80,
+   "symbol": "Kuz",
+   "name": "Zihor Fm.",
+   "name_he": "תצורת ציחור"
+  },
+  {
+   "code": 352,
+   "symbol": "Kumu",
+   "name": "Muhraqa Fm.",
+   "name_he": "תצורת מוחרקה"
+  },
+  {
+   "code": 79,
+   "symbol": "Kuge",
+   "name": "Gerofit Fm.",
+   "name_he": "תצורת גרופית"
+  },
+  {
+   "code": 15,
+   "symbol": "Kumo",
+   "name": "Moza Fm.",
+   "name_he": "תצורת מוצא"
+  },
+  {
+   "code": 124,
+   "symbol": "*Kumi",
+   "name": "Landslide of Mishash beds",
+   "name_he": "גלישה של שכבות תצורת מישאש"
+  }
+ ],
+ "units200k": [
+  {
+   "code": 1025,
+   "symbol": "ue",
+   "name": "Bet Guvrin Fm.; Qeziot and Har Aqrav fms.; Fiq Fm. - (Upper Eocene)",
+   "name_he": "תצורת בית גוברין, תצורות קציעות והר עקרב, תצורת פיק (אאו"
+  },
+  {
+   "code": 1026,
+   "symbol": "ebk",
+   "name": "Bar Kokhba Fm. - (Middle Eocene)",
+   "name_he": "תצורת בר כוכבא (אאוקן תיכון)"
+  },
+  {
+   "code": 1027,
+   "symbol": "et",
+   "name": "Timrat Fm.; Meroz and Yizre`el fms. - (Lower - Middle Eocene)",
+   "name_he": "תצורת תמרת, תצורות מרוז ויזרעאל (אאוקן תחתון- תיכון)"
+  },
+  {
+   "code": 1028,
+   "symbol": "ea",
+   "name": "Adulam Fm.; Mor Fm. - (Lower Eocene)",
+   "name_he": "תצורת עדולם, תצורת מור (אאוקן תחתון)"
+  },
+  {
+   "code": 1029,
+   "symbol": "e",
+   "name": "Eocene",
+   "name_he": "אאוקן"
+  },
+  {
+   "code": 1031,
+   "symbol": "pa",
+   "name": "Taqiye Fm. - (Paleocene)",
+   "name_he": "תצורת טקייה (פליאוקן)"
+  },
+  {
+   "code": 1032,
+   "symbol": "ma",
+   "name": "Ghareb Fm. - (Maastrichtian)",
+   "name_he": "תצורת ע'רב (מסטריכט)"
+  },
+  {
+   "code": 1033,
+   "symbol": "mp",
+   "name": "Ghareb and Taqiye fms. (Maastrichtian - Paleocene)",
+   "name_he": "תצורת ע'רב, תצורת טקייה (מסטריכט-פליאוקן)"
+  },
+  {
+   "code": 1037,
+   "symbol": "ca",
+   "name": "Mishash Fm. - (Campanian)",
+   "name_he": "תצורת מישש (קמפן)"
+  },
+  {
+   "code": 1038,
+   "symbol": "sc",
+   "name": "Menuha Fm. - (Coniacian - Campanian)",
+   "name_he": "תצורת מנוחה (קוניאק-קמפן)"
+  },
+  {
+   "code": 1039,
+   "symbol": "con",
+   "name": "Zihor Fm. - (Coniacian)",
+   "name_he": "תצורת ציחור (קוניאק)"
+  },
+  {
+   "code": 1040,
+   "symbol": "sp",
+   "name": "Mount Scopus Group - (Senonian - Paleocene)",
+   "name_he": "חבורת הר הצופים (סנון- פליאוקן)"
+  },
+  {
+   "code": 1076,
+   "symbol": "emr",
+   "name": "Maresha Fm. - (Middle Eocene)",
+   "name_he": "תצורת מרשה (אאוקן תיכון)"
+  },
+  {
+   "code": 1079,
+   "symbol": "enm",
+   "name": "Nizzana, Horsha, Matred and Nahal Yeter fms. - (Lower - Middle Eocene)",
+   "name_he": "תצורות ניצנה, הורשה,  מטרד ונחל יתר (אאוקן תחתון-תיכון)"
+  },
+  {
+   "code": 1106,
+   "symbol": "eav",
+   "name": "Avedat Group - (Lower - Middle Eocene)",
+   "name_he": "חבורת עבדת (אאוקן תחתון- עליון)"
+  }
+ ]
+}

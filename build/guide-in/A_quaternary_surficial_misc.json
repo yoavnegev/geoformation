@@ -1,0 +1,492 @@
+{
+ "units50k": [
+  {
+   "code": 510,
+   "symbol": "",
+   "name": "Sinkholes",
+   "name_he": " "
+  },
+  {
+   "code": 1,
+   "symbol": "Al",
+   "name": "Alluvium, colluvium, soil",
+   "name_he": "אלוביום, קולוביום, קרקע"
+  },
+  {
+   "code": 161,
+   "symbol": "Q3-Al",
+   "name": "Terrace cgl., low & Alluvium",
+   "name_he": " "
+  },
+  {
+   "code": 116,
+   "symbol": "Al+Qp",
+   "name": "Al+Qp",
+   "name_he": "אלוביום+ משקעי פלייה"
+  },
+  {
+   "code": 115,
+   "symbol": "Qs+Qp",
+   "name": "Qs+Qp",
+   "name_he": "חול+ משקעי פלייה"
+  },
+  {
+   "code": 111,
+   "symbol": "Qp",
+   "name": "Playa",
+   "name_he": "פלייה"
+  },
+  {
+   "code": 210,
+   "symbol": "Qsd",
+   "name": "Sand dunes",
+   "name_he": "דיונות חול"
+  },
+  {
+   "code": 211,
+   "symbol": "Qss",
+   "name": "Sand sheets",
+   "name_he": "משטחי חול"
+  },
+  {
+   "code": 60,
+   "symbol": "Qs",
+   "name": "Dune sand",
+   "name_he": "דיונת חול"
+  },
+  {
+   "code": 474,
+   "symbol": "Qbc",
+   "name": "Beach rocks & reefs",
+   "name_he": "סלעי חוף ושוניות"
+  },
+  {
+   "code": 20,
+   "symbol": "Qsa",
+   "name": "Sabkha soil",
+   "name_he": "קרקע סבחה"
+  },
+  {
+   "code": 244,
+   "symbol": "Qf",
+   "name": "Recent fan",
+   "name_he": "מניפה רצנטית"
+  },
+  {
+   "code": 188,
+   "symbol": "Qls",
+   "name": "Loess, fluvial & eolian",
+   "name_he": "לס, פלוביאלי ואאולי"
+  },
+  {
+   "code": 72,
+   "symbol": "Qk",
+   "name": "Calcareous sandstone (kurkar)",
+   "name_he": "כורכר"
+  },
+  {
+   "code": 13,
+   "symbol": "Qh",
+   "name": "Red sands, loam (hamra)",
+   "name_he": "חמרה"
+  },
+  {
+   "code": 7,
+   "symbol": "Qna",
+   "name": "Nahshon Cgl.",
+   "name_he": "קונגלומרט נחשון"
+  },
+  {
+   "code": 184,
+   "symbol": "Qbl",
+   "name": "Betlehem Cgl.",
+   "name_he": "קונגלומרט בית לחם"
+  },
+  {
+   "code": 21,
+   "symbol": "Q3",
+   "name": "Terrace cgl., low",
+   "name_he": "קונגלומרט טרסה נמוכה"
+  },
+  {
+   "code": 16,
+   "symbol": "Q2",
+   "name": "Terrace cgl., intermediate",
+   "name_he": "קונגלומרט טרסה תיכונה"
+  },
+  {
+   "code": 36,
+   "symbol": "Q1",
+   "name": "Terrace cgl., high",
+   "name_he": "קונגלומרט טרסה גבוהה"
+  },
+  {
+   "code": 243,
+   "symbol": "Qm",
+   "name": "Malaha Fm. (Peat)",
+   "name_he": "תצורת מלכה"
+  },
+  {
+   "code": 338,
+   "symbol": "Qc2",
+   "name": "Terrace cgl., low",
+   "name_he": "קונגלומרט טרסה נמוכה"
+  },
+  {
+   "code": 337,
+   "symbol": "Qc1",
+   "name": "Terrace cgl., high",
+   "name_he": "קונגלומרט טרסה גבוהה"
+  },
+  {
+   "code": 101,
+   "symbol": "Qc",
+   "name": "Terrace cgl.",
+   "name_he": "קונגלומרט טרסה"
+  },
+  {
+   "code": 53,
+   "symbol": "Qsz",
+   "name": "Sede Zin Fm.",
+   "name_he": "תצורת שדה צין"
+  },
+  {
+   "code": 140,
+   "symbol": "Qt",
+   "name": "Tufa (travertine)",
+   "name_he": "טופה (טרוורטין)"
+  },
+  {
+   "code": 373,
+   "symbol": "Al(g)",
+   "name": "Soil, gyps.",
+   "name_he": "אלוביום, גבס"
+  },
+  {
+   "code": 342,
+   "symbol": "Qze",
+   "name": "Ze'elim Fm.",
+   "name_he": "תצורת צאלים"
+  },
+  {
+   "code": 287,
+   "symbol": "Qkt",
+   "name": "Tel Aviv calcarenite",
+   "name_he": "קלקרניט תל אביב"
+  },
+  {
+   "code": 314,
+   "symbol": "Qd",
+   "name": "Dead Sea Gr.",
+   "name_he": "חבורת ים המלח"
+  },
+  {
+   "code": 179,
+   "symbol": "Qz",
+   "name": "Zehiha Fm.",
+   "name_he": "תצורת צחיחה"
+  },
+  {
+   "code": 512,
+   "symbol": "Qfz(c)",
+   "name": "Fazael Fm. coarse clastics",
+   "name_he": " "
+  },
+  {
+   "code": 511,
+   "symbol": "Qfz(f)",
+   "name": "Fazael Fm. fine clastics",
+   "name_he": " "
+  },
+  {
+   "code": 66,
+   "symbol": "Qli(i)",
+   "name": "Lisan Fm. (Iddan facies)",
+   "name_he": "תצורת הלשון (פציאס עידן)"
+  },
+  {
+   "code": 23,
+   "symbol": "Qli",
+   "name": "Lisan Fm.",
+   "name_he": "תצורת הלשון"
+  },
+  {
+   "code": 301,
+   "symbol": "Qrg",
+   "name": "Ramat Gerofit Cgl.",
+   "name_he": "קונגלומרט רמת גרופית"
+  },
+  {
+   "code": 302,
+   "symbol": "Qbu",
+   "name": "Biq`at Uvda Cgl.",
+   "name_he": "קונגלומרט בקעת עובדה"
+  },
+  {
+   "code": 500,
+   "symbol": "Qga",
+   "name": "Garof Fm.",
+   "name_he": "תצורת גרוף"
+  },
+  {
+   "code": 248,
+   "symbol": "Qhu",
+   "name": "Hula Group",
+   "name_he": "חבורת חולה"
+  },
+  {
+   "code": 284,
+   "symbol": "Qas",
+   "name": "Ashmura Fm.",
+   "name_he": "תצורת אשמורה"
+  },
+  {
+   "code": 285,
+   "symbol": "Qby",
+   "name": "Gesher Bnot Ya'aqov Fm.",
+   "name_he": "תצורת גשר בנות יעקב"
+  },
+  {
+   "code": 245,
+   "symbol": "Qaw",
+   "name": "En Awwazim Cgl.",
+   "name_he": "קונגלומרט עין- אוזים"
+  },
+  {
+   "code": 237,
+   "symbol": "Qcs",
+   "name": "Si'on Cgl.",
+   "name_he": "קונגלומרט שיאון"
+  },
+  {
+   "code": 223,
+   "symbol": "Qzg",
+   "name": "Hazor & Gadot fms.",
+   "name_he": "תצורות חצור וגדות"
+  },
+  {
+   "code": 293,
+   "symbol": "Qnh",
+   "name": "Naharayim Fm.",
+   "name_he": "תצורת נהריים"
+  },
+  {
+   "code": 141,
+   "symbol": "Qw",
+   "name": "Wadi Malih Cgl.",
+   "name_he": "קונגלומרט וואדי מליח"
+  },
+  {
+   "code": 509,
+   "symbol": "Qu",
+   "name": "Ubeidiya Fm.",
+   "name_he": " "
+  },
+  {
+   "code": 315,
+   "symbol": "Qsf",
+   "name": "Seif Fm.",
+   "name_he": "תצורת סייף"
+  },
+  {
+   "code": 283,
+   "symbol": "Qy",
+   "name": "Ye'elim Fm.",
+   "name_he": "תצורת יעלים"
+  },
+  {
+   "code": 276,
+   "symbol": "Qau",
+   "name": "Amora Fm. Upper Mbr.",
+   "name_he": "תצורת עמורה, פרט עליון"
+  },
+  {
+   "code": 321,
+   "symbol": "Qal",
+   "name": "Amora Fm. Lower Mbr.",
+   "name_he": "תצורת עמורה, פרט תחתון"
+  },
+  {
+   "code": 320,
+   "symbol": "Qasa",
+   "name": "Amora Salt",
+   "name_he": "מלח עמורה"
+  },
+  {
+   "code": 334,
+   "symbol": "Qrl",
+   "name": "Ruhama Loess & sand",
+   "name_he": "לס וחול רוחמה"
+  },
+  {
+   "code": 505,
+   "symbol": "Qn(r)",
+   "name": "Nevatim Fm, red unit",
+   "name_he": "תצורת נבטים, יחידה אדומה"
+  },
+  {
+   "code": 38,
+   "symbol": "mz",
+   "name": "Hatrurim Fm. Motled Zone (metamorphic)",
+   "name_he": "תצורת חתרורים, אזור מגוון (מטמורפי)"
+  },
+  {
+   "code": 343,
+   "symbol": "",
+   "name": "high grade metamorphic carbonates",
+   "name_he": " "
+  },
+  {
+   "code": 240,
+   "symbol": "",
+   "name": "Ca- Al Silicates Olive rocks",
+   "name_he": " "
+  },
+  {
+   "code": 242,
+   "symbol": "mzlg",
+   "name": "Mottled Zone, low grade metamorphic carbonates",
+   "name_he": " "
+  },
+  {
+   "code": 70,
+   "symbol": "",
+   "name": "Slightly metamorphosed Neogene conglomerates",
+   "name_he": " "
+  },
+  {
+   "code": 239,
+   "symbol": "",
+   "name": "Stratifaied Larnite rocks",
+   "name_he": " "
+  },
+  {
+   "code": 241,
+   "symbol": "",
+   "name": "Calcite- Spurrite marble",
+   "name_he": " "
+  },
+  {
+   "code": 363,
+   "symbol": "Quda",
+   "name": "Daliyya Fm.",
+   "name_he": null
+  },
+  {
+   "code": 328,
+   "symbol": "R",
+   "name": "Ruin",
+   "name_he": "עיי חורבות"
+  },
+  {
+   "code": 110,
+   "symbol": "ME",
+   "name": "Mining efluens",
+   "name_he": "שפכי מכרות"
+  },
+  {
+   "code": 114,
+   "symbol": "MΤ",
+   "name": "Mine Tailings",
+   "name_he": "תוצרי כרייה"
+  },
+  {
+   "code": 207,
+   "symbol": "TLS",
+   "name": "Slope movement material",
+   "name_he": "תנועת חומר במדרון"
+  },
+  {
+   "code": 30,
+   "symbol": "",
+   "name": "Landslide",
+   "name_he": " "
+  },
+  {
+   "code": 530,
+   "symbol": "",
+   "name": "Gravel",
+   "name_he": " "
+  },
+  {
+   "code": 604,
+   "symbol": "Qec",
+   "name": "Eden Cgl.",
+   "name_he": "קונגלומרט עדן"
+  }
+ ],
+ "units200k": [
+  {
+   "code": 1001,
+   "symbol": "q",
+   "name": "Alluvium - (Holocene)",
+   "name_he": "אלוביום (הולוקן)"
+  },
+  {
+   "code": 1002,
+   "symbol": "qs",
+   "name": "Sand dunes - (Holocene)",
+   "name_he": "דיונות חול (הולוקן)"
+  },
+  {
+   "code": 1003,
+   "symbol": "ql",
+   "name": "Lisan Fm. - (Quaternary)",
+   "name_he": "תצורת הלשון (קוורטר)"
+  },
+  {
+   "code": 1004,
+   "symbol": "ls",
+   "name": "Landslide - (Quaternary)",
+   "name_he": "גלישה (קוורטר)"
+  },
+  {
+   "code": 1005,
+   "symbol": "qk",
+   "name": "Calcareous sandstone (\"kurkar\") - (Quaternary)",
+   "name_he": "כורכר (קוורטר)"
+  },
+  {
+   "code": 1006,
+   "symbol": "qh",
+   "name": "Red sand and loam (\"hamra\") - (Quaternary)",
+   "name_he": "חמרה (קוורטר)"
+  },
+  {
+   "code": 1007,
+   "symbol": "qt",
+   "name": "Travertine - (Quaternary)",
+   "name_he": "טרוורטין (קוורטר)"
+  },
+  {
+   "code": 1008,
+   "symbol": "qt",
+   "name": "Travertine (in Kurkar Group) - (Quaternary)",
+   "name_he": "טרברטין בחבורת כורכר - (קוורטר)"
+  },
+  {
+   "code": 1009,
+   "symbol": "qb",
+   "name": "Benot Ya`akov Fm. - (Quaternary)",
+   "name_he": "תצורת בנות יעקב (קוורטר)"
+  },
+  {
+   "code": 1011,
+   "symbol": "qp",
+   "name": "Playa deposits - (Quaternary)",
+   "name_he": "משקעי פלייה"
+  },
+  {
+   "code": 1034,
+   "symbol": "mz",
+   "name": "Hatrurim Fm. (\"Mottled Zone\")",
+   "name_he": "תצורת חתרורים (\"האיזור המגוון\")"
+  },
+  {
+   "code": 1161,
+   "symbol": "qv",
+   "name": "Kavul - (Holocene)",
+   "name_he": "כבול (הולוקן)"
+  }
+ ]
+}

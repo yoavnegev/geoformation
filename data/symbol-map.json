@@ -1,0 +1,1577 @@
+{
+ "geo50k": {
+  "1": [
+   "alluvium"
+  ],
+  "2": [
+   "weradim"
+  ],
+  "3": [
+   "kefar-shaul"
+  ],
+  "4": [
+   "bina"
+  ],
+  "5": [
+   "amminadav"
+  ],
+  "6": [
+   "avedat-group"
+  ],
+  "7": [
+   "nahshon"
+  ],
+  "9": [
+   "neogene-basalt"
+  ],
+  "10": [
+   "bet-nir"
+  ],
+  "11": [
+   "en-zetim"
+  ],
+  "12": [
+   "ziqlag"
+  ],
+  "13": [
+   "hamra"
+  ],
+  "14": [
+   "bet-meir"
+  ],
+  "15": [
+   "moza"
+  ],
+  "16": [
+   "terrace-conglomerate"
+  ],
+  "17": [
+   "kesalon"
+  ],
+  "19": [
+   "menuha"
+  ],
+  "20": [
+   "sabkha"
+  ],
+  "21": [
+   "terrace-conglomerate"
+  ],
+  "23": [
+   "lisan"
+  ],
+  "26": [
+   "mishash"
+  ],
+  "27": [
+   "avnon"
+  ],
+  "28": [
+   "pleshet"
+  ],
+  "29": [
+   "nezer"
+  ],
+  "30": [
+   "landslide"
+  ],
+  "31": [
+   "samra"
+  ],
+  "32": [
+   "ghareb"
+  ],
+  "33": [
+   "derorim"
+  ],
+  "34": [
+   "shivta"
+  ],
+  "35": [
+   "en-yorqeam"
+  ],
+  "36": [
+   "terrace-conglomerate"
+  ],
+  "37": [
+   "en-yorqeam"
+  ],
+  "38": [
+   "hatrurim"
+  ],
+  "39": [
+   "soreq"
+  ],
+  "40": [
+   "givat-yearim"
+  ],
+  "41": [
+   "tammun"
+  ],
+  "42": [
+   "kefira"
+  ],
+  "43": [
+   "qatana"
+  ],
+  "44": [
+   "en-qinya"
+  ],
+  "45": [
+   "horsha",
+   "matred"
+  ],
+  "46": [
+   "neogene-quaternary-conglomerate"
+  ],
+  "47": [
+   "pleshet",
+   "ahuzam"
+  ],
+  "48": [
+   "timrat"
+  ],
+  "49": [
+   "adulam"
+  ],
+  "50": [
+   "mount-scopus-group"
+  ],
+  "53": [
+   "sede-zin"
+  ],
+  "55": [
+   "hatira",
+   "nabi-said",
+   "ein-el-assad",
+   "hidra",
+   "rama"
+  ],
+  "57": [
+   "ghareb",
+   "taqiye"
+  ],
+  "58": [
+   "menuha"
+  ],
+  "59": [
+   "nizzana",
+   "horsha",
+   "matred"
+  ],
+  "60": [
+   "sand-dunes"
+  ],
+  "61": [
+   "mahmal"
+  ],
+  "62": [
+   "taqiye"
+  ],
+  "63": [
+   "bet-guvrin"
+  ],
+  "64": [
+   "maresha"
+  ],
+  "65": [
+   "horsha"
+  ],
+  "66": [
+   "lisan"
+  ],
+  "67": [
+   "hazeva"
+  ],
+  "69": [
+   "patish"
+  ],
+  "70": [
+   "hatrurim"
+  ],
+  "72": [
+   "kurkar"
+  ],
+  "73": [
+   "landslide",
+   "tamar"
+  ],
+  "74": [
+   "landslide",
+   "zafit"
+  ],
+  "75": [
+   "nizzana"
+  ],
+  "76": [
+   "ora",
+   "gerofit"
+  ],
+  "77": [
+   "matred"
+  ],
+  "78": [
+   "arava"
+  ],
+  "79": [
+   "gerofit"
+  ],
+  "80": [
+   "zihor"
+  ],
+  "81": [
+   "avnon"
+  ],
+  "84": [
+   "ora"
+  ],
+  "85": [
+   "hazera"
+  ],
+  "86": [
+   "samar"
+  ],
+  "87": [
+   "neogene-conglomerate"
+  ],
+  "88": [
+   "diatreme-breccia"
+  ],
+  "89": [
+   "lower-cretaceous-volcanics",
+   "mesozoic-intrusives"
+  ],
+  "90": [
+   "eyal"
+  ],
+  "92": [
+   "nezer"
+  ],
+  "93": [
+   "menuha"
+  ],
+  "94": [
+   "arava"
+  ],
+  "95": [
+   "arava"
+  ],
+  "101": [
+   "terrace-conglomerate"
+  ],
+  "102": [
+   "dalton"
+  ],
+  "103": [
+   "amir"
+  ],
+  "104": [
+   "avrona"
+  ],
+  "105": [
+   "timna"
+  ],
+  "106": [
+   "timna-granite"
+  ],
+  "107": [
+   "shehoret"
+  ],
+  "108": [
+   "amudei-shelomo"
+  ],
+  "109": [
+   "lower-cretaceous-volcanics"
+  ],
+  "110": [
+   "mining-effluents"
+  ],
+  "111": [
+   "playa"
+  ],
+  "112": [
+   "nizzana",
+   "horsha"
+  ],
+  "113": [
+   "timna-monzodiorite"
+  ],
+  "114": [
+   "mine-tailings"
+  ],
+  "115": [
+   "sand-dunes",
+   "playa"
+  ],
+  "116": [
+   "alluvium",
+   "playa"
+  ],
+  "117": [
+   "raham"
+  ],
+  "118": [
+   "olivine-norite"
+  ],
+  "119": [
+   "quartz-monzodiorite"
+  ],
+  "120": [
+   "yirka"
+  ],
+  "122": [
+   "yanuh"
+  ],
+  "123": [
+   "landslide",
+   "nizzana"
+  ],
+  "124": [
+   "landslide",
+   "mishash"
+  ],
+  "125": [
+   "sakhnin"
+  ],
+  "126": [
+   "deir-hanna"
+  ],
+  "127": [
+   "yagur"
+  ],
+  "128": [
+   "rama"
+  ],
+  "129": [
+   "ein-el-assad"
+  ],
+  "130": [
+   "hidra"
+  ],
+  "131": [
+   "kidod"
+  ],
+  "132": [
+   "en-feshha"
+  ],
+  "133": [
+   "menuha"
+  ],
+  "134": [
+   "menuha"
+  ],
+  "135": [
+   "tamar"
+  ],
+  "136": [
+   "tamar"
+  ],
+  "137": [
+   "zafit"
+  ],
+  "138": [
+   "en-yorqeam"
+  ],
+  "139": [
+   "hevyon"
+  ],
+  "140": [
+   "tufa"
+  ],
+  "141": [
+   "wadi-malih"
+  ],
+  "142": [
+   "cover-basalt"
+  ],
+  "143": [
+   "bira"
+  ],
+  "144": [
+   "intermediate-basalt"
+  ],
+  "145": [
+   "umm-sabune"
+  ],
+  "146": [
+   "hordos"
+  ],
+  "147": [
+   "lower-basalt"
+  ],
+  "148": [
+   "meroz"
+  ],
+  "149": [
+   "izreel",
+   "bar-kokhba"
+  ],
+  "150": [
+   "izreel"
+  ],
+  "151": [
+   "bar-kokhba"
+  ],
+  "152": [
+   "raqad"
+  ],
+  "153": [
+   "golan"
+  ],
+  "154": [
+   "golan"
+  ],
+  "155": [
+   "yarmouk"
+  ],
+  "156": [
+   "mahanayim"
+  ],
+  "157": [
+   "ortal"
+  ],
+  "158": [
+   "bene-yehuda"
+  ],
+  "160": [
+   "fejjas"
+  ],
+  "161": [
+   "terrace-conglomerate",
+   "alluvium"
+  ],
+  "162": [
+   "gesher"
+  ],
+  "163": [
+   "en-gev"
+  ],
+  "164": [
+   "susita"
+  ],
+  "165": [
+   "fiq"
+  ],
+  "167": [
+   "tamar"
+  ],
+  "169": [
+   "hazeva"
+  ],
+  "172": [
+   "shahmon-amphibolite"
+  ],
+  "178": [
+   "hordos",
+   "umm-sabune"
+  ],
+  "179": [
+   "zehiha"
+  ],
+  "180": [
+   "deir-hanna"
+  ],
+  "181": [
+   "givat-oz"
+  ],
+  "183": [
+   "deir-hanna"
+  ],
+  "184": [
+   "bethlehem"
+  ],
+  "185": [
+   "hermon"
+  ],
+  "186": [
+   "landslide",
+   "ziqlag"
+  ],
+  "187": [
+   "qeziot"
+  ],
+  "188": [
+   "loess"
+  ],
+  "189": [
+   "nahal-yeter"
+  ],
+  "190": [
+   "arod"
+  ],
+  "191": [
+   "hatira"
+  ],
+  "192": [
+   "gevanim"
+  ],
+  "194": [
+   "menuha",
+   "mishash"
+  ],
+  "195": [
+   "mor"
+  ],
+  "196": [
+   "ramon-basalt"
+  ],
+  "197": [
+   "nizzana",
+   "nahal-yeter"
+  ],
+  "198": [
+   "inmar"
+  ],
+  "199": [
+   "har-aqrav"
+  ],
+  "201": [
+   "ahuzam"
+  ],
+  "203": [
+   "neogene-intrusives"
+  ],
+  "205": [
+   "indur"
+  ],
+  "206": [
+   "nabi-said"
+  ],
+  "207": [
+   "slope-movement"
+  ],
+  "208": [
+   "hidra",
+   "rama"
+  ],
+  "209": [
+   "kamon"
+  ],
+  "210": [
+   "sand-dunes"
+  ],
+  "211": [
+   "sand-sheets"
+  ],
+  "212": [
+   "menuha"
+  ],
+  "213": [
+   "menuha"
+  ],
+  "216": [
+   "masada"
+  ],
+  "219": [
+   "tayassir"
+  ],
+  "220": [
+   "judea-group"
+  ],
+  "221": [
+   "kefar-giladi"
+  ],
+  "223": [
+   "hazor",
+   "gadot"
+  ],
+  "224": [
+   "meshki"
+  ],
+  "225": [
+   "hazbani"
+  ],
+  "226": [
+   "golan"
+  ],
+  "227": [
+   "shievan",
+   "ortal"
+  ],
+  "228": [
+   "derorim",
+   "shivta"
+  ],
+  "230": [
+   "brekhat-ram"
+  ],
+  "232": [
+   "beer-sheva"
+  ],
+  "233": [
+   "haluza"
+  ],
+  "234": [
+   "hatira",
+   "nabi-said"
+  ],
+  "235": [
+   "mesozoic-intrusives"
+  ],
+  "236": [
+   "lower-cretaceous-volcanics"
+  ],
+  "237": [
+   "sion"
+  ],
+  "238": [
+   "huqoq"
+  ],
+  "239": [
+   "larnite-rock",
+   "hatrurim"
+  ],
+  "240": [
+   "hatrurim"
+  ],
+  "241": [
+   "spurrite-marble",
+   "hatrurim"
+  ],
+  "242": [
+   "hatrurim"
+  ],
+  "243": [
+   "malaha"
+  ],
+  "244": [
+   "alluvial-fan"
+  ],
+  "245": [
+   "en-awwazim"
+  ],
+  "247": [
+   "egel"
+  ],
+  "248": [
+   "hula-group"
+  ],
+  "249": [
+   "qeziot"
+  ],
+  "250": [
+   "mor",
+   "nizzana"
+  ],
+  "251": [
+   "mor",
+   "nizzana"
+  ],
+  "252": [
+   "golan"
+  ],
+  "253": [
+   "golan"
+  ],
+  "254": [
+   "landslide",
+   "mor",
+   "nizzana"
+  ],
+  "256": [
+   "qeziot",
+   "har-aqrav"
+  ],
+  "257": [
+   "saharonim"
+  ],
+  "258": [
+   "golan"
+  ],
+  "260": [
+   "mohila"
+  ],
+  "261": [
+   "mishhor",
+   "ardon"
+  ],
+  "262": [
+   "mesozoic-intrusives"
+  ],
+  "263": [
+   "lakhish"
+  ],
+  "264": [
+   "yafo"
+  ],
+  "265": [
+   "amud"
+  ],
+  "266": [
+   "ravid"
+  ],
+  "267": [
+   "bira",
+   "gesher"
+  ],
+  "268": [
+   "karbolet",
+   "sedom"
+  ],
+  "269": [
+   "lot",
+   "sedom"
+  ],
+  "270": [
+   "benot-lot",
+   "sedom"
+  ],
+  "271": [
+   "mearat-sedom",
+   "sedom"
+  ],
+  "272": [
+   "hof",
+   "sedom"
+  ],
+  "273": [
+   "sedom-caprock",
+   "karbolet"
+  ],
+  "274": [
+   "sedom-caprock",
+   "lot"
+  ],
+  "275": [
+   "sedom-caprock",
+   "mearat-sedom"
+  ],
+  "276": [
+   "amora"
+  ],
+  "281": [
+   "yarda"
+  ],
+  "283": [
+   "yeelim"
+  ],
+  "284": [
+   "ashmura"
+  ],
+  "285": [
+   "gesher-bnot-yaaqov"
+  ],
+  "287": [
+   "kurkar"
+  ],
+  "288": [
+   "heimar"
+  ],
+  "289": [
+   "khreibe",
+   "shamir"
+  ],
+  "293": [
+   "naharayim"
+  ],
+  "294": [
+   "raaf"
+  ],
+  "301": [
+   "ramat-gerofit"
+  ],
+  "302": [
+   "biqat-uvda"
+  ],
+  "303": [
+   "zohar"
+  ],
+  "304": [
+   "mishash"
+  ],
+  "305": [
+   "mishash"
+  ],
+  "306": [
+   "mazar"
+  ],
+  "307": [
+   "hazeva"
+  ],
+  "308": [
+   "hatira"
+  ],
+  "311": [
+   "mor"
+  ],
+  "312": [
+   "hazeva"
+  ],
+  "313": [
+   "hazeva"
+  ],
+  "314": [
+   "dead-sea-group"
+  ],
+  "315": [
+   "seif"
+  ],
+  "316": [
+   "menuha"
+  ],
+  "317": [
+   "menuha"
+  ],
+  "318": [
+   "hazeva"
+  ],
+  "319": [
+   "hazeva"
+  ],
+  "320": [
+   "amora"
+  ],
+  "321": [
+   "amora"
+  ],
+  "322": [
+   "odem"
+  ],
+  "324": [
+   "avital"
+  ],
+  "325": [
+   "golan"
+  ],
+  "326": [
+   "sakhnin",
+   "bina"
+  ],
+  "328": [
+   "ruin"
+  ],
+  "333": [
+   "yatir"
+  ],
+  "334": [
+   "ruhama",
+   "loess"
+  ],
+  "337": [
+   "terrace-conglomerate"
+  ],
+  "338": [
+   "terrace-conglomerate"
+  ],
+  "339": [
+   "ortal"
+  ],
+  "340": [
+   "beer-sheva",
+   "haluza"
+  ],
+  "341": [
+   "arava"
+  ],
+  "342": [
+   "zeelim"
+  ],
+  "343": [
+   "hatrurim"
+  ],
+  "344": [
+   "umm-el-fahm"
+  ],
+  "345": [
+   "me-ammi"
+  ],
+  "346": [
+   "arava"
+  ],
+  "348": [
+   "weradim"
+  ],
+  "349": [
+   "weradim"
+  ],
+  "350": [
+   "bina"
+  ],
+  "351": [
+   "bina"
+  ],
+  "352": [
+   "muhraqa"
+  ],
+  "355": [
+   "shamir"
+  ],
+  "356": [
+   "khreibe"
+  ],
+  "358": [
+   "bet-oren"
+  ],
+  "359": [
+   "timrat"
+  ],
+  "360": [
+   "timrat"
+  ],
+  "361": [
+   "dalton"
+  ],
+  "362": [
+   "en-hod"
+  ],
+  "363": [
+   "daliyya"
+  ],
+  "367": [
+   "netafim"
+  ],
+  "368": [
+   "shehoret"
+  ],
+  "369": [
+   "shehoret"
+  ],
+  "370": [
+   "shehoret"
+  ],
+  "372": [
+   "en-yahav"
+  ],
+  "373": [
+   "alluvium"
+  ],
+  "374": [
+   "hazeva"
+  ],
+  "375": [
+   "volcanic-vent"
+  ],
+  "376": [
+   "volcanic-vent"
+  ],
+  "377": [
+   "volcanic-vent"
+  ],
+  "378": [
+   "volcanic-vent"
+  ],
+  "379": [
+   "volcanic-vent"
+  ],
+  "380": [
+   "volcanic-vent"
+  ],
+  "390": [
+   "mor",
+   "nizzana",
+   "horsha"
+  ],
+  "397": [
+   "bina"
+  ],
+  "398": [
+   "bina"
+  ],
+  "399": [
+   "isfiye"
+  ],
+  "400": [
+   "isfiye"
+  ],
+  "401": [
+   "isfiye"
+  ],
+  "402": [
+   "arqan"
+  ],
+  "403": [
+   "zikhron"
+  ],
+  "404": [
+   "maharal"
+  ],
+  "405": [
+   "tavasim"
+  ],
+  "406": [
+   "raqefet-basalt"
+  ],
+  "407": [
+   "shefeya"
+  ],
+  "408": [
+   "bat-shelomo"
+  ],
+  "409": [
+   "talme-yafe"
+  ],
+  "411": [
+   "bina"
+  ],
+  "412": [
+   "bina"
+  ],
+  "413": [
+   "landslide",
+   "mor",
+   "nizzana",
+   "horsha"
+  ],
+  "415": [
+   "erk-el-ahmar"
+  ],
+  "420": [
+   "avnon",
+   "tamar"
+  ],
+  "421": [
+   "arava",
+   "zehiha"
+  ],
+  "422": [
+   "hevyon",
+   "en-yorqeam"
+  ],
+  "472": [
+   "amram-ignimbrites"
+  ],
+  "474": [
+   "beach-rock"
+  ],
+  "475": [
+   "amram-monzonite"
+  ],
+  "476": [
+   "amram-quartz-syenite"
+  ],
+  "477": [
+   "taba-gneiss"
+  ],
+  "478": [
+   "roded-gneiss"
+  ],
+  "479": [
+   "granitic-gneiss"
+  ],
+  "480": [
+   "roded-schist"
+  ],
+  "481": [
+   "elat-schist"
+  ],
+  "482": [
+   "roded-quartz-diorite"
+  ],
+  "485": [
+   "elot"
+  ],
+  "486": [
+   "roded-migmatite"
+  ],
+  "487": [
+   "yehoshafat-granite"
+  ],
+  "488": [
+   "shahmon-granite"
+  ],
+  "489": [
+   "roded-granite-porphyry"
+  ],
+  "490": [
+   "amram-granite-porphyry"
+  ],
+  "491": [
+   "elat-granite"
+  ],
+  "492": [
+   "amram-rhyolite"
+  ],
+  "493": [
+   "roded-conglomerate"
+  ],
+  "494": [
+   "elat-conglomerate"
+  ],
+  "495": [
+   "basalt-andesite-flows"
+  ],
+  "496": [
+   "dyke-country"
+  ],
+  "497": [
+   "mapalim"
+  ],
+  "498": [
+   "zafit"
+  ],
+  "499": [
+   "ramat-yotam-volcanics"
+  ],
+  "500": [
+   "garof"
+  ],
+  "501": [
+   "givat-shehoret-volcanics"
+  ],
+  "502": [
+   "roded-amphibolite"
+  ],
+  "503": [
+   "timna-granite-porphyry"
+  ],
+  "505": [
+   "nevatim"
+  ],
+  "507": [
+   "triassic-basalt"
+  ],
+  "509": [
+   "ubeidiya"
+  ],
+  "510": [
+   "sinkholes"
+  ],
+  "511": [
+   "fazael"
+  ],
+  "512": [
+   "fazael"
+  ],
+  "513": [
+   "shen-ramon"
+  ],
+  "514": [
+   "ramon-basalt"
+  ],
+  "515": [
+   "judea-group"
+  ],
+  "526": [
+   "nezer"
+  ],
+  "527": [
+   "volcanic-vent"
+  ],
+  "530": [
+   "gravel"
+  ],
+  "601": [
+   "loess"
+  ],
+  "604": [
+   "eden"
+  ],
+  "615": [
+   "ein-el-assad",
+   "kefira"
+  ],
+  "620": [
+   "givat-yearim",
+   "kefira"
+  ],
+  "640": [
+   "amminadav",
+   "kefar-shaul"
+  ]
+ },
+ "geo200k": {
+  "1001": [
+   "alluvium"
+  ],
+  "1002": [
+   "sand-dunes"
+  ],
+  "1003": [
+   "lisan"
+  ],
+  "1004": [
+   "landslide"
+  ],
+  "1005": [
+   "kurkar"
+  ],
+  "1006": [
+   "hamra"
+  ],
+  "1007": [
+   "tufa"
+  ],
+  "1008": [
+   "tufa",
+   "kurkar-group"
+  ],
+  "1009": [
+   "gesher-bnot-yaaqov"
+  ],
+  "1010": [
+   "gadot",
+   "mishmar-hayarden",
+   "erk-el-ahmar",
+   "ubeidiya"
+  ],
+  "1011": [
+   "playa"
+  ],
+  "1012": [
+   "neogene-quaternary-conglomerate"
+  ],
+  "1013": [
+   "bira",
+   "gesher",
+   "kurdani",
+   "pleshet",
+   "mazar"
+  ],
+  "1014": [
+   "hazeva",
+   "hordos",
+   "umm-sabune",
+   "kefar-giladi"
+  ],
+  "1015": [
+   "ziqlag"
+  ],
+  "1016": [
+   "volcanic-cone"
+  ],
+  "1017": [
+   "waara"
+  ],
+  "1018": [
+   "golan",
+   "raqad"
+  ],
+  "1019": [
+   "cover-basalt",
+   "ortal"
+  ],
+  "1020": [
+   "lower-basalt",
+   "intermediate-basalt"
+  ],
+  "1021": [
+   "neogene-basalt"
+  ],
+  "1022": [
+   "upper-cretaceous-volcanics"
+  ],
+  "1023": [
+   "lower-cretaceous-volcanics",
+   "tayassir"
+  ],
+  "1024": [
+   "lakhish"
+  ],
+  "1025": [
+   "bet-guvrin",
+   "qeziot",
+   "har-aqrav",
+   "fiq"
+  ],
+  "1026": [
+   "bar-kokhba"
+  ],
+  "1027": [
+   "timrat",
+   "meroz",
+   "izreel"
+  ],
+  "1028": [
+   "adulam",
+   "mor"
+  ],
+  "1029": [
+   "avedat-group"
+  ],
+  "1031": [
+   "taqiye"
+  ],
+  "1032": [
+   "ghareb"
+  ],
+  "1033": [
+   "ghareb",
+   "taqiye"
+  ],
+  "1034": [
+   "hatrurim"
+  ],
+  "1037": [
+   "mishash"
+  ],
+  "1038": [
+   "menuha"
+  ],
+  "1039": [
+   "zihor"
+  ],
+  "1040": [
+   "mount-scopus-group"
+  ],
+  "1041": [
+   "jordan-turonian-santonian"
+  ],
+  "1042": [
+   "bina",
+   "derorim",
+   "shivta",
+   "nezer",
+   "ora",
+   "gerofit"
+  ],
+  "1043": [
+   "lebanon-cenomanian-turonian"
+  ],
+  "1045": [
+   "sakhnin",
+   "yanuh",
+   "weradim",
+   "tamar"
+  ],
+  "1046": [
+   "deir-hanna",
+   "isfiye",
+   "arqan",
+   "bet-oren",
+   "khreibe",
+   "bet-meir",
+   "moza",
+   "amminadav",
+   "kefar-shaul",
+   "en-yorqeam",
+   "zafit",
+   "avnon"
+  ],
+  "1047": [
+   "yagur",
+   "kamon",
+   "givat-yearim",
+   "soreq",
+   "kesalon",
+   "hevyon"
+  ],
+  "1048": [
+   "judea-group"
+  ],
+  "1050": [
+   "kurnub-group"
+  ],
+  "1051": [
+   "nabi-said",
+   "ein-el-assad",
+   "hidra",
+   "rama",
+   "kefira"
+  ],
+  "1052": [
+   "beer-sheva",
+   "haluza"
+  ],
+  "1053": [
+   "kidod"
+  ],
+  "1054": [
+   "upper-jurassic"
+  ],
+  "1055": [
+   "yafo"
+  ],
+  "1056": [
+   "hermon",
+   "mahmal",
+   "zohar",
+   "matmor"
+  ],
+  "1057": [
+   "mishhor",
+   "ardon"
+  ],
+  "1058": [
+   "inmar"
+  ],
+  "1060": [
+   "mohila"
+  ],
+  "1061": [
+   "saharonim"
+  ],
+  "1062": [
+   "gevanim"
+  ],
+  "1063": [
+   "permian-triassic-jordan"
+  ],
+  "1064": [
+   "disi"
+  ],
+  "1069": [
+   "umm-ishrin",
+   "salib"
+  ],
+  "1070": [
+   "shehoret",
+   "netafim"
+  ],
+  "1071": [
+   "amudei-shelomo",
+   "timna"
+  ],
+  "1072": [
+   "salib",
+   "burj"
+  ],
+  "1073": [
+   "yam-suf-group"
+  ],
+  "1075": [
+   "sedom",
+   "amora"
+  ],
+  "1076": [
+   "maresha"
+  ],
+  "1077": [
+   "mesozoic-intrusives",
+   "diatreme-breccia"
+  ],
+  "1078": [
+   "neogene-intrusives"
+  ],
+  "1079": [
+   "nizzana",
+   "horsha",
+   "matred",
+   "nahal-yeter"
+  ],
+  "1080": [
+   "samra"
+  ],
+  "1081": [
+   "yarmouk"
+  ],
+  "1082": [
+   "yarda"
+  ],
+  "1083": [
+   "hazbani"
+  ],
+  "1084": [
+   "dalton"
+  ],
+  "1085": [
+   "zehiha"
+  ],
+  "1089": [
+   "qunai-diorite"
+  ],
+  "1090": [
+   "ahaymir-volcanics"
+  ],
+  "1091": [
+   "finan-granite"
+  ],
+  "1092": [
+   "saramouj-conglomerate",
+   "hayalla"
+  ],
+  "1093": [
+   "ghuwayr-volcanics"
+  ],
+  "1094": [
+   "yutum-granite"
+  ],
+  "1095": [
+   "rachel-quartz-diorite"
+  ],
+  "1096": [
+   "urf-porphyry"
+  ],
+  "1097": [
+   "rahma-granitoid"
+  ],
+  "1098": [
+   "rumman-granodiorite"
+  ],
+  "1099": [
+   "abu-barqa",
+   "buseinat-gneiss"
+  ],
+  "1100": [
+   "abu-saqa-schist"
+  ],
+  "1101": [
+   "cenomanian-senonian-jordan"
+  ],
+  "1104": [
+   "raaf"
+  ],
+  "1106": [
+   "avedat-group"
+  ],
+  "1118": [
+   "elat-granite",
+   "roded-granite-porphyry",
+   "timna-granite-porphyry"
+  ],
+  "1119": [
+   "rhyolitic-quartz-porphyry"
+  ],
+  "1121": [
+   "sammaniya-microgranite"
+  ],
+  "1123": [
+   "granitic-gneiss"
+  ],
+  "1124": [
+   "taba-gneiss",
+   "roded-quartz-diorite",
+   "roded-gneiss",
+   "roded-schist",
+   "roded-migmatite"
+  ],
+  "1128": [
+   "elat-schist"
+  ],
+  "1129": [
+   "amphibolite"
+  ],
+  "1131": [
+   "basalt-andesite-flows"
+  ],
+  "1133": [
+   "elat-conglomerate",
+   "roded-conglomerate"
+  ],
+  "1134": [
+   "timna-granite",
+   "shahmon-granite",
+   "yehoshafat-granite",
+   "amram-granite-porphyry"
+  ],
+  "1135": [
+   "roded-quartz-diorite"
+  ],
+  "1136": [
+   "syenite-monzonite"
+  ],
+  "1137": [
+   "gabbro-diorite"
+  ],
+  "1150": [
+   "darba-tonalite"
+  ],
+  "1151": [
+   "duhayla-hornblendite"
+  ],
+  "1152": [
+   "thaur-gabbro"
+  ],
+  "1154": [
+   "muffaraqad-conglomerate"
+  ],
+  "1155": [
+   "minshar-monzogranite"
+  ],
+  "1156": [
+   "ar-risha"
+  ],
+  "1161": [
+   "malaha"
+  ]
+ }
+}
