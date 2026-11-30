@@ -1,17 +1,18 @@
 // Offline support: precache app + data, stale-while-revalidate for them, cache-first for viewed map tiles.
-const VERSION = 'v2';
+const VERSION = 'v3';
 const APP_CACHE = `geoformation-app-${VERSION}`;
 const TILE_CACHE = 'geoformation-tiles';
-const MAX_TILES = 3000; // ~50 MB of OSM tiles
+const MAX_TILES = 3000; // shared by all base maps; oldest evicted first
+const TILE_HOSTS = ['tile.openstreetmap.org', 'israelhiking.osm.org.il', 'server.arcgisonline.com'];
 
 const PRECACHE = [
   './', 'index.html', 'manifest.webmanifest', 'icons/icon.svg', 'icons/icon-192.png', 'icons/icon-512.png',
-  'src/app.js', 'src/app.css', 'src/lookup.js', 'src/geo.js', 'src/render.js', 'src/compact.js',
+  'src/app.js', 'src/app.css', 'src/lookup.js', 'src/geo.js', 'src/render.js', 'src/compact.js', 'src/dem.js',
   'vendor/leaflet/leaflet.js', 'vendor/leaflet/leaflet.css',
   'vendor/leaflet/images/layers.png', 'vendor/leaflet/images/layers-2x.png',
   'vendor/leaflet/images/marker-icon.png', 'vendor/leaflet/images/marker-icon-2x.png', 'vendor/leaflet/images/marker-shadow.png',
   'data/geo50k.json', 'data/geo200k.json', 'data/sheets.json', 'data/groups.json', 'data/litho.json', 'data/hydro.json',
-  'data/styles.json', 'data/meta.json', 'data/formations.json', 'data/symbol-map.json',
+  'data/styles.json', 'data/meta.json', 'data/formations.json', 'data/symbol-map.json', 'data/dem.bin.gz',
 ];
 
 self.addEventListener('install', (event) => {
@@ -41,7 +42,7 @@ self.addEventListener('fetch', (event) => {
   const url = new URL(event.request.url);
   if (event.request.method !== 'GET') return;
 
-  if (url.hostname === 'tile.openstreetmap.org') {
+  if (TILE_HOSTS.includes(url.hostname)) {
     event.respondWith(
       caches.open(TILE_CACHE).then(async (cache) => {
         const hit = await cache.match(event.request);

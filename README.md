@@ -15,6 +15,8 @@ Browsers treat `localhost` as secure, so GPS and the service worker work there. 
   - 1:200,000 derivative layers: rock group, lithology class and permeability
 - **Lookup** runs entirely in the browser: bbox prefilter, then point-in-polygon (`src/lookup.js`). It needs no network. When the GPS is inaccurate, the app also lists other units within the error radius (capped at 200 m).
 - **Formation guide** (`data/formations.json`) adds age, fossils, thickness and the rest. GSI's GIS data doesn't include these. The entries are an AI-written summary of published stratigraphy, and every one is marked **unverified** in the UI with a confidence level. A geologist should review them. Entries are built from `build/guide-out/*.json` by `scripts/build-guide.mjs`.
+- **Elevation**: `data/dem.bin.gz` is a ~65 m Int16 grid over the GSI sheets (4.4 MB), built from AWS Terrain Tiles by `scripts/fetch-dem.mjs`. Lookups use bilinear sampling and work offline. Against Copernicus GLO-90 the median difference is 4 m (90th percentile 15 m); sharp peaks read 10–30 m low (`scripts/check-dem.mjs`). When tracking, the phone's GPS altitude is shown alongside.
+- **Base maps** (layers button): street (OSM), topographic (Israel Hiking Map), satellite (Esri World Imagery) or none, with a slider for geology transparency. They need a connection; tiles you've viewed are cached for offline use.
 - **Offline**: `sw.js` precaches the app and all data. Street-map tiles you have already viewed are cached too. When online, the app compares its copy with GSI's last edit date and shows a banner if GSI has updated the map since.
 
 ## Refresh data
@@ -22,6 +24,7 @@ Browsers treat `localhost` as secure, so GPS and the service worker work there. 
 node scripts/fetch-data.mjs     # re-download GSI layers into build/raw (~5 min)
 node scripts/simplify-data.mjs  # simplify (5 m) + compact-encode into data/*.json
 node scripts/build-guide.mjs    # rebuild formations.json + symbol-map.json
+node scripts/fetch-dem.mjs      # rebuild the elevation grid (needs data/sheets.json)
 node --test test/*.test.js      # unit + data-integrity tests
 ```
 Bump `VERSION` in `sw.js` after changing app files, so installed copies pick up the new version.

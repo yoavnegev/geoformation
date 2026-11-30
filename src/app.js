@@ -3,15 +3,19 @@ import { buildIndex, identify } from './lookup.js';
 import { decode } from './compact.js';
 import { parseCoords, inIsraelBBox } from './geo.js';
 import { renderResult, esc } from './render.js';
+import { decodeDem, elevationAt, demResolutionM } from './dem.js';
 
 const GSI = 'https://egozi.gsi.gov.il/arcgis/rest/services/Hosted';
 const LAYER_FILES = ['geo50k', 'geo200k', 'sheets', 'groups', 'litho', 'hydro'];
 const MOVE_THRESHOLD_M = 15; // re-identify while tracking only after real movement
 const MIN_ZOOM_50K = 10; // below this the 1:200k layer is shown alone
+const PREFS_KEY = 'geoformation.prefs';
+const prefs = { base: 'Street map', geoOpacity: 0.8, ...JSON.parse(localStorage.getItem(PREFS_KEY) || '{}') };
+const savePrefs = () => localStorage.setItem(PREFS_KEY, JSON.stringify(prefs));
 
 const $ = (id) => document.getElementById(id);
 const resultEl = $('result');
-const state = { layers: null, guide: null, styles: null, meta: null, map: null, tracking: false, follow: true, watchId: null, lastFix: null, pickMarker: null };
+const state = { dem: null, gpsAltitude: null, layers: null, guide: null, styles: null, meta: null, map: null, tracking: false, follow: true, watchId: null, lastFix: null, pickMarker: null };
 
 function showMessage(html, cls = 'hint') {
   resultEl.innerHTML = `<p class="${cls}">${html}</p>`;
@@ -58,19 +62,34 @@ function initMap(raw) {
   const map = L.map('map', { preferCanvas: true, zoomControl: true }).setView([31.4, 35.0], 8);
   const renderer = L.canvas({ padding: 0.3 });
 
-  const osm = L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', {
-    maxZoom: 18, opacity: 0.55, attribution: '© OpenStreetMap',
+  // Base maps need a connection; tiles already viewed are cached by sw.js for offline use.
+  const bases = {
+    'Street map': L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', {
+      maxZoom: 19, attribution: '© OpenStreetMap contributors',
+    }),
+    'Topographic (Israel Hiking Map)': L.tileLayer('https://israelhiking.osm.org.il/English/Tiles/{z}/{x}/{y}.png', {
+      maxNativeZoom: 16, maxZoom: 19, attribution: '© <a href="https://israelhiking.osm.org.il">Israel Hiking Map</a>, © OpenStreetMap contributors',
+    }),
+    Satellite: L.tileLayer('https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/{z}/{y}/{x}', {
+      maxZoom: 19, attribution: 'Imagery © Esri, Maxar, Earthstar Geographics',
+    }),
+    'No base map': L.layerGroup(),
+  };
+  (bases[prefs.base] ?? bases['Street map']).addTo(map);
+  map.on('baselayerchange', (e) => {
+    prefs.base = e.name;
+    savePrefs();
+    console.info('[geoformation] base map', e.name);
   });
-  if (navigator.onLine) osm.addTo(map);
 
   const geo200k = L.geoJSON(raw.geo200k, {
     renderer, interactive: false,
-    style: (f) => ({ fillColor: fillFor('geo200k', f.properties.code), fillOpacity: 0.75, color: '#666', weight: 0.3 }),
+    style: (f) => ({ fillColor: fillFor('geo200k', f.properties.code), fillOpacity: prefs.geoOpacity, color: '#666', weight: 0.3 }),
   }).addTo(map);
   // 1:50k has ~2.5M vertices: only build Leaflet layers for polygons in view, from zoom 10 up.
   const geo50k = L.layerGroup().addTo(map);
   const built = new Map(); // index entry -> Leaflet layer
-  const style50k = (f) => ({ fillColor: fillFor('geo50k', f.properties.code_geo50), fillOpacity: 0.8, color: '#444', weight: 0.4 });
+  const style50k = (f) => ({ fillColor: fillFor('geo50k', f.properties.code_geo50), fillOpacity: prefs.geoOpacity, color: '#444', weight: 0.4 });
   const sync50k = () => {
     if (!map.hasLayer(geo50k)) return;
     const visible = new Set();
@@ -97,10 +116,27 @@ function initMap(raw) {
   });
 
   L.control.layers(
-    null,
-    { 'Street map (online)': osm, 'Geology 1:50,000': geo50k, 'Geology 1:200,000': geo200k, 'Sheet outlines': sheets },
+    bases,
+    { 'Geology 1:50,000': geo50k, 'Geology 1:200,000': geo200k, 'Sheet outlines': sheets },
     { collapsed: true },
   ).addTo(map);
+
+  // Geology transparency, so the satellite / topo base shows through.
+  const opacity = L.control({ position: 'bottomleft' });
+  opacity.onAdd = () => {
+    const div = L.DomUtil.create('div', 'leaflet-bar opacity-ctl');
+    div.innerHTML = `<label title="Geology transparency">🪨 <input type="range" min="0" max="1" step="0.05" value="${prefs.geoOpacity}" aria-label="Geology opacity"></label>`;
+    L.DomEvent.disableClickPropagation(div);
+    L.DomEvent.disableScrollPropagation(div);
+    div.querySelector('input').addEventListener('input', (e) => {
+      prefs.geoOpacity = Number(e.target.value);
+      geo200k.setStyle({ fillOpacity: prefs.geoOpacity });
+      for (const layer of built.values()) layer.setStyle({ fillOpacity: prefs.geoOpacity });
+    });
+    div.querySelector('input').addEventListener('change', savePrefs);
+    return div;
+  };
+  opacity.addTo(map);
   L.control.scale({ imperial: false }).addTo(map);
   // The result card changes height and shrinks the map; Leaflet must re-measure or the view drifts off-centre.
   new ResizeObserver(() => map.invalidateSize()).observe(document.getElementById('map'));
@@ -132,8 +168,10 @@ function identifyAt(lat, lon, { accuracyM = 0, source = 'manual', pan = false } 
   if (pan) state.map.setView([lat, lon], Math.max(state.map.getZoom(), 13));
 
   const r = identify(state.layers, state.guide, lat, lon, { accuracyM });
+  r.elevation = state.dem ? { m: elevationAt(state.dem, lat, lon), resM: Math.round(demResolutionM(state.dem, lat)) } : null;
+  r.gpsAltitude = source === 'gps' ? state.gpsAltitude : null;
   const unit = r.unit50k ?? r.unit200k;
-  console.info('[geoformation] identify', { source, lat, lon, accuracyM, scale: r.scale, symbol: unit?.symbol, formations: r.formationKeys, nearby: r.nearby.length, ms: r.ms });
+  console.info('[geoformation] identify', { source, lat, lon, accuracyM, scale: r.scale, symbol: unit?.symbol, formations: r.formationKeys, elevation: r.elevation?.m, nearby: r.nearby.length, ms: r.ms });
   if (r.scale === '1:200,000') console.warn('[geoformation] no 1:50k coverage, used 1:200k', { lat, lon });
   if (unit && (!r.formations.length || r.missingKeys.length)) console.warn('[geoformation] missing guide entry', { symbol: unit.symbol, name: unit.name_eng, missing: r.missingKeys });
   resultEl.innerHTML = renderResult(r, { styles: state.styles, online: navigator.onLine, accuracyM: source === 'gps' ? accuracyM : null });
@@ -149,7 +187,8 @@ function metres(a, b) {
 }
 
 function onFix(pos) {
-  const { latitude: lat, longitude: lon, accuracy } = pos.coords;
+  const { latitude: lat, longitude: lon, accuracy, altitude, altitudeAccuracy } = pos.coords;
+  state.gpsAltitude = Number.isFinite(altitude) ? { m: Math.round(altitude), accM: Number.isFinite(altitudeAccuracy) ? Math.round(altitudeAccuracy) : null } : null;
   const latlng = [lat, lon];
   if (!locMarker) {
     locMarker = L.marker(latlng, { icon: L.divIcon({ className: '', html: '<div class="loc-dot"></div>', iconSize: [16, 16], iconAnchor: [8, 8] }), interactive: false }).addTo(state.map);
@@ -244,6 +283,25 @@ async function checkForGsiUpdate(meta) {
   }
 }
 
+// ---- elevation ----
+async function loadDem() {
+  const t0 = performance.now();
+  try {
+    const res = await fetch('data/dem.bin.gz');
+    if (!res.ok) throw new Error(`HTTP ${res.status}`);
+    // Pre-gzipped file (see scripts/fetch-dem.mjs). Inflate only if the server didn't already (gzip magic 1f 8b).
+    let buf = await res.arrayBuffer();
+    const head = new Uint8Array(buf, 0, 2);
+    if (head[0] === 0x1f && head[1] === 0x8b) {
+      buf = await new Response(new Blob([buf]).stream().pipeThrough(new DecompressionStream('gzip'))).arrayBuffer();
+    }
+    state.dem = decodeDem(buf);
+    console.info('[geoformation] elevation grid loaded', { ms: Math.round(performance.now() - t0), w: state.dem.w, h: state.dem.h, z: state.dem.z });
+  } catch (err) {
+    console.warn('[geoformation] elevation grid unavailable', err.message);
+  }
+}
+
 // ---- boot ----
 async function main() {
   updateNet();
@@ -257,6 +315,7 @@ async function main() {
     $('data-date').textContent = `fetched ${new Date(data.meta.fetchedAt).toLocaleDateString()}, GSI last edit ${new Date(data.meta.layers.geo50k.lastEditDate).toLocaleDateString()}`;
     showMessage('Tap the map, enter coordinates, or use your location.');
     checkForGsiUpdate(data.meta);
+    loadDem(); // not awaited: elevation appears once loaded; geology works without it
   } catch (err) {
     console.error('[geoformation] failed to load data', err);
     showMessage(`Failed to load map data: ${esc(err.message)}`, 'error');

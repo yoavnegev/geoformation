@@ -39,3 +39,12 @@ test('cleanLabel strips GSI code prefixes only', () => {
   assert.equal(cleanLabel('Recent deposits, including alluvium and soil'), 'Recent deposits, including alluvium and soil');
   assert.equal(cleanLabel(null), null);
 });
+
+test('elevation line: terrain model, with GPS altitude, GPS only, none', async () => {
+  const { elevationLine } = await import('../src/render.js');
+  assert.match(elevationLine({ elevation: { m: 779, resM: 56 } }), /Elevation <b>779 m<\/b>.*~56 m grid/);
+  assert.match(elevationLine({ elevation: { m: 779, resM: 56 }, gpsAltitude: { m: 790, accM: 8 } }), /GPS 790 m ± 8/);
+  assert.match(elevationLine({ elevation: { m: null, resM: 56 }, gpsAltitude: { m: 12, accM: null } }), /GPS altitude <b>12 m<\/b>/);
+  assert.equal(elevationLine({ elevation: null }), '');
+  assert.equal(elevationLine({ elevation: { m: -382, resM: 56 } }).includes('-382 m'), true);
+});

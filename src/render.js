@@ -44,6 +44,16 @@ function guideSection(formations) {
   return `<h3>Formation guide ${badge}</h3>${formations.map((f) => guideEntry(f, formations.length > 1)).join('')}`;
 }
 
+export function elevationLine(r) {
+  const e = r.elevation?.m;
+  const g = r.gpsAltitude;
+  if (e === null || e === undefined) {
+    return g ? `<p class="elev">⛰ GPS altitude <b>${g.m} m</b>${g.accM ? ` ± ${g.accM} m` : ''}</p>` : '';
+  }
+  const gps = g ? ` · GPS ${g.m} m${g.accM ? ` ± ${g.accM}` : ''}` : '';
+  return `<p class="elev" title="From a ${r.elevation.resM} m terrain grid (AWS Terrain Tiles, SRTM-based). Sharp peaks read lower.">⛰ Elevation <b>${e} m</b> <span class="muted">(terrain model, ~${r.elevation.resM} m grid${gps})</span></p>`;
+}
+
 /**
  * @param r  identify() result
  * @param ctx { styles, online, accuracyM }
@@ -82,6 +92,7 @@ export function renderResult(r, { styles, online = true, accuracyM = null } = {}
       <h2>${esc(title)}</h2>
     </div>
     <p class="subtitle">${he(titleHe)}</p>
+    ${elevationLine(r)}
 
     <h3>Mapped by GSI <span class="badge ok">${esc(r.scale)}</span></h3>
     <dl>

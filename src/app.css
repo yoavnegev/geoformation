@@ -58,3 +58,6 @@ footer summary { cursor: pointer; color: var(--muted); }
 .loc-dot { width: 16px; height: 16px; border-radius: 50%; background: #1a73e8; border: 3px solid #fff; box-shadow: 0 0 0 1px rgba(0,0,0,.3); }
 .legend-swatch { display: inline-block; width: 12px; height: 12px; border: 1px solid #777; vertical-align: middle; margin-right: 4px; }
 h4 { margin: 10px 0 4px; font-size: .95rem; }
+.elev { margin: -4px 0 8px; font-size: .95rem; }
+.opacity-ctl { background: #fff; padding: 4px 8px; font-size: 14px; }
+.opacity-ctl input { width: 90px; vertical-align: middle; }
