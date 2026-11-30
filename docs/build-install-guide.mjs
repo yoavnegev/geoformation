@@ -203,14 +203,18 @@ const T = {
       ['Open from the home screen', 'Open <b>Geoformation</b> from its icon; it runs full screen like a regular app.'],
       ['Allow location', 'Tap <b>📍 My location</b> and choose <b>While visiting the site</b> (or <b>Allow</b>). If you blocked it: long-press the app icon → <i>App info → Permissions → Location → Allow</i>.'],
     ],
-    firstRun: '<b>Before you go offline:</b> open the app once on Wi-Fi and wait until the map appears; this downloads the whole geological map (about 12 MB) to the phone. From then on it works with no reception: in airplane mode, in the desert, in a canyon.',
+    firstRun: `<b>Before a trip, on Wi-Fi:</b><ol>
+      <li>Open the app and wait until the map appears. This saves the whole geological map and the elevation data (about 16&nbsp;MB) on the phone; from then on they work with no reception.</li>
+      <li>Want a background map offline too? Choose it (street, topographic or satellite) and pan and zoom over the area you'll hike. Only areas you have viewed are saved, and only for that map.</li>
+      <li>Open the app on Wi-Fi again shortly before each trip, so it updates and keeps its saved data.</li></ol>`,
     note: 'The illustrations are simplified; screens may look slightly different on your phone or system version.',
     use: [
       ['📍 Where am I?', 'Tap <b>My location</b>. A blue dot shows your position on the geological map, and the card below names the formation under your feet. The card updates as you walk; tap the button again to re-center.'],
       ['👆 Any other point', 'Tap anywhere on the map, or type coordinates such as <b>31.7683, 35.2137</b> (degrees-minutes-seconds also work) and tap <b>Go</b>.'],
       ['🪨 What the card shows', '<b>Mapped by GSI</b> is the official Geological Survey of Israel map: formation, sheet and citation. <b>Formation guide</b> adds age, rock types, fossils, thickness and environment. The guide is a summary of the scientific literature and is marked <b>unverified</b>; it has not been checked by a geologist.'],
-      ['🗺 Map layers', 'The layers button (top right of the map) switches the street map, the 1:50,000 and 1:200,000 geology, and the sheet outlines on and off.'],
-      ['📶 Offline', 'The geology always works offline. The street-map background is only available for areas you viewed while online. When there is reception the app updates itself, and it warns you if GSI has published a newer map.'],
+      ['⛰ Elevation', 'Every result shows the elevation of the point, from a terrain model stored on the phone (~65 m grid), so it also works offline. Sharp peaks read 10–30 m low. While tracking, your phone\'s GPS altitude is shown next to it.'],
+      ['🗺 Background maps', 'The layers button (top right) picks the background: street, topographic (Israel Hiking Map), satellite or none, and turns the geology layers and sheet outlines on and off. The 🪨 slider (bottom left) makes the geology see-through so the background shows.'],
+      ['📶 Offline', 'Always offline: geology, formation details, elevation and GPS. Background maps only for areas you viewed online, per map; elsewhere the background is blank under the geology. Browse your hiking area before the trip to save it. The phone keeps about 3,000 map tiles (a few hiking areas); the oldest are dropped first.'],
       ['🎯 Near a contact', 'If the GPS accuracy is low and you are close to the boundary between two formations, the card also lists the other formations within the error range.'],
     ],
     disclaimer: 'Data: Geological Survey of Israel (GSI), 1:50,000 geological map; 1:200,000 where 1:50,000 is not available. The sheets were compiled by different authors, with different approaches, over the last 50 years, and the map is updated from time to time. Check that you have current information before relying on it. Citation: Geological Survey of Israel. Geological map at 1:50,000, Israel. The app is not an official GSI product and is not for safety or navigation decisions.',
@@ -240,14 +244,18 @@ const T = {
       ['פותחים ממסך הבית', 'פותחים את <b>Geoformation</b> מהסמל שלה; היא נפתחת במסך מלא כמו אפליקציה רגילה.'],
       ['מאשרים מיקום', 'לוחצים על <b>📍 My location</b> ובוחרים <b>בזמן הביקור באתר</b> (או <b>אישור</b>). אם נחסם: לחיצה ארוכה על סמל האפליקציה ← <i>פרטי האפליקציה ← הרשאות ← מיקום ← אישור</i>.'],
     ],
-    firstRun: '<b>לפני שיוצאים לשטח:</b> פותחים את האפליקציה פעם אחת ב-Wi-Fi ומחכים שהמפה תופיע; כך כל המפה הגיאולוגית (כ-12MB) נשמרת בטלפון. מאותו רגע היא עובדת גם בלי קליטה: במצב טיסה, במדבר, בקניון.',
+    firstRun: `<b>לפני טיול, ב-Wi-Fi:</b><ol>
+      <li>פותחים את האפליקציה ומחכים שהמפה תופיע. כך כל המפה הגיאולוגית ונתוני הגובה (כ-16&nbsp;MB) נשמרים בטלפון, ומאותו רגע עובדים גם בלי קליטה.</li>
+      <li>רוצים גם מפת רקע בלי קליטה? בוחרים אותה (רחובות, טופוגרפית או לוויין) ומזיזים ומגדילים את המפה על אזור הטיול. נשמרים רק אזורים שצפיתם בהם, ורק במפה שבחרתם.</li>
+      <li>פותחים את האפליקציה שוב ב-Wi-Fi זמן קצר לפני כל טיול, כדי שתתעדכן ותשמור על הנתונים.</li></ol>`,
     note: 'האיורים מפושטים; המסכים בטלפון שלכם עשויים להיראות מעט אחרת, בהתאם לדגם ולגרסת המערכת.',
     use: [
       ['📍 איפה אני?', 'לוחצים על <b>My location</b>. נקודה כחולה מסמנת את המיקום על המפה הגיאולוגית, והכרטיס למטה מציג את התצורה שעליה אתם עומדים. הכרטיס מתעדכן תוך כדי הליכה; לחיצה נוספת על הכפתור ממרכזת את המפה מחדש.'],
       ['👆 כל נקודה אחרת', 'לוחצים על כל מקום במפה, או מקלידים קואורדינטות כמו <b dir="ltr">31.7683, 35.2137</b> (אפשר גם מעלות-דקות-שניות) ולוחצים <b>Go</b>.'],
       ['🪨 מה מופיע בכרטיס', '<b>Mapped by GSI</b> הוא המידע הרשמי מהמפה של המכון הגיאולוגי: התצורה, הגיליון והציטוט. <b>Formation guide</b> מוסיף גיל, סוגי סלעים, מאובנים, עובי וסביבת השקיעה. המדריך הוא סיכום של הספרות המדעית ומסומן <b>unverified</b>; הוא לא נבדק על ידי גיאולוג.'],
-      ['🗺 שכבות מפה', 'כפתור השכבות (בפינה העליונה של המפה) מציג או מסתיר את מפת הרחובות, את הגיאולוגיה ב-1:50,000 וב-1:200,000 ואת גבולות הגיליונות.'],
-      ['📶 בלי קליטה', 'הגיאולוגיה זמינה תמיד, גם בלי קליטה. רקע מפת הרחובות זמין רק לאזורים שנצפו כשהייתה קליטה. כשיש קליטה האפליקציה מתעדכנת לבד, ומתריעה אם המכון פרסם מפה חדשה יותר.'],
+      ['⛰ גובה', 'כל תוצאה מציגה את גובה הנקודה, ממודל פני שטח השמור בטלפון (רשת של כ-65 מ׳), ולכן עובד גם בלי קליטה. בפסגות חדות הגובה נמוך ב-10–30 מ׳. בזמן מעקב מוצג לידו גם גובה ה-GPS של הטלפון.'],
+      ['🗺 מפות רקע', 'כפתור השכבות (בפינה העליונה) בוחר את הרקע: רחובות, טופוגרפית (מפה לטיולים בישראל), לוויין או ללא, ומציג או מסתיר את שכבות הגיאולוגיה וגבולות הגיליונות. המחוון 🪨 (בפינה התחתונה) הופך את הגיאולוגיה לשקופה כדי לראות את הרקע.'],
+      ['📶 בלי קליטה', 'זמינים תמיד: גיאולוגיה, פרטי התצורה, גובה ו-GPS. מפות רקע: רק לאזורים שצפיתם בהם עם קליטה, ובנפרד לכל מפה; במקומות אחרים הרקע ריק מתחת לגיאולוגיה. עברו על אזור הטיול מראש כדי לשמור אותו. הטלפון שומר כ-3,000 אריחי מפה (כמה אזורי טיול), והישנים נמחקים ראשונים.'],
       ['🎯 ליד מגע בין תצורות', 'אם דיוק ה-GPS נמוך ואתם קרובים לגבול בין שתי תצורות, הכרטיס יציג גם את התצורות הנוספות שבטווח השגיאה.'],
     ],
     disclaimer: 'מקור הנתונים: המכון הגיאולוגי לישראל, המפה הגיאולוגית בקנ״מ 1:50,000, ובקנ״מ 1:200,000 היכן שאין כיסוי של 1:50,000. גיליונות המפה הגיאולוגית בקנ״מ 1:50,000 של ישראל נוצרו בידי מחברים שונים, בגישות שונות, במהלך 50 השנים האחרונות. המפה מתעדכנת מעת לעת, ועל המשתמש לוודא שברשותו המידע העדכני. ציטוט: המכון הגיאולוגי לישראל. מפה גיאולוגית בקנ״מ 1:50,000, ישראל. האפליקציה אינה מוצר רשמי של המכון, ואין להסתמך עליה להחלטות בטיחות או ניווט.',
@@ -272,7 +280,7 @@ const platformPage = (L, which, n) => {
 const usePage = (L, n) => `<div class="page" dir="${L.dir}" lang="${L.lang}">
   ${header(L.useTitle, `<span dir="ltr">${URL_}</span>`, L)}
   <div class="use">
-    <div class="shots"><img src="${img('img/app-gps.png')}" alt=""><img src="${img('img/app-guide.png')}" alt=""></div>
+    <div class="shots"><img src="${img('img/app-gps.png')}" alt=""><img src="${img('img/app-satellite.png')}" alt=""><img src="${img('img/app-guide.png')}" alt=""></div>
     <div class="items">${L.use.map(([h, p]) => `<div class="item"><h3>${h}</h3><p>${p}</p></div>`).join('')}</div>
   </div>
   <div class="disc">${L.disclaimer}</div>
@@ -300,9 +308,9 @@ body { margin: 0; font-family: -apple-system, "Helvetica Neue", Arial, "Arial He
 .ph img { width: 13mm; height: 13mm; }
 .ph h1 { margin: 0; font-size: 21pt; color: #5b3a1e; }
 .ph p { margin: 1mm 0 0; color: #777; font-size: 9pt; }
-.steps { display: grid; grid-template-columns: repeat(3, 1fr); gap: 4mm 5mm; }
+.steps { display: grid; grid-template-columns: repeat(3, 1fr); gap: 3mm 5mm; }
 .step { display: flex; flex-direction: column; align-items: center; }
-.mock { width: 39mm; }
+.mock { width: 33mm; }
 .mock svg { width: 100%; display: block; filter: drop-shadow(0 1mm 1.5mm rgba(0,0,0,.2)); }
 .txt { position: relative; width: 100%; margin-top: 2.5mm; }
 .num { position: absolute; top: -1mm; inset-inline-start: 0; width: 6.5mm; height: 6.5mm; border-radius: 50%; background: #e8590c; color: #fff; font-weight: 700; font-size: 10pt; display: flex; align-items: center; justify-content: center; }
@@ -311,13 +319,15 @@ body { margin: 0; font-family: -apple-system, "Helvetica Neue", Arial, "Arial He
 .k { display: inline-block; padding: 0 1mm; border: .3mm solid #999; border-radius: 1mm; font-size: 8pt; }
 .tip { grid-column: 1 / -1; background: #fff4e6; border-inline-start: 1.5mm solid #e8590c; padding: 3mm 4mm; font-size: 9pt; line-height: 1.45; margin-top: 4mm; border-radius: 1.5mm; }
 .steps + .tip { margin-top: 3mm; }
+.tip ol { margin: 1mm 0 0; padding-inline-start: 5mm; }
+.tip li { margin: .6mm 0; }
 .note { font-size: 7.5pt; color: #888; margin: 2mm 0 0; }
 footer { position: absolute; bottom: 7mm; left: 13mm; right: 13mm; display: flex; justify-content: space-between; font-size: 7.5pt; color: #999; border-top: .3mm solid #ddd; padding-top: 2mm; direction: ltr; }
 .use { display: flex; gap: 6mm; }
-.shots { flex: 0 0 62mm; display: flex; flex-direction: column; gap: 4mm; }
-.shots img { width: 100%; border-radius: 3mm; box-shadow: 0 .8mm 2.5mm rgba(0,0,0,.25); }
+.shots { flex: 0 0 50mm; display: flex; flex-direction: column; gap: 3mm; }
+.shots img { width: 100%; display: block; border-radius: 3mm; box-shadow: 0 .8mm 2.5mm rgba(0,0,0,.25); }
 .items { flex: 1; }
-.item { margin-bottom: 3.6mm; }
+.item { margin-bottom: 3mm; }
 .item h3 { margin: 0 0 1mm; font-size: 11pt; color: #5b3a1e; }
 .item p { margin: 0; font-size: 9pt; line-height: 1.45; }
 .disc { position: absolute; bottom: 17mm; left: 13mm; right: 13mm; font-size: 7.6pt; line-height: 1.45; color: #555; background: #f5f2ec; padding: 3mm 4mm; border-radius: 1.5mm; }
