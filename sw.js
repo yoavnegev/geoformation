@@ -1,5 +1,5 @@
 // Offline support: precache app + data, stale-while-revalidate for them, cache-first for viewed map tiles.
-const VERSION = 'v5';
+const VERSION = 'v6';
 const APP_CACHE = `geoformation-app-${VERSION}`;
 const TILE_CACHE = 'geoformation-tiles';
 const MAX_TILES = 3000; // shared by all base maps; oldest evicted first

@@ -511,6 +511,9 @@ async function loadDem() {
     }
     state.dem = decodeDem(buf);
     console.info('[geoformation] elevation grid loaded', { ms: Math.round(performance.now() - t0), w: state.dem.w, h: state.dem.h, z: state.dem.z });
+    // A lookup made before the grid arrived has no elevation; redraw it now.
+    const q = state.lastQuery;
+    if (q) identifyAt(q.lat, q.lon, { accuracyM: q.accuracyM, source: q.source });
   } catch (err) {
     console.warn('[geoformation] elevation grid unavailable', err.message);
   }
