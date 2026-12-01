@@ -1,0 +1,509 @@
+{
+ "eyal": {
+  "name_en": "Eyal Formation",
+  "name_he": "תצורת אייל",
+  "age": "Upper Cretaceous",
+  "group": "Judea Group",
+  "notes": "Upper Cretaceous Judea Group unit; no verified description."
+ },
+ "raqefet-basalt": {
+  "name_en": "Raqefet Basalt",
+  "name_he": null,
+  "age": "Middle Cenomanian (~96.7 Ma)",
+  "group": "Judea Group",
+  "lithology": "Basalt flows and pyroclastics interbedded with the Carmel carbonates.",
+  "fossils": "None (igneous rock)",
+  "environment": "Submarine to subaerial volcanism on the Carmel shelf",
+  "type_locality": "Nahal Raqefet and Muhraqa, Mount Carmel",
+  "notes": "Dated at 96.7 ± 0.5 Ma (Ar-Ar). One of several Cenomanian volcanic levels that formed short-lived volcanic islands fringed by rudist reefs."
+ },
+ "lebanon-cenomanian-turonian": {
+  "name_en": "Cenomanian–Turonian (Lebanon)",
+  "name_he": "קנומן טורון בלבנון",
+  "age": "Cenomanian–Turonian",
+  "lithology": "Thick shallow-marine limestone and dolostone, the equivalent of the Judea Group.",
+  "environment": "Shallow carbonate platform",
+  "notes": "Map unit for Lebanese territory on the 1:200,000 map."
+ },
+ "jordan-turonian-santonian": {
+  "name_en": "Turonian–Santonian (Jordan)",
+  "name_he": "טורון, סנטון (ירדן)",
+  "age": "Turonian–Santonian",
+  "lithology": "Limestone, dolostone, marl and chalk.",
+  "environment": "Shallow carbonate shelf",
+  "notes": "Map unit for Jordanian territory on the 1:200,000 map; spans the top of the Judea-equivalent carbonates and the base of the overlying chalks."
+ },
+ "kurnub-group": {
+  "name_en": "Kurnub Group",
+  "name_he": "חבורת כורנוב",
+  "age": "Early Cretaceous",
+  "lithology": "Mainly varicoloured (white, yellow, red, purple) quartz sandstone with clay and siltstone; in the north (Galilee, Golan, Hermon) and in the upper part it includes marine limestone, marl and shale formations.",
+  "thickness_m": "Roughly 100–300+ m; varies strongly with the Early Cretaceous paleo-relief",
+  "fossils": "Sandstones: fossil wood and plant remains; marine intercalations: oysters, gastropods, orbitolinid foraminifera, rare ammonites.",
+  "environment": "Continental (fluvial, deltaic) to coastal and shallow marine, transgressing from the northwest",
+  "type_locality": "Kurnub (Mamshit) area, northern Negev",
+  "notes": "Classic 'Nubian Sandstone' of Israel. Forms the colourful sands of the Makhteshim floors; the Kurnub (Nubian) sandstone aquifer holds fossil groundwater pumped in the Negev and Arava."
+ },
+ "arad-group": {
+  "name_en": "Arad Group",
+  "name_he": "חבורת ערד",
+  "age": "Jurassic",
+  "lithology": "Limestone, dolomite, marl and shale with sandstone and clay intervals (notably the Inmar sandstone); carbonate-dominated in the subsurface and on Mt Hermon.",
+  "thickness_m": "A few hundred m exposed in Makhtesh Ramon and HaMakhtesh HaGadol; thickens greatly northwestward in the subsurface",
+  "fossils": "Ammonites, brachiopods, bivalves, corals, crinoids, echinoids in the marine units; plant fossils in the Inmar Fm.",
+  "environment": "Shallow marine carbonate platform alternating with coastal and deltaic clastics",
+  "notes": "Exposed only in anticline cores: the Makhteshim of the Negev and Mt Hermon. Jurassic beds of HaMakhtesh HaGadol are famous for abundant marine fossils."
+ },
+ "ramon-group": {
+  "name_en": "Ramon Group",
+  "name_he": "חבורת רמון",
+  "age": "Triassic",
+  "lithology": "Limestone, dolomite, marl, shale, sandstone and gypsum.",
+  "thickness_m": "Several hundred m in Makhtesh Ramon (base not exposed)",
+  "fossils": "Ammonoids (ceratitids), bivalves, brachiopods, gastropods, crinoids in the marine carbonates.",
+  "environment": "Shallow marine shelf to restricted evaporitic lagoon/sabkha, with clastic input from the south",
+  "type_locality": "Makhtesh Ramon",
+  "notes": "The only outcrop of Triassic rocks in Israel is in the floor of Makhtesh Ramon."
+ },
+ "hatira": {
+  "name_en": "Hatira Formation",
+  "name_he": "תצורת חתירה",
+  "age": "Early Cretaceous (diachronous; Neocomian to Albian)",
+  "group": "Kurnub Group",
+  "lithology": "Friable, cross-bedded quartz sandstone, white to vividly red, purple and yellow, with kaolinitic clay and siltstone lenses, ferruginous crusts and local conglomerate; marine limestone/marl intercalations in places.",
+  "thickness_m": "About 100–300 m in the central Negev; thinner in the north",
+  "fossils": "Fossil wood and plant fragments; marine intercalations with bivalves and rare Albian ammonites.",
+  "environment": "Fluvial and deltaic to coastal; marine incursions from the northwest",
+  "type_locality": "Har Hatira / HaMakhtesh HaGadol area, northern Negev",
+  "notes": "The 'Nubian sandstone' of the Makhteshim; source of the coloured sand of HaMakhtesh HaGadol and Makhtesh Ramon. Lebanese/Hermon 'Grès de base' is its northern equivalent. Mapped marine variant ('Hatira Fm., marine') marks the marine tongues."
+ },
+ "arod": {
+  "name_en": "Arod Conglomerate",
+  "name_he": "קונגלומרט ערוד",
+  "age": "Early Cretaceous",
+  "group": "Kurnub Group",
+  "lithology": "Conglomerate.",
+  "notes": "Local conglomerate unit of the Kurnub Group; details not verified here."
+ },
+ "amir": {
+  "name_en": "Amir Formation",
+  "name_he": "תצורת אמיר",
+  "age": "Early Cretaceous",
+  "group": "Kurnub Group",
+  "lithology": "Sandstone (Nubian-type), varicoloured.",
+  "fossils": "Rare; plant remains.",
+  "environment": "Continental (fluvial)",
+  "type_locality": "Nahal Amir / Mt Amir, north of Eilat",
+  "notes": "Lower Kurnub sandstone unit of the Eilat–Timna area; red sandstone cliffs at the foot of Mt Amir. Traced into Jordan by Weissbrod (2002)."
+ },
+ "avrona": {
+  "name_en": "Avrona Formation",
+  "name_he": "תצורת עברונה",
+  "age": "Early Cretaceous",
+  "group": "Kurnub Group",
+  "lithology": "Sandstone with clay and siltstone; copper-bearing concretions in places.",
+  "type_locality": "Avrona area, southern Arava",
+  "notes": "Kurnub unit of the southern Arava; its Cu-rich concretions were mined in antiquity."
+ },
+ "samar": {
+  "name_en": "Samar Formation",
+  "name_he": "תצורת סמרה",
+  "age": "Early Cretaceous",
+  "group": "Kurnub Group",
+  "lithology": "Sandstone.",
+  "type_locality": "Samar area, southern Arava",
+  "notes": "Kurnub sandstone unit of the southern Arava."
+ },
+ "nabi-said": {
+  "name_en": "Nabi Sa'id Formation",
+  "name_he": "תצורת נבי סעיד",
+  "age": "Early Cretaceous (Late Barremian–Early Aptian)",
+  "group": "Kurnub Group",
+  "lithology": "Marl, limestone and shale with sandstone interbeds; marine.",
+  "fossils": "Oysters and other bivalves, gastropods, echinoids, orbitolinid foraminifera.",
+  "environment": "Shallow marine, near-shore",
+  "type_locality": "Nabi Sa'id, Galilee",
+  "notes": "First major marine unit above the Hatira sandstone in Galilee and the Golan; soft, forms slopes below the Ein el Assad cliff."
+ },
+ "ein-el-assad": {
+  "name_en": "Ein el Assad Formation",
+  "name_he": "תצורת עין אל אסד",
+  "age": "Early Cretaceous (Aptian)",
+  "group": "Kurnub Group",
+  "lithology": "Hard, massive to well-bedded limestone, partly oolitic and bioclastic.",
+  "thickness_m": "A few tens of m in Galilee",
+  "fossils": "Orbitolinid foraminifera, bivalves, gastropods, corals and rudist fragments.",
+  "environment": "Shallow carbonate platform",
+  "type_locality": "Ein el Assad, Upper Galilee",
+  "notes": "Forms a prominent cliff in the Lower Cretaceous slopes of Upper Galilee (e.g. around Ein el Assad and Har Meron flanks); correlates with the Lebanese Mdairej limestone."
+ },
+ "hidra": {
+  "name_en": "Hidra Formation",
+  "name_he": "תצורת הידרה",
+  "age": "Early Cretaceous (Late Aptian–Early Albian)",
+  "group": "Kurnub Group",
+  "lithology": "Shale, marl and clay with thin limestone and sandstone beds; includes the Asfuri Fm. where mapped together.",
+  "fossils": "Bivalves, gastropods; ammonites reported in marly beds.",
+  "environment": "Shallow marine to marginal marine",
+  "type_locality": "Hidra, Galilee",
+  "notes": "Soft, slope-forming clay-marl unit above the Ein el Assad cliff; prone to landslides. The Asfuri Fm. is mapped with it on some sheets."
+ },
+ "rama": {
+  "name_en": "Rama Formation",
+  "name_he": "תצורת רמה",
+  "age": "Early Cretaceous (Albian)",
+  "group": "Kurnub Group",
+  "lithology": "Ferruginous sandstone and shale with marl and limestone beds.",
+  "fossils": "Plant remains in sandstone; marine bivalves in limestone beds.",
+  "environment": "Coastal to deltaic with marine intercalations",
+  "type_locality": "Rama, Galilee",
+  "notes": "Uppermost clastic unit of the Kurnub Group in Galilee, below the Albian carbonates of the Kamon Fm."
+ },
+ "masada": {
+  "name_en": "Mas'ada Formation",
+  "name_he": "תצורת מסעדה",
+  "age": "Early Cretaceous",
+  "group": "Kurnub Group",
+  "lithology": "Chalky limestone.",
+  "type_locality": "Mas'ada village, northern Golan",
+  "notes": "Local Lower Cretaceous unit of the northern Golan / Hermon foothills; its correlation with the Galilee units is not verified here."
+ },
+ "qatana": {
+  "name_en": "Qatana Formation",
+  "name_he": "תצורת קטנה",
+  "age": "Early Cretaceous (Albian)",
+  "group": "Kurnub Group",
+  "fossils": "Albian ammonoids reported.",
+  "environment": "Marine",
+  "notes": "Lower Cretaceous unit of the Mt Hermon area, named after Qatana (Syria)."
+ },
+ "en-qinya": {
+  "name_en": "En Qinya Formation",
+  "name_he": "תצורת עין קנייא",
+  "age": "Early Cretaceous",
+  "group": "Kurnub Group",
+  "type_locality": "En Qinya (Ein Qiniyye), southern Hermon foothills",
+  "notes": "Lower Cretaceous unit of the Hermon foothills; the En Qinya area preserves one of the most complete marine Lower Cretaceous sections in the region."
+ },
+ "tammun": {
+  "name_en": "Tammun Formation",
+  "name_he": "תצורת טמון",
+  "age": "Early Cretaceous",
+  "group": "Kurnub Group",
+  "type_locality": "Tammun area, eastern Samaria",
+  "notes": "Lower Cretaceous unit of eastern Samaria; details not verified here."
+ },
+ "kamon": {
+  "name_en": "Kamon Formation",
+  "name_he": "תצורת כמון",
+  "age": "Albian",
+  "group": "Judea Group",
+  "lithology": "Limestone and marl, partly dolomitic.",
+  "fossils": "Orbitolinid foraminifera, bivalves, gastropods.",
+  "environment": "Shallow carbonate platform",
+  "type_locality": "Har Kamon, Lower Galilee",
+  "notes": "Albian carbonate unit of Galilee above the Rama sandstone; base of the Judea Group carbonates in the north."
+ },
+ "yagur": {
+  "name_en": "Yagur Formation",
+  "name_he": "תצורת יגור",
+  "age": "Albian",
+  "group": "Judea Group",
+  "lithology": "Hard, massive grey dolostone with some limestone.",
+  "thickness_m": "~100+ m on Mt Carmel",
+  "fossils": "Rare; mostly destroyed by dolomitization.",
+  "environment": "Shallow carbonate platform",
+  "type_locality": "Yagur, northeastern Mt Carmel",
+  "notes": "Oldest unit exposed on Mt Carmel; forms steep rocky slopes; part of the Judea Group carbonate aquifer."
+ },
+ "talme-yafe": {
+  "name_en": "Talme Yafe Formation",
+  "name_he": "תצורת תלמי יפה",
+  "age": "Early Cretaceous (Aptian–Albian), locally into the Cenomanian",
+  "group": "Judea Group",
+  "lithology": "Slope and basin-margin carbonates: limestone, marl, carbonate breccia.",
+  "environment": "Carbonate platform margin and slope",
+  "notes": "Mainly known from the subsurface along the coastal plain, marking the western edge of the Cretaceous carbonate platform."
+ },
+ "kefira": {
+  "name_en": "Kefira Formation",
+  "name_he": "תצורת כפירה",
+  "age": "Albian",
+  "group": "Judea Group",
+  "lithology": "Marl and clay with thin limestone and dolomite beds; sandy at the base.",
+  "thickness_m": "Tens of m in the Judean Hills",
+  "fossils": "Oysters, other bivalves, gastropods; ammonites reported.",
+  "environment": "Shallow marine, restricted shelf",
+  "type_locality": "Kefira, Judean Hills (west of Jerusalem)",
+  "notes": "Lowest Judea Group unit in the Judean Hills; soft and slope-forming, acts as the aquitard below the Lower Judea aquifer."
+ },
+ "givat-yearim": {
+  "name_en": "Giv'at Ye'arim Formation",
+  "name_he": "תצורת גבעת יערים",
+  "age": "Albian",
+  "group": "Judea Group",
+  "lithology": "Hard, bedded to massive dolostone and limestone.",
+  "thickness_m": "Roughly 50–100 m in the Judean Hills",
+  "fossils": "Rare; mostly dolomitized.",
+  "environment": "Shallow carbonate platform / tidal flat",
+  "type_locality": "Giv'at Ye'arim, Judean Hills",
+  "notes": "Forms cliffs and steep slopes in the deep valleys west of Jerusalem (Nahal Soreq, Nahal Kesalon); part of the Lower Judea aquifer."
+ },
+ "soreq": {
+  "name_en": "Soreq Formation",
+  "name_he": "תצורת שורק",
+  "age": "Late Albian",
+  "group": "Judea Group",
+  "lithology": "Alternating marl, chalky and marly limestone and thin dolomite beds.",
+  "thickness_m": "Tens of m in the Judean Hills",
+  "fossils": "Oysters, other bivalves, gastropods, echinoids; Albian ammonites reported.",
+  "environment": "Shallow marine shelf",
+  "type_locality": "Nahal Soreq, Judean Hills",
+  "notes": "Softer, step-like slope between the dolomite cliffs of Giv'at Ye'arim below and Kesalon above."
+ },
+ "kesalon": {
+  "name_en": "Kesalon Formation",
+  "name_he": "תצורת כסלון",
+  "age": "Late Albian–earliest Cenomanian",
+  "group": "Judea Group",
+  "lithology": "Hard, massive to bedded dolostone with some limestone.",
+  "thickness_m": "Tens of m in the Judean Hills",
+  "fossils": "Rare; mostly dolomitized.",
+  "environment": "Shallow carbonate platform",
+  "type_locality": "Nahal Kesalon, Judean Hills",
+  "notes": "Cliff-forming dolomite at the top of the Lower Judea aquifer, overlain by the Moza marl."
+ },
+ "hevyon": {
+  "name_en": "Hevyon Formation",
+  "name_he": "תצורת חביון",
+  "age": "Albian (to Early Cenomanian)",
+  "group": "Judea Group",
+  "lithology": "Limestone, marl and dolomite with sandy beds near the base.",
+  "fossils": "Oysters, other bivalves, gastropods, echinoids; Albian ammonites reported.",
+  "environment": "Shallow marine shelf",
+  "type_locality": "Nahal Hevyon, central Negev",
+  "notes": "Lowest Judea Group unit in the Negev, overlying the Hatira sandstone and overlain by the En Yorqeam Fm.; forms the lower slopes of the Makhtesh walls."
+ },
+ "mishhor": {
+  "name_en": "Mishhor Formation",
+  "name_he": "תצורת משחור",
+  "age": "Early Jurassic",
+  "group": "Arad Group",
+  "lithology": "Limestone, marl and shale with sandstone beds.",
+  "fossils": "Bivalves, brachiopods, gastropods.",
+  "environment": "Shallow marine to coastal",
+  "type_locality": "Mishhor (Makhtesh Ramon area)",
+  "notes": "Lowest exposed Jurassic unit in Makhtesh Ramon, above the Triassic Mohila Fm."
+ },
+ "ardon": {
+  "name_en": "Ardon Formation",
+  "name_he": "תצורת ארדון",
+  "age": "Early Jurassic",
+  "group": "Arad Group",
+  "lithology": "Limestone and dolomite with marl.",
+  "fossils": "Bivalves, brachiopods.",
+  "environment": "Shallow carbonate platform",
+  "type_locality": "Har Ardon, Makhtesh Ramon",
+  "notes": "Early Jurassic carbonate unit forming ridges (e.g. Har Ardon) in Makhtesh Ramon."
+ },
+ "inmar": {
+  "name_en": "Inmar Formation",
+  "name_he": "תצורת אינמר",
+  "age": "Early–Middle Jurassic (mapped as Lower Jurassic; Early Bajocian age also proposed)",
+  "group": "Arad Group",
+  "lithology": "White to varicoloured quartz sandstone with kaolinitic clay and siltstone, local plant-bearing and carbonaceous beds.",
+  "fossils": "Plant fossils (ferns, conifers, cycadophytes), fossil wood.",
+  "environment": "Paralic: fluvial, deltaic and coastal plain",
+  "type_locality": "Makhtesh Ramon",
+  "notes": "Colourful sandstone in the floor of Makhtesh Ramon; source of kaolin and glass sand."
+ },
+ "mahmal": {
+  "name_en": "Mahmal Formation",
+  "name_he": "תצורת מחמל",
+  "age": "Middle Jurassic (Middle–Late Bajocian)",
+  "group": "Arad Group",
+  "lithology": "Siltstone and shale with limestone, overlain by sandy dolomite.",
+  "fossils": "Ammonites (Bajocian zonal markers), bivalves, brachiopods.",
+  "environment": "Shallow marine",
+  "type_locality": "Makhtesh Ramon",
+  "notes": "Marine unit at the top of the exposed Jurassic in Makhtesh Ramon, above the Inmar sandstone."
+ },
+ "zohar": {
+  "name_en": "Zohar Formation",
+  "name_he": "תצורת זהר",
+  "age": "Middle Jurassic (Bathonian–Callovian)",
+  "group": "Arad Group",
+  "lithology": "Limestone (oolitic, bioclastic) and marl.",
+  "fossils": "Brachiopods, bivalves, corals, gastropods, crinoids.",
+  "environment": "Shallow carbonate platform",
+  "type_locality": "Nahal Zohar area, eastern Negev",
+  "notes": "Forms the resistant Jurassic ridges in the core of HaMakhtesh HaGadol."
+ },
+ "matmor": {
+  "name_en": "Matmor Formation",
+  "name_he": "תצורת מטמור",
+  "age": "Middle–Late Jurassic (Callovian, possibly into Oxfordian)",
+  "group": "Arad Group",
+  "lithology": "Fossiliferous limestone and marl, partly reefal.",
+  "fossils": "Very fossiliferous: ammonites, brachiopods, bivalves, corals, sponges, crinoids, echinoids.",
+  "environment": "Shallow marine carbonate shelf",
+  "type_locality": "HaMakhtesh HaGadol",
+  "notes": "One of the richest Jurassic fossil sites in Israel, in the core of HaMakhtesh HaGadol."
+ },
+ "hermon": {
+  "name_en": "Hermon Formation",
+  "name_he": "תצורת חרמון",
+  "age": "Middle Jurassic",
+  "group": "Arad Group",
+  "lithology": "Thick, massive to bedded grey limestone and dolomite.",
+  "thickness_m": "Several hundred m on Mt Hermon",
+  "fossils": "Corals, brachiopods, bivalves, gastropods.",
+  "environment": "Shallow carbonate platform",
+  "type_locality": "Mt Hermon",
+  "notes": "Builds the bulk of the Israeli part of Mt Hermon; strongly karstified, feeding the Jordan River springs (Banias, Dan)."
+ },
+ "kidod": {
+  "name_en": "Kidod Formation",
+  "name_he": "תצורת כידוד",
+  "age": "Late Jurassic",
+  "group": "Arad Group",
+  "lithology": "Shale and marl with thin limestone beds.",
+  "environment": "Marine shelf to basin",
+  "notes": "Upper Jurassic shaly unit; soft and slope-forming."
+ },
+ "beer-sheva": {
+  "name_en": "Be'er Sheva Formation",
+  "name_he": "תצורת באר שבע",
+  "age": "Late Jurassic",
+  "group": "Arad Group",
+  "lithology": "Limestone, partly oolitic and reefal, with marl.",
+  "fossils": "Corals, brachiopods, bivalves, gastropods.",
+  "environment": "Shallow carbonate platform",
+  "notes": "Upper Jurassic carbonate unit, mostly known from the subsurface; mapped together with the Haluza Fm. on Mt Hermon."
+ },
+ "haluza": {
+  "name_en": "Haluza Formation",
+  "name_he": "תצורת חלוצה",
+  "age": "Late Jurassic",
+  "group": "Arad Group",
+  "lithology": "Limestone and dolomite with marl.",
+  "environment": "Shallow carbonate platform",
+  "notes": "Youngest Jurassic unit of the Arad Group, below the Early Cretaceous unconformity."
+ },
+ "upper-jurassic": {
+  "name_en": "Upper Jurassic (undifferentiated)",
+  "name_he": "יורא עליון",
+  "age": "Late Jurassic",
+  "group": "Arad Group",
+  "lithology": "Limestone, dolomite and marl, undivided.",
+  "environment": "Shallow marine carbonate platform",
+  "notes": "Undivided Late Jurassic carbonates, shown where formations are not separated on the 1:200,000 map."
+ },
+ "raaf": {
+  "name_en": "Ra'af Formation",
+  "name_he": "תצורת רעף",
+  "age": "Early Triassic",
+  "group": "Ramon Group",
+  "lithology": "Limestone and dolomite with shale and sandstone.",
+  "environment": "Shallow marine shelf",
+  "type_locality": "Nahal Ra'af, Makhtesh Ramon",
+  "notes": "Oldest rocks exposed in Makhtesh Ramon (and in Israel's sedimentary outcrops north of Eilat)."
+ },
+ "gevanim": {
+  "name_en": "Gevanim Formation",
+  "name_he": "תצורת גוונים",
+  "age": "Early Triassic",
+  "group": "Ramon Group",
+  "lithology": "Varicoloured sandstone, siltstone and shale with some limestone.",
+  "fossils": "Rare; some bivalves and trace fossils.",
+  "environment": "Coastal to shallow marine with fluvial input",
+  "type_locality": "Nahal Gevanim, Makhtesh Ramon",
+  "notes": "Colourful ('Gevanim' = hues) sandstone and shale in the southwestern floor of Makhtesh Ramon."
+ },
+ "saharonim": {
+  "name_en": "Saharonim Formation",
+  "name_he": "תצורת סהרונים",
+  "age": "Middle Triassic (Anisian–Ladinian)",
+  "group": "Ramon Group",
+  "lithology": "Limestone, dolomite and marl, well bedded.",
+  "fossils": "Ceratitid ammonoids (the famous 'Ceratites wall'), bivalves, brachiopods, gastropods, crinoids.",
+  "environment": "Shallow marine shelf",
+  "type_locality": "Saharonim, Makhtesh Ramon",
+  "notes": "Its ammonite-rich beds in Makhtesh Ramon are a protected fossil site ('Ammonite Wall')."
+ },
+ "mohila": {
+  "name_en": "Mohila Formation",
+  "name_he": "תצורת מוחילה",
+  "age": "Late Triassic (Carnian)",
+  "group": "Ramon Group",
+  "lithology": "Gypsum, dolomite, marl and shale.",
+  "fossils": "Rare; restricted fauna.",
+  "environment": "Evaporitic lagoon and sabkha",
+  "type_locality": "Makhtesh Ramon",
+  "notes": "Gypsum-bearing uppermost Triassic unit in Makhtesh Ramon; gypsum was quarried there."
+ },
+ "yam-suf-group": {
+  "name_en": "Yam Suf Group",
+  "name_he": "חבורת ים סוף",
+  "age": "Cambrian",
+  "lithology": "Arkosic conglomerate and sandstone, dolomite, shale and siltstone, subarkose and quartz arenite; overall upward-fining then coarsening clastic succession with a carbonate interval (Timna Fm.)",
+  "fossils": "Sparse; mainly trace fossils. Cambrian trilobites are known from the equivalent Burj Fm. in Jordan.",
+  "environment": "Fluvial (braided) to coastal and shallow-marine/intertidal, recording the Cambrian transgression from the north",
+  "type_locality": "Timna and Elat region, southern Arava",
+  "notes": "Formations, bottom to top: Amudei Shelomo, Timna, Shehoret, Netafim. Lies unconformably on the peneplained Precambrian basement; the flat contact is spectacularly visible at Timna and around Elat. Equivalent to the Ram Group (Salib, Burj, Umm Ishrin, Disi) in Jordan."
+ },
+ "amudei-shelomo": {
+  "name_en": "Amudei Shelomo Formation",
+  "name_he": "תצורת עמודי שלמה",
+  "age": "Early Cambrian",
+  "group": "Yam Suf Group",
+  "lithology": "Pebbly arkose and arkosic sandstone with conglomerate lenses; red, brown and purple, cross-bedded",
+  "fossils": "Unfossiliferous",
+  "environment": "Braided-river (alluvial) deposits on the eroded basement",
+  "type_locality": "Amudei Shelomo (Solomon's Pillars), Timna Valley",
+  "notes": "Sculpted by weathering into 'Solomon's Pillars' at Timna Park, its namesake. Rests directly on the deeply weathered Precambrian granitoids."
+ },
+ "timna": {
+  "name_en": "Timna Formation",
+  "name_he": "תצורת תמנע",
+  "age": "Early to Middle Cambrian",
+  "group": "Yam Suf Group",
+  "lithology": "Dolomite and sandy dolomite, shale, siltstone and subarkose; dolomites pass laterally into manganese-rich sandstones",
+  "fossils": "Sparse; trace fossils. Cambrian trilobites occur in the equivalent Burj Fm. in Jordan.",
+  "environment": "Shallow marine to tidal-flat (first marine incursion of the Cambrian sea)",
+  "type_locality": "Timna Valley",
+  "notes": "Host of the Cu and Mn mineralization of Timna; ancient copper mines and smelting sites cut it. Where the sandy facies develops it is 2-3 times thinner than the dolomitic facies."
+ },
+ "shehoret": {
+  "name_en": "Shehoret Formation",
+  "name_he": "תצורת שחורת",
+  "age": "Middle Cambrian",
+  "group": "Yam Suf Group",
+  "lithology": "Fine-grained subarkose and siltstone, cross-bedded; colourful (white, red, purple, variegated)",
+  "fossils": "Rare; mainly trace fossils",
+  "environment": "Coastal, intertidal to fluvial-deltaic",
+  "type_locality": "Nahal Shehoret, north of Elat",
+  "notes": "GSI 1:50,000 maps divide it into Variegated (רב גוני), White (לבן) and Multicolored (צבעוני) members, all folded into this entry. Forms the colourful sandstone cliffs and canyons of Nahal Shehoret and Timna."
+ },
+ "netafim": {
+  "name_en": "Netafim Formation",
+  "name_he": "תצורת נטפים",
+  "age": "Middle to Late Cambrian",
+  "group": "Yam Suf Group",
+  "lithology": "Quartz arenite (mature, light-coloured quartz sandstone)",
+  "fossils": "Rare",
+  "environment": "Coastal, intertidal",
+  "type_locality": "Netafim area, Elat mountains",
+  "notes": "Uppermost unit of the Yam Suf Group in Israel; overlain unconformably by Lower Cretaceous (Kurnub) sandstones. Named after the Netafim area near Elat."
+ },
+ "elat-schist": {
+  "name_en": "Elat Schist",
+  "name_he": "שיסט אילת",
+  "age": "Neoproterozoic (Tonian); protolith ~800 Ma or older",
+  "lithology": "Metapelitic and psammitic schist (quartz-biotite-muscovite, with garnet, staurolite, sillimanite locally), amphibolite-facies",
+  "fossils": "None (metamorphic rock)",
+  "environment": "Island-arc-margin sediments metamorphosed during the first orogenic phase",
+  "type_locality": "Elat mountains",
+  "notes": "Oldest rock in Israel; dark, finely foliated, sparkling with mica. Intruded by numerous dikes and by the Elat granites; well exposed in the Elat mountains (Nahal Shelomo, Nahal Netafim)."
+ }
+}

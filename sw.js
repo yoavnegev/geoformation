@@ -7,13 +7,13 @@ const TILE_HOSTS = ['tile.openstreetmap.org', 'israelhiking.osm.org.il', 'server
 
 const PRECACHE = [
   './', 'index.html', 'manifest.webmanifest', 'icons/icon.svg', 'icons/icon-192.png', 'icons/icon-512.png',
-  'src/app.js', 'src/app.css', 'src/lookup.js', 'src/geo.js', 'src/render.js', 'src/compact.js', 'src/dem.js',
+  'src/app.js', 'src/app.css', 'src/lookup.js', 'src/geo.js', 'src/render.js', 'src/compact.js', 'src/dem.js', 'src/i18n.js',
   'vendor/leaflet/leaflet.js', 'vendor/leaflet/leaflet.css',
   'vendor/leaflet/images/layers.png', 'vendor/leaflet/images/layers-2x.png',
   'vendor/leaflet/images/marker-icon.png', 'vendor/leaflet/images/marker-icon-2x.png', 'vendor/leaflet/images/marker-shadow.png',
   'data/geo50k.json', 'data/geo200k.json', 'data/sheets.json', 'data/groups.json', 'data/litho.json', 'data/hydro.json',
   'data/faults50k.json', 'data/faults200k.json', 'data/activeFaults.json', 'data/dips.json',
-  'data/styles.json', 'data/meta.json', 'data/formations.json', 'data/symbol-map.json', 'data/dem.bin.gz',
+  'data/styles.json', 'data/meta.json', 'data/formations.json', 'data/formations.he.json', 'data/symbol-map.json', 'data/dem.bin.gz',
 ];
 
 self.addEventListener('install', (event) => {

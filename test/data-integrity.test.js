@@ -65,3 +65,12 @@ test('fault and dip layers are present and styled', () => {
   // ~14% of GSI azimuths are outside 0–360 (e.g. 500.5, -70); rotation is mod 360, so only require numbers.
   for (const f of dips.features) assert.ok(Number.isFinite(f.properties.azimuth), `azimuth ${f.properties.azimuth}`);
 });
+
+test('Hebrew guide covers every entry and translated field', () => {
+  const he = load('formations.he.json');
+  const fields = ['age', 'group', 'lithology', 'thickness_m', 'fossils', 'environment', 'type_locality', 'notes'];
+  for (const [k, e] of Object.entries(formations)) {
+    assert.ok(he[k], `no Hebrew entry for ${k}`);
+    for (const f of fields) if (e[f]) assert.match(he[k][f] ?? '', /[֐-׿]/, `${k}.${f} not Hebrew`);
+  }
+});

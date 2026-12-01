@@ -3,6 +3,7 @@ import { buildIndex, identify, faultsNear } from './lookup.js';
 import { decode } from './compact.js';
 import { parseCoords, inIsraelBBox } from './geo.js';
 import { renderResult, esc } from './render.js';
+import { STRINGS, defaultLang } from './i18n.js';
 import { decodeDem, elevationAt, demResolutionM } from './dem.js';
 
 const GSI = 'https://egozi.gsi.gov.il/arcgis/rest/services/Hosted';
@@ -10,12 +11,56 @@ const LAYER_FILES = ['geo50k', 'geo200k', 'sheets', 'groups', 'litho', 'hydro', 
 const MOVE_THRESHOLD_M = 15; // re-identify while tracking only after real movement
 const MIN_ZOOM_50K = 10; // below this the 1:200k layer is shown alone
 const PREFS_KEY = 'geoformation.prefs';
-const prefs = { base: 'Street map', geoOpacity: 0.8, faultRadiusM: 1000, ...JSON.parse(localStorage.getItem(PREFS_KEY) || '{}') };
+const prefs = { base: 'Street map', geoOpacity: 0.8, faultRadiusM: 1000, lang: defaultLang(navigator.language), ...JSON.parse(localStorage.getItem(PREFS_KEY) || '{}') };
+const T = () => STRINGS[prefs.lang] ?? STRINGS.en;
 const savePrefs = () => localStorage.setItem(PREFS_KEY, JSON.stringify(prefs));
 
 const $ = (id) => document.getElementById(id);
 const resultEl = $('result');
 const state = { dem: null, gpsAltitude: null, layers: null, guide: null, styles: null, meta: null, map: null, tracking: false, follow: true, watchId: null, lastFix: null, pickMarker: null };
+
+// Reverse lookup from a translated layer label to its stable id.
+function idOfLabel(label) {
+  for (const lang of Object.values(STRINGS)) {
+    const hit = Object.entries(lang.layers).find(([, l]) => l === label);
+    if (hit) return hit[0];
+  }
+  return label;
+}
+
+const GUIDE_FIELDS_HE = ['name_he', 'age', 'group', 'lithology', 'thickness_m', 'fossils', 'environment', 'type_locality', 'notes'];
+function localiseFormations(keys) {
+  const all = state.guide.formations;
+  const heAll = state.guide.formationsHe;
+  return keys.filter((k) => all[k]).map((k) => {
+    if (prefs.lang !== 'he' || !heAll?.[k]) return all[k];
+    const out = { ...all[k] };
+    for (const f of GUIDE_FIELDS_HE) if (heAll[k][f]) out[f] = heAll[k][f];
+    return out;
+  });
+}
+
+function setDataDate() {
+  const m = state.meta;
+  if (m) for (const el of document.querySelectorAll('.data-date')) el.textContent = T().dataDate(new Date(m.fetchedAt).toLocaleDateString(), new Date(m.layers.geo50k.lastEditDate).toLocaleDateString());
+}
+
+// Static page text + direction. The map stays LTR (Leaflet doesn't support RTL layout).
+function applyLanguage() {
+  const t = T();
+  document.documentElement.lang = prefs.lang;
+  document.documentElement.dir = t.dir;
+  $('map').dir = 'ltr';
+  document.querySelector('.bar .sub').textContent = t.appSub;
+  $('btn-locate').textContent = state.tracking ? t.tracking : t.myLocation;
+  $('coord-go').textContent = t.go;
+  $('coord-input').setAttribute('aria-label', t.coordsLabel);
+  $('btn-lang').textContent = t.langToggle;
+  $('btn-lang').title = t.langToggleTitle;
+  $('footer-summary').textContent = t.footerSummary;
+  updateNet();
+  setDataDate();
+}
 
 function showMessage(html, cls = 'hint') {
   resultEl.innerHTML = `<p class="${cls}">${html}</p>`;
@@ -29,7 +74,7 @@ function banner(text) {
 
 function updateNet() {
   const el = $('net');
-  el.textContent = navigator.onLine ? 'online' : 'offline';
+  el.textContent = navigator.onLine ? T().online : T().offline;
   el.classList.toggle('offline', !navigator.onLine);
 }
 
@@ -48,10 +93,15 @@ async function loadData() {
     getJson('data/formations.json'),
     getJson('data/symbol-map.json'),
   ]);
+  // Hebrew guide text is optional: the app still works (in English) if it fails to load.
+  const formationsHe = await getJson('data/formations.he.json').catch((err) => {
+    console.warn('[geoformation] Hebrew guide unavailable', err.message);
+    return null;
+  });
   const raw = Object.fromEntries(LAYER_FILES.map((n, i) => [n, geojsons[i]]));
   const layers = Object.fromEntries(LAYER_FILES.map((n) => [n, buildIndex(raw[n])]));
   console.info('[geoformation] data loaded', { ms: Math.round(performance.now() - t0), counts: Object.fromEntries(LAYER_FILES.map((n) => [n, raw[n].features.length])), fetchedAt: meta.fetchedAt });
-  return { raw, layers, styles, meta, guide: { formations, symbolMap } };
+  return { raw, layers, styles, meta, guide: { formations, formationsHe, symbolMap } };
 }
 
 function fillFor(layerId, code) {
@@ -119,7 +169,7 @@ function initMap(raw) {
   };
   (bases[prefs.base] ?? bases['Street map']).addTo(map);
   map.on('baselayerchange', (e) => {
-    prefs.base = e.name;
+    prefs.base = idOfLabel(e.name);
     savePrefs();
     console.info('[geoformation] base map', e.name);
   });
@@ -235,21 +285,28 @@ function initMap(raw) {
   prefs.overlays = { ...defaults, ...prefs.overlays };
   for (const [name, layer] of Object.entries(overlays)) if (prefs.overlays[name]) layer.addTo(map);
   const onOverlay = (on) => (e) => {
-    prefs.overlays[e.name] = on;
+    const id = idOfLabel(e.name);
+    prefs.overlays[id] = on;
     savePrefs();
-    console.info('[geoformation] overlay', e.name, on);
+    console.info('[geoformation] overlay', id, on);
     syncAll();
   };
   map.on('overlayadd', onOverlay(true));
   map.on('overlayremove', onOverlay(false));
-  L.control.layers(bases, overlays, { collapsed: true }).addTo(map);
+  // Layer names are stable ids (also the saved-prefs keys); the control shows them translated.
+  state.relabelLayers = () => {
+    state.layerControl?.remove();
+    const tr = (obj) => Object.fromEntries(Object.entries(obj).map(([id, layer]) => [T().layers[id] ?? id, layer]));
+    state.layerControl = L.control.layers(tr(bases), tr(overlays), { collapsed: true }).addTo(map);
+  };
+  state.relabelLayers();
 
   // Geology transparency + which scale is showing.
   let scaleLabel;
   const opacity = L.control({ position: 'bottomleft' });
   opacity.onAdd = () => {
     const div = L.DomUtil.create('div', 'leaflet-bar opacity-ctl');
-    div.innerHTML = `<label title="Geology transparency">🪨 <span class="scale-tag"></span> <input type="range" min="0" max="1" step="0.05" value="${prefs.geoOpacity}" aria-label="Geology opacity"></label>`;
+    div.innerHTML = `<label title="${esc(T().geologyOpacity)}">🪨 <span class="scale-tag"></span> <input type="range" min="0" max="1" step="0.05" value="${prefs.geoOpacity}" aria-label="Geology opacity"></label>`;
     L.DomEvent.disableClickPropagation(div);
     L.DomEvent.disableScrollPropagation(div);
     div.querySelector('input').addEventListener('input', (e) => {
@@ -295,7 +352,7 @@ function setPickMarker(lat, lon) {
 function identifyAt(lat, lon, { accuracyM = 0, source = 'manual', pan = false } = {}) {
   if (!inIsraelBBox(lat, lon)) {
     console.warn('[geoformation] outside Israel', { lat, lon, source });
-    showMessage(`This point (${lat.toFixed(4)}, ${lon.toFixed(4)}) is outside Israel — the GSI map covers Israel only.`, 'error');
+    showMessage(esc(T().outside(lat.toFixed(4), lon.toFixed(4))), 'error');
     return;
   }
   if (source !== 'gps') setPickMarker(lat, lon);
@@ -310,7 +367,8 @@ function identifyAt(lat, lon, { accuracyM = 0, source = 'manual', pan = false } 
   console.info('[geoformation] identify', { source, lat, lon, accuracyM, scale: r.scale, symbol: unit?.symbol, formations: r.formationKeys, elevation: r.elevation?.m, nearby: r.nearby.length, faults: r.faults.mapped.length, activeFaults: r.faults.active.length, faultRadiusM: prefs.faultRadiusM, ms: r.ms });
   if (r.scale === '1:200,000') console.warn('[geoformation] no 1:50k coverage, used 1:200k', { lat, lon });
   if (unit && (!r.formations.length || r.missingKeys.length)) console.warn('[geoformation] missing guide entry', { symbol: unit.symbol, name: unit.name_eng, missing: r.missingKeys });
-  resultEl.innerHTML = renderResult(r, { styles: state.styles, online: navigator.onLine, accuracyM: source === 'gps' ? accuracyM : null });
+  r.formations = localiseFormations(r.formationKeys);
+  resultEl.innerHTML = renderResult(r, { styles: state.styles, online: navigator.onLine, accuracyM: source === 'gps' ? accuracyM : null, lang: prefs.lang });
 }
 
 // Fault search radius selector lives inside the result card (re-rendered each lookup).
@@ -320,6 +378,17 @@ resultEl.addEventListener('change', (e) => {
   savePrefs();
   const q = state.lastQuery;
   if (q) identifyAt(q.lat, q.lon, { accuracyM: q.accuracyM, source: q.source });
+});
+
+$('btn-lang').addEventListener('click', () => {
+  prefs.lang = prefs.lang === 'he' ? 'en' : 'he';
+  savePrefs();
+  console.info('[geoformation] language', prefs.lang);
+  applyLanguage();
+  state.relabelLayers?.();
+  const q = state.lastQuery;
+  if (q) identifyAt(q.lat, q.lon, { accuracyM: q.accuracyM, source: q.source });
+  else if (state.layers) showMessage(esc(T().hint));
 });
 
 // ---- GPS ----
@@ -354,9 +423,9 @@ function onFix(pos) {
 
 function onGpsError(err) {
   const msg = {
-    1: 'Location permission denied. Allow location for this site in your browser settings, or type coordinates.',
-    2: 'Location unavailable. Try outdoors with a clear sky view, or type coordinates.',
-    3: 'Location timed out. Still trying…',
+    1: T().gpsDenied,
+    2: T().gpsUnavailable,
+    3: T().gpsTimeout,
   }[err.code] ?? err.message;
   console.warn('[geoformation] GPS error', { code: err.code, message: err.message });
   if (err.code !== 3) {
@@ -367,15 +436,15 @@ function onGpsError(err) {
 
 function startTracking() {
   if (!('geolocation' in navigator)) {
-    showMessage('This browser has no GPS/location support. Type coordinates instead.', 'error');
+    showMessage(esc(T().noGps), 'error');
     return;
   }
   state.tracking = true;
   state.follow = true;
   state.lastFix = null;
   $('btn-locate').setAttribute('aria-pressed', 'true');
-  $('btn-locate').textContent = '📍 Tracking…';
-  showMessage('Getting your location…');
+  $('btn-locate').textContent = T().tracking;
+  showMessage(esc(T().locating));
   state.watchId = navigator.geolocation.watchPosition(onFix, onGpsError, { enableHighAccuracy: true, maximumAge: 5000, timeout: 30000 });
   console.info('[geoformation] tracking started');
 }
@@ -385,7 +454,7 @@ function stopTracking() {
   state.watchId = null;
   state.tracking = false;
   $('btn-locate').setAttribute('aria-pressed', 'false');
-  $('btn-locate').textContent = '📍 My location';
+  $('btn-locate').textContent = T().myLocation;
   console.info('[geoformation] tracking stopped');
 }
 
@@ -405,7 +474,7 @@ $('coord-form').addEventListener('submit', (e) => {
   e.preventDefault();
   const c = parseCoords($('coord-input').value);
   if (!c) {
-    showMessage('Could not read those coordinates. Use “lat, lon”, e.g. 31.7683, 35.2137 or 31°46\'06"N 35°12\'49"E.', 'error');
+    showMessage(esc(T().badCoords), 'error');
     return;
   }
   stopFollow();
@@ -421,7 +490,7 @@ async function checkForGsiUpdate(meta) {
     const ours = meta.layers.geo50k.lastEditDate;
     console.info('[geoformation] GSI freshness', { ours, live: liveEdit });
     if (liveEdit && ours && liveEdit > ours) {
-      banner(`GSI updated the 1:50,000 map on ${new Date(liveEdit).toLocaleDateString()} — this app's copy is from ${new Date(ours).toLocaleDateString()}.`);
+      banner(T().gsiUpdated(new Date(liveEdit).toLocaleDateString(), new Date(ours).toLocaleDateString()));
     }
   } catch (err) {
     console.warn('[geoformation] freshness check failed', err.message);
@@ -452,18 +521,19 @@ async function main() {
   updateNet();
   window.addEventListener('online', updateNet);
   window.addEventListener('offline', updateNet);
-  showMessage('Loading geological map…');
+  applyLanguage();
+  showMessage(esc(T().loading));
   try {
     const data = await loadData();
     Object.assign(state, { layers: data.layers, guide: data.guide, styles: data.styles, meta: data.meta });
     state.map = initMap(data.raw);
-    $('data-date').textContent = `fetched ${new Date(data.meta.fetchedAt).toLocaleDateString()}, GSI last edit ${new Date(data.meta.layers.geo50k.lastEditDate).toLocaleDateString()}`;
-    showMessage('Tap the map, enter coordinates, or use your location.');
+    setDataDate();
+    showMessage(esc(T().hint));
     checkForGsiUpdate(data.meta);
     loadDem(); // not awaited: elevation appears once loaded; geology works without it
   } catch (err) {
     console.error('[geoformation] failed to load data', err);
-    showMessage(`Failed to load map data: ${esc(err.message)}`, 'error');
+    showMessage(esc(T().loadFailed(err.message)), 'error');
   }
   if ('serviceWorker' in navigator) {
     navigator.serviceWorker.register('sw.js').then(

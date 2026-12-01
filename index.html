@@ -14,13 +14,16 @@
 <body>
   <header class="bar">
     <h1>Geoformation <span class="sub">Israel</span></h1>
-    <span id="net" class="pill" title="Network status"></span>
+    <span class="bar-right">
+      <button type="button" id="btn-lang" class="pill lang" lang="he">עב</button>
+      <span id="net" class="pill" title="Network status"></span>
+    </span>
   </header>
 
   <form id="coord-form" class="controls" autocomplete="off">
     <button type="button" id="btn-locate" class="primary" aria-pressed="false">📍 My location</button>
-    <input id="coord-input" inputmode="text" placeholder="31.7683, 35.2137" aria-label="Coordinates (lat, lon)">
-    <button type="submit">Go</button>
+    <input id="coord-input" dir="ltr" inputmode="text" placeholder="31.7683, 35.2137" aria-label="Coordinates (lat, lon)">
+    <button type="submit" id="coord-go">Go</button>
   </form>
 
   <div id="banner" class="banner" hidden></div>
@@ -34,15 +37,23 @@
 
   <footer>
     <details>
-      <summary>Data source, disclaimer &amp; citation</summary>
-      <p>Geology: <a href="https://egozi.gsi.gov.il/portal/apps/geologicalmapofisrael50000" target="_blank" rel="noopener">Geological Survey of Israel</a>, 1:50,000 map sheets; 1:200,000 map (2014) where 1:50,000 is missing. Data copy: <span id="data-date">…</span>.</p>
-      <p>Faults and dip &amp; strike: GSI 1:50,000 map layers (1:200,000 faults where 1:50,000 is missing). Active faults: GSI active-faults map (2025); each listed fault shows its source.</p>
-      <p>Elevation: ~65 m terrain grid from <a href="https://registry.opendata.aws/terrain-tiles/" target="_blank" rel="noopener">AWS Terrain Tiles</a> (SRTM and other public DEMs), works offline; sharp peaks read 10–30 m low. GPS altitude, when shown, comes from your phone. Base maps (online; viewed areas are cached): OpenStreetMap, <a href="https://israelhiking.osm.org.il" target="_blank" rel="noopener">Israel Hiking Map</a>, Esri World Imagery.</p>
-      <p dir="rtl" lang="he">גיליונות המפה הגיאולוגית בקנ"מ 1:50,000 של ישראל נוצרו בידי מחברים שונים, בגישות שונות, במהלך 50 השנים האחרונות. המפה הגיאולוגית מתעדכנת מעת לעת ועל המשתמש לוודא שברשותו המידע העדכני.</p>
-      <p>The 1:50,000 sheets were compiled by different authors, with different approaches, over the last 50 years. The map is updated periodically; you must verify you have current information.</p>
-      <p dir="rtl" lang="he">ציטוט: המכון הגיאולוגי לישראל. מפה גיאולוגית בקנ"מ 1:50,000, ישראל.</p>
-      <p>Each result also shows its own sheet citation. Citation rules: <a href="https://www.gov.il/BlobFolder/reports/sneh-et-al-17-2026/he/report_2026_GSI-17-2026.pdf" target="_blank" rel="noopener">GSI report 17/2026</a>.</p>
-      <p>Formation descriptions (age details, fossils, thickness, environment) are an <strong>unverified</strong> summary of published stratigraphy, not GSI data.</p>
+      <summary id="footer-summary">Data source, disclaimer &amp; citation</summary>
+      <div class="en-only" lang="en" dir="ltr">
+        <p>Geology: <a href="https://egozi.gsi.gov.il/portal/apps/geologicalmapofisrael50000" target="_blank" rel="noopener">Geological Survey of Israel</a>, 1:50,000 map sheets; 1:200,000 map (2014) where 1:50,000 is missing. Data copy: <span class="data-date">…</span>.</p>
+        <p>Faults and dip &amp; strike: GSI 1:50,000 map layers (1:200,000 faults where 1:50,000 is missing). Active faults: GSI active-faults map (2025); each listed fault shows its source.</p>
+        <p>Elevation: ~65 m terrain grid from <a href="https://registry.opendata.aws/terrain-tiles/" target="_blank" rel="noopener">AWS Terrain Tiles</a> (SRTM and other public DEMs), works offline; sharp peaks read 10–30 m low. GPS altitude, when shown, comes from your phone. Base maps (online; viewed areas are cached): OpenStreetMap, <a href="https://israelhiking.osm.org.il" target="_blank" rel="noopener">Israel Hiking Map</a>, Esri World Imagery.</p>
+        <p>The 1:50,000 sheets were compiled by different authors, with different approaches, over the last 50 years. The map is updated periodically; you must verify you have current information.</p>
+        <p>Citation: Geological Survey of Israel. Geological map at 1:50,000, Israel. Each result also shows its own sheet citation. Citation rules: <a href="https://www.gov.il/BlobFolder/reports/sneh-et-al-17-2026/he/report_2026_GSI-17-2026.pdf" target="_blank" rel="noopener">GSI report 17/2026</a>.</p>
+        <p>Formation descriptions (age details, fossils, thickness, environment) are an <strong>unverified</strong> summary of published stratigraphy, not GSI data.</p>
+      </div>
+      <div class="he-only" lang="he" dir="rtl">
+        <p>גיאולוגיה: <a href="https://egozi.gsi.gov.il/portal/apps/geologicalmapofisrael50000" target="_blank" rel="noopener">המכון הגיאולוגי לישראל</a>, גיליונות המפה בקנ״מ 1:50,000; המפה בקנ״מ 1:200,000 (2014) היכן שאין כיסוי של 1:50,000. עותק הנתונים: <span class="data-date">…</span>.</p>
+        <p>העתקים ונטיית שכבות: שכבות המפה בקנ״מ 1:50,000 של המכון (העתקים מ-1:200,000 היכן שאין 1:50,000). העתקים פעילים: מפת ההעתקים הפעילים של המכון (2025); לכל העתק מוצג המקור שלו.</p>
+        <p>גובה: רשת פני שטח של כ-65 מ׳ מ-<a href="https://registry.opendata.aws/terrain-tiles/" target="_blank" rel="noopener">AWS Terrain Tiles</a> (SRTM ומודלי גובה ציבוריים נוספים), עובדת גם בלי קליטה; בפסגות חדות הגובה נמוך ב-10–30 מ׳. גובה ה-GPS, כשמוצג, מגיע מהטלפון. מפות רקע (דורשות קליטה; אזורים שנצפו נשמרים): OpenStreetMap, <a href="https://israelhiking.osm.org.il" target="_blank" rel="noopener">מפה לטיולים בישראל</a>, Esri World Imagery.</p>
+        <p>גיליונות המפה הגיאולוגית בקנ״מ 1:50,000 של ישראל נוצרו בידי מחברים שונים, בגישות שונות, במהלך 50 השנים האחרונות. המפה הגיאולוגית מתעדכנת מעת לעת ועל המשתמש לוודא שברשותו המידע העדכני.</p>
+        <p>ציטוט: המכון הגיאולוגי לישראל. מפה גיאולוגית בקנ״מ 1:50,000, ישראל. לכל תוצאה מוצג גם הציטוט של הגיליון שלה. כללי הציטוט: <a href="https://www.gov.il/BlobFolder/reports/sneh-et-al-17-2026/he/report_2026_GSI-17-2026.pdf" target="_blank" rel="noopener">דוח המכון 17/2026</a>.</p>
+        <p>תיאורי התצורות (גיל, מאובנים, עובי, סביבת שקיעה) הם סיכום <strong>לא מאומת</strong> של הספרות הסטרטיגרפית, ולא נתוני המכון הגיאולוגי. התרגום לעברית נעשה בעזרת בינה מלאכותית.</p>
+      </div>
     </details>
   </footer>
 

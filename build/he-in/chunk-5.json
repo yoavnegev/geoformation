@@ -1,0 +1,449 @@
+{
+ "roded-schist": {
+  "name_en": "Roded Schist",
+  "name_he": "שיסט רודד",
+  "age": "Neoproterozoic",
+  "lithology": "Pelitic to psammitic schist of the Roded block",
+  "fossils": "None (metamorphic rock)",
+  "environment": "Metasediments of the arc stage",
+  "type_locality": "Roded block (Nahal Roded), north of Elat",
+  "notes": "Part of the Roded metamorphic complex together with Roded gneiss, migmatite and amphibolite; correlated with the Elat Schist."
+ },
+ "taba-gneiss": {
+  "name_en": "Taba Gneiss",
+  "name_he": "גנייס טאבה",
+  "age": "Neoproterozoic (Tonian)",
+  "lithology": "Banded orthogneiss (granitic to tonalitic), quartz-feldspar-biotite",
+  "fossils": "None (metamorphic rock)",
+  "environment": "Deformed arc granitoids",
+  "type_locality": "Taba area, south of Elat",
+  "notes": "Exposed near the Taba border crossing and the southern Elat coast. Strongly banded light-dark gneiss cut by dikes."
+ },
+ "roded-gneiss": {
+  "name_en": "Roded Gneiss",
+  "name_he": "גנייס רודד",
+  "age": "Neoproterozoic",
+  "lithology": "Quartz-dioritic to granitic gneiss",
+  "fossils": "None (metamorphic rock)",
+  "environment": "Deformed plutonic rocks",
+  "type_locality": "Roded block",
+  "notes": "Includes the Roded quartz-diorite gneiss of the 1:200,000 legend."
+ },
+ "granitic-gneiss": {
+  "name_en": "Granitic Gneiss",
+  "name_he": "גנייס גרניטי",
+  "age": "Neoproterozoic (Tonian)",
+  "lithology": "Foliated granitic orthogneiss (Elat granitic gneiss)",
+  "fossils": "None (metamorphic rock)",
+  "environment": "Deformed arc granitoids",
+  "notes": "Light-coloured, banded; part of the old metamorphic basement of the Elat massif."
+ },
+ "roded-migmatite": {
+  "name_en": "Roded Migmatite",
+  "name_he": "מיגמטיט רודד",
+  "age": "Neoproterozoic",
+  "lithology": "Migmatite: schist/gneiss with granitic leucosome veins and lenses",
+  "fossils": "None (metamorphic rock)",
+  "environment": "Partial melting at high-grade metamorphism",
+  "type_locality": "Roded block",
+  "notes": "Swirled light and dark banding; part of the Roded metamorphic complex."
+ },
+ "amphibolite": {
+  "name_en": "Amphibolite (metabasite)",
+  "name_he": "אמפיבוליט (מטהבזיט)",
+  "age": "Neoproterozoic",
+  "lithology": "Dark hornblende-plagioclase amphibolite and metagabbro",
+  "fossils": "None (metamorphic rock)",
+  "environment": "Metamorphosed basic intrusions/flows",
+  "notes": "Generic 1:200,000 unit covering the Shahmon and Roded amphibolites."
+ },
+ "shahmon-amphibolite": {
+  "name_en": "Shahmon Amphibolite (metagabbro)",
+  "name_he": "אמפיבוליט שחמון",
+  "age": "Neoproterozoic (Cryogenian)",
+  "lithology": "Amphibolite and metagabbro, dark green to black",
+  "fossils": "None (metamorphic rock)",
+  "environment": "Metamorphosed basic intrusion (late arc stage)",
+  "type_locality": "Har Shahmon, Elat",
+  "notes": "Dated ~640-650 Ma. Dark bodies within the Elat granite/schist terrain near the Shahmon neighbourhood of Elat."
+ },
+ "roded-amphibolite": {
+  "name_en": "Roded Amphibolite",
+  "name_he": "אמפיבוליט רודד",
+  "age": "Neoproterozoic",
+  "lithology": "Amphibolite (metabasite)",
+  "fossils": "None (metamorphic rock)",
+  "environment": "Metamorphosed basic rock",
+  "type_locality": "Roded block",
+  "notes": "Part of the Roded metamorphic complex."
+ },
+ "roded-quartz-diorite": {
+  "name_en": "Roded Quartz Diorite",
+  "name_he": "קוורץ דיוריט רודד",
+  "age": "Neoproterozoic (Cryogenian-Ediacaran)",
+  "lithology": "Medium-grained hornblende-biotite quartz diorite, partly gneissic",
+  "fossils": "None (igneous rock)",
+  "environment": "Calc-alkaline batholithic intrusion",
+  "type_locality": "Roded block",
+  "notes": "Emplaced ~630-640 Ma during the batholithic stage."
+ },
+ "elat-granite": {
+  "name_en": "Elat Granite",
+  "name_he": "גרניט אילת",
+  "age": "Neoproterozoic (Ediacaran)",
+  "lithology": "Coarse-grained, calc-alkaline, peraluminous biotite granite, often slightly gneissic",
+  "fossils": "None (igneous rock)",
+  "environment": "Post-collisional calc-alkaline pluton",
+  "type_locality": "Elat mountains",
+  "notes": "Dated ~620 Ma. Pink-grey coarse granite weathering to grus and rounded tors; widespread in the Elat mountains."
+ },
+ "shahmon-granite": {
+  "name_en": "Shahmon Granite",
+  "name_he": "גרניט שחמון",
+  "age": "Neoproterozoic (Cryogenian-Ediacaran)",
+  "lithology": "Fine- to medium-grained gneissic granite",
+  "fossils": "None (igneous rock)",
+  "environment": "Calc-alkaline batholithic intrusion",
+  "type_locality": "Shahmon, Elat",
+  "notes": "Formerly lumped with the coarser Elat granite."
+ },
+ "yehoshafat-granite": {
+  "name_en": "Yehoshafat Granite",
+  "name_he": "גרניט יהושפט",
+  "age": "Neoproterozoic (Ediacaran)",
+  "lithology": "Pink to red alkaline (alkali-feldspar) granite",
+  "fossils": "None (igneous rock)",
+  "environment": "Intracratonic, extensional alkaline intrusion",
+  "type_locality": "Har Yehoshafat, Elat mountains",
+  "notes": "Dated ~605 Ma; intrudes the Elat granite. Reddish, blocky outcrops."
+ },
+ "roded-granite-porphyry": {
+  "name_en": "Roded Granite Porphyry",
+  "name_he": "גרניט פורפיר רודד",
+  "age": "Neoproterozoic (Ediacaran)",
+  "lithology": "Granite porphyry: feldspar and quartz phenocrysts in a fine matrix",
+  "fossils": "None (igneous rock)",
+  "environment": "Shallow intrusion of the extensional stage",
+  "type_locality": "Roded block",
+  "notes": "Part of the late alkaline-to-calc-alkaline magmatism."
+ },
+ "timna-granite": {
+  "name_en": "Timna Alkali Granite",
+  "name_he": "גרניט תמנע אלקלי",
+  "age": "Neoproterozoic (Ediacaran)",
+  "lithology": "Pink-red alkali-feldspar granite",
+  "fossils": "None (igneous rock)",
+  "environment": "Extensional alkaline intrusion",
+  "type_locality": "Timna Valley",
+  "notes": "Part of the Timna igneous complex exposed in the core of the Timna Valley, beneath the Cambrian unconformity."
+ },
+ "timna-granite-porphyry": {
+  "name_en": "Timna Granite Porphyry",
+  "name_he": "גרניט פורפיר תמנע",
+  "age": "Neoproterozoic (Ediacaran)",
+  "lithology": "Granite porphyry",
+  "fossils": "None (igneous rock)",
+  "environment": "Shallow intrusion",
+  "type_locality": "Timna Valley",
+  "notes": "Part of the Timna igneous complex. Mapping of 50k unit 'Granite porphyry' (γpt) to Timna is inferred from the symbol."
+ },
+ "timna-monzodiorite": {
+  "name_en": "Timna Monzodiorite",
+  "name_he": "מונזודיוריט תמנע",
+  "age": "Neoproterozoic (Ediacaran)",
+  "lithology": "Grey, medium-grained monzodiorite",
+  "fossils": "None (igneous rock)",
+  "environment": "Plutonic intrusion",
+  "type_locality": "Timna Valley",
+  "notes": "Main mafic-intermediate member of the Timna igneous complex; forms the dark lowlands of the Timna core."
+ },
+ "quartz-monzodiorite": {
+  "name_en": "Quartz Monzodiorite",
+  "name_he": "קוורץ מונזודיוריט",
+  "age": "Neoproterozoic (Ediacaran)",
+  "lithology": "Quartz monzodiorite",
+  "fossils": "None (igneous rock)",
+  "environment": "Plutonic intrusion",
+  "notes": "Intermediate plutonic rock of the Timna igneous complex."
+ },
+ "olivine-norite": {
+  "name_en": "Olivine Norite",
+  "name_he": "אוליבין נוריט",
+  "age": "Neoproterozoic",
+  "lithology": "Olivine norite (olivine-orthopyroxene gabbroic rock), dark",
+  "fossils": "None (igneous rock)",
+  "environment": "Mafic plutonic intrusion",
+  "notes": "Small mafic body; mapped on the Timna area 1:50,000 legend."
+ },
+ "gabbro-diorite": {
+  "name_en": "Gabbro, diorite and other basic rocks",
+  "name_he": "גברו, דיוריט וסלעים בסיסיים אחרים",
+  "age": "Neoproterozoic",
+  "lithology": "Gabbro, norite, diorite",
+  "fossils": "None (igneous rock)",
+  "environment": "Mafic plutonic intrusions",
+  "notes": "Generic 1:200,000 unit."
+ },
+ "syenite-monzonite": {
+  "name_en": "Syenite, monzonite and other intermediate rocks",
+  "name_he": "סייניט, מונזוניט וסלעי ביניים אחרים",
+  "age": "Neoproterozoic",
+  "lithology": "Syenite, quartz syenite, monzonite, monzodiorite",
+  "fossils": "None (igneous rock)",
+  "environment": "Intermediate plutonic intrusions",
+  "notes": "Generic 1:200,000 unit; includes Amram and Timna intermediate plutons."
+ },
+ "amram-monzonite": {
+  "name_en": "Amram Monzonite",
+  "name_he": "מונזוניט עמרם",
+  "age": "Neoproterozoic (Ediacaran)",
+  "lithology": "Monzonite",
+  "fossils": "None (igneous rock)",
+  "environment": "Plutonic part of the Amram igneous complex",
+  "type_locality": "Har Amram",
+  "notes": "Part of the late-Neoproterozoic Amram massif, south of Timna."
+ },
+ "amram-quartz-syenite": {
+  "name_en": "Amram Quartz Syenite",
+  "name_he": "קוורץ סיאניט עמרם",
+  "age": "Neoproterozoic (Ediacaran)",
+  "lithology": "Quartz syenite",
+  "fossils": "None (igneous rock)",
+  "environment": "Plutonic part of the Amram igneous complex",
+  "type_locality": "Har Amram",
+  "notes": "Part of the Amram massif."
+ },
+ "amram-granite-porphyry": {
+  "name_en": "Amram Granite Porphyry",
+  "name_he": "גרניט פורפיר עמרם",
+  "age": "Neoproterozoic (Ediacaran)",
+  "lithology": "Granite porphyry",
+  "fossils": "None (igneous rock)",
+  "environment": "Shallow intrusion",
+  "type_locality": "Har Amram",
+  "notes": "Part of the Amram massif."
+ },
+ "amram-rhyolite": {
+  "name_en": "Amram Rhyolite",
+  "name_he": "ריוליט עמרם",
+  "age": "Neoproterozoic (Ediacaran)",
+  "lithology": "Rhyolite flows and quartz porphyry, red to purple",
+  "fossils": "None (igneous rock)",
+  "environment": "Subaerial silicic volcanism of the extensional stage",
+  "type_locality": "Har Amram",
+  "notes": "Forms the rugged, dark-red peaks of Har Amram and the Amram Pillars area."
+ },
+ "amram-ignimbrites": {
+  "name_en": "Amram Ignimbrites and Agglomerates",
+  "name_he": "איגנימבריטים ואגלומרטים",
+  "age": "Neoproterozoic (Ediacaran)",
+  "lithology": "Ignimbrites (welded tuffs) and volcanic agglomerates",
+  "fossils": "None (igneous rock)",
+  "environment": "Explosive silicic volcanism",
+  "type_locality": "Har Amram",
+  "notes": "Pyroclastic part of the Amram volcanic sequence; key 'amram' assignment inferred from symbol πai."
+ },
+ "rhyolitic-quartz-porphyry": {
+  "name_en": "Rhyolitic Quartz Porphyry",
+  "name_he": "קוורץ פורפיר ריוליטי",
+  "age": "Neoproterozoic (Ediacaran)",
+  "lithology": "Rhyolite and quartz porphyry",
+  "fossils": "None (igneous rock)",
+  "environment": "Silicic volcanism and shallow intrusions",
+  "notes": "Generic 1:200,000 unit."
+ },
+ "ramat-yotam-volcanics": {
+  "name_en": "Ramat Yotam Silicic Volcanic Rocks",
+  "name_he": "סלעים וולקנים חמוצים של רמת יותם",
+  "age": "Neoproterozoic (Ediacaran)",
+  "lithology": "Silicic volcanic rocks: rhyolite, ignimbrite, tuff",
+  "fossils": "None (igneous rock)",
+  "environment": "Subaerial silicic volcanism",
+  "type_locality": "Ramat Yotam, north of Elat",
+  "notes": "Part of the late-Neoproterozoic volcanic cover of the Elat area."
+ },
+ "givat-shehoret-volcanics": {
+  "name_en": "Givat Shehoret Volcanic Complex",
+  "name_he": "קומפלקס וולקני אנדזיטי וטרכיטי של גבעת שחורת",
+  "age": "Neoproterozoic (Ediacaran)",
+  "lithology": "Andesitic and trachytic flows, tuffs and volcaniclastics",
+  "fossils": "None (igneous rock)",
+  "environment": "Subaerial intermediate volcanism",
+  "type_locality": "Givot Shehoret, Elat region",
+  "notes": "Studied in detail by GSI (Peltz, 1995). Dark volcanic hills north of Elat."
+ },
+ "basalt-andesite-flows": {
+  "name_en": "Basalt, Andesite and Trachyte Flows and Tuffs",
+  "name_he": "קילוחי בזלת אנדזיטית וטרכיטית וטוף",
+  "age": "Neoproterozoic (Ediacaran)",
+  "lithology": "Basaltic, andesitic and trachytic lava flows and tuffs",
+  "fossils": "None (igneous rock)",
+  "environment": "Subaerial volcanism",
+  "notes": "Late-Neoproterozoic mafic-intermediate volcanics interbedded with the molasse conglomerates."
+ },
+ "dyke-country": {
+  "name_en": "Dyke Country",
+  "name_he": "אזור דייקים",
+  "age": "Neoproterozoic (mostly Ediacaran, ~610-585 Ma)",
+  "lithology": "Dense dike swarms (andesite, dacite, rhyolite, basalt, composite dikes) making up most of the rock, with screens of schist and granite",
+  "fossils": "None (igneous rock)",
+  "environment": "Crustal extension with intense dike intrusion",
+  "notes": "Area where dikes are so dense the host rock is barely visible; striking parallel dark and red stripes on the hills of the Elat mountains."
+ },
+ "elat-conglomerate": {
+  "name_en": "Elat Conglomerate",
+  "name_he": "קונגלומרט אילת",
+  "age": "Late Neoproterozoic (Ediacaran), ~580 Ma",
+  "lithology": "Poorly sorted polymict conglomerate with boulders of local granite, schist and volcanics; arkosic sandstone lenses",
+  "fossils": "Unfossiliferous",
+  "environment": "Alluvial-fan molasse in fault-bounded basins",
+  "type_locality": "Elat mountains",
+  "notes": "Its youngest zircons (~580 Ma) mark the end of igneous activity in the region. Later cut by dikes and overlain by volcanics."
+ },
+ "roded-conglomerate": {
+  "name_en": "Roded Conglomerate",
+  "name_he": "קונגלומרט רודד",
+  "age": "Late Neoproterozoic (Ediacaran)",
+  "lithology": "Polymict conglomerate (molasse)",
+  "fossils": "Unfossiliferous",
+  "environment": "Alluvial-fan molasse",
+  "type_locality": "Roded area",
+  "notes": "Correlated with the Elat Conglomerate on the 1:200,000 map."
+ },
+ "mapalim": {
+  "name_en": "Mapalim Formation",
+  "name_he": "תצורת מפלים",
+  "age": "Late Neoproterozoic (Ediacaran)",
+  "fossils": "Unfossiliferous",
+  "environment": "Late-Neoproterozoic volcano-sedimentary/molasse sequence (inferred)",
+  "notes": "Mapped with the late-Precambrian conglomerates on the GSI 1:50,000 Elat sheet; lithology details not verified."
+ },
+ "abu-saqa-schist": {
+  "name_en": "Abu Saq'a Schist (Jordan)",
+  "name_he": "שיסט אבו-סקעא",
+  "age": "Neoproterozoic",
+  "lithology": "Schist (metasediments)",
+  "fossils": "None (metamorphic rock)",
+  "notes": "Aqaba Complex, SW Jordan; correlative of the Elat Schist."
+ },
+ "abu-barqa": {
+  "name_en": "Abu Barqa Metasediments (Jordan)",
+  "name_he": "מטהסדימנטים אבו-ברקה",
+  "age": "Neoproterozoic",
+  "lithology": "Metamorphosed sedimentary rocks",
+  "fossils": "None (metamorphic rock)",
+  "notes": "Aqaba Complex, Wadi Araba margin."
+ },
+ "buseinat-gneiss": {
+  "name_en": "Buseinat Gneiss (Jordan)",
+  "name_he": "גנייס בוסיינט",
+  "age": "Neoproterozoic",
+  "lithology": "Gneiss",
+  "fossils": "None (metamorphic rock)",
+  "notes": "Aqaba Complex."
+ },
+ "duhayla-hornblendite": {
+  "name_en": "Duhayla Hornblendite (Jordan)",
+  "name_he": "הורנבלנדיט דוחיילה",
+  "age": "Neoproterozoic",
+  "lithology": "Hornblendite (ultramafic)",
+  "fossils": "None (igneous rock)",
+  "notes": "Aqaba Complex."
+ },
+ "darba-tonalite": {
+  "name_en": "Darba Tonalite (Jordan)",
+  "name_he": "טונליט דרבה",
+  "age": "Neoproterozoic",
+  "lithology": "Tonalite",
+  "fossils": "None (igneous rock)",
+  "notes": "Aqaba Complex."
+ },
+ "thaur-gabbro": {
+  "name_en": "Thaur Gabbro (Jordan)",
+  "name_he": "גברו תאור",
+  "age": "Neoproterozoic",
+  "lithology": "Gabbro",
+  "fossils": "None (igneous rock)",
+  "notes": "Aqaba Complex."
+ },
+ "rahma-granitoid": {
+  "name_en": "Rahma Foliated Granitoid (Jordan)",
+  "name_he": "גרניטואיד רחמה",
+  "age": "Neoproterozoic",
+  "lithology": "Foliated granitoid",
+  "fossils": "None (igneous rock)",
+  "notes": "Aqaba Complex."
+ },
+ "rumman-granodiorite": {
+  "name_en": "Rumman Granodiorite (Jordan)",
+  "name_he": "גרנודיוריט רומן",
+  "age": "Neoproterozoic",
+  "lithology": "Granodiorite",
+  "fossils": "None (igneous rock)",
+  "notes": "Aqaba Complex."
+ },
+ "rachel-quartz-diorite": {
+  "name_en": "Rachel Hornblende Quartz Diorite (Jordan)",
+  "name_he": "הורנבלנדה קוורץ דיוריט רחל",
+  "age": "Neoproterozoic",
+  "lithology": "Hornblende quartz diorite",
+  "fossils": "None (igneous rock)",
+  "notes": "Aqaba Complex."
+ },
+ "yutum-granite": {
+  "name_en": "Yutum Granite (Jordan)",
+  "name_he": "גרניט יותום",
+  "age": "Neoproterozoic",
+  "lithology": "Granite",
+  "fossils": "None (igneous rock)",
+  "notes": "Aqaba Complex; extensive around Aqaba."
+ },
+ "minshar-monzogranite": {
+  "name_en": "Minshar Monzogranite (Jordan)",
+  "name_he": "מונזוגרניט מינשר",
+  "age": "Neoproterozoic",
+  "lithology": "Monzogranite",
+  "fossils": "None (igneous rock)",
+  "notes": "Aqaba Complex."
+ },
+ "sammaniya-microgranite": {
+  "name_en": "Sammaniya Microgranite (Jordan)",
+  "name_he": "מיקרוגרניט סמנייה",
+  "age": "Neoproterozoic",
+  "lithology": "Microgranite",
+  "fossils": "None (igneous rock)",
+  "notes": "Late Neoproterozoic."
+ },
+ "urf-porphyry": {
+  "name_en": "Urf Porphyry (Jordan)",
+  "name_he": "פורפיר עורף",
+  "age": "Neoproterozoic",
+  "lithology": "Porphyry (subvolcanic)",
+  "fossils": "None (igneous rock)",
+  "notes": "Late Neoproterozoic."
+ },
+ "qunai-diorite": {
+  "name_en": "Qunai Diorite (Jordan)",
+  "name_he": "דיוריט קוניי",
+  "age": "Neoproterozoic",
+  "lithology": "Diorite",
+  "fossils": "None (igneous rock)",
+  "notes": "Late Neoproterozoic."
+ },
+ "finan-granite": {
+  "name_en": "Finan Granite (Jordan)",
+  "name_he": "גרניט פינן",
+  "age": "Neoproterozoic",
+  "lithology": "Granite",
+  "fossils": "None (igneous rock)",
+  "notes": "Araba Complex, Feinan area on the eastern Arava margin."
+ },
+ "ahaymir-volcanics": {
+  "name_en": "Ahaymir Volcanics (Jordan)",
+  "name_he": "וולקני אחיימיר",
+  "age": "Neoproterozoic",
+  "lithology": "Volcanic rocks",
+  "fossils": "None (igneous rock)",
+  "notes": "Araba Complex (late Neoproterozoic)."
+ }
+}

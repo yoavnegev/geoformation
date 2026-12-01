@@ -42,11 +42,12 @@ test('cleanLabel strips GSI code prefixes only', () => {
 
 test('elevation line: terrain model, with GPS altitude, GPS only, none', async () => {
   const { elevationLine } = await import('../src/render.js');
-  assert.match(elevationLine({ elevation: { m: 779, resM: 56 } }), /Elevation <b>779 m<\/b>.*~56 m grid/);
-  assert.match(elevationLine({ elevation: { m: 779, resM: 56 }, gpsAltitude: { m: 790, accM: 8 } }), /GPS 790 m ± 8/);
-  assert.match(elevationLine({ elevation: { m: null, resM: 56 }, gpsAltitude: { m: 12, accM: null } }), /GPS altitude <b>12 m<\/b>/);
+  const txt = (h) => h.replace(/<[^>]+>/g, '');
+  assert.match(txt(elevationLine({ elevation: { m: 779, resM: 56 } })), /Elevation 779 m.*~56 m grid/);
+  assert.match(txt(elevationLine({ elevation: { m: 779, resM: 56 }, gpsAltitude: { m: 790, accM: 8 } })), /GPS 790 m ± 8/);
+  assert.match(txt(elevationLine({ elevation: { m: null, resM: 56 }, gpsAltitude: { m: 12, accM: null } })), /GPS altitude 12 m/);
   assert.equal(elevationLine({ elevation: null }), '');
-  assert.equal(elevationLine({ elevation: { m: -382, resM: 56 } }).includes('-382 m'), true);
+  assert.match(elevationLine({ elevation: { m: -382, resM: 56 } }).replace(/<[^>]+>/g, ''), /-382 m/);
 });
 
 test('faults section: radius selector, GSI labels, active faults first, empty state', async () => {
@@ -57,8 +58,9 @@ test('faults section: radius selector, GSI labels, active faults first, empty st
     mapped: [{ fault: 1, distanceM: 240, compass: 'NE' }, { fault: 4, distanceM: 610, compass: 'S' }],
     active: [{ fault_name: 'Roman Theatre', activity: 'Active', source: 'Katz & Amit', distanceM: 800, compass: 'W' }],
   }, styles);
+  const txt = html.replace(/<[^>]+>/g, '');
   assert.match(html, /<option value="1000" selected>1 km<\/option>/);
-  assert.match(html, /Plain fault <span class="muted">· 240 m NE/);
+  assert.match(txt, /Plain fault · 240 m NE/);
   assert.match(html, /Concealed fault/);
   assert.ok(html.indexOf('Roman Theatre') < html.indexOf('Plain fault'), 'active faults listed first');
   const empty = faultsSection({ radiusM: 250, scale: '1:200,000', mapped: [], active: [] }, styles);

@@ -70,3 +70,7 @@ h3 select { font-size: .8rem; text-transform: none; padding: 1px 2px; }
 .dip-icon svg { position: absolute; left: 0; top: 0; overflow: visible; }
 .dip-label { position: absolute; left: 17px; top: -2px; font: 600 11px system-ui, sans-serif; color: #111; text-shadow: 0 0 2px #fff, 0 0 2px #fff, 0 0 3px #fff; }
 .scale-tag { font-size: 12px; font-weight: 600; color: #5b3a1e; }
+.bar-right { display: flex; gap: 6px; align-items: center; }
+.pill.lang { border: 0; color: #fff; font: inherit; font-size: .8rem; cursor: pointer; }
+html[lang="he"] .en-only, html:not([lang="he"]) .he-only { display: none; }
+html[dir="rtl"] .faults { padding-inline-start: 18px; }

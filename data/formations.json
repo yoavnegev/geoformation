@@ -42,7 +42,7 @@
  },
  "gravel": {
   "name_en": "Gravel",
-  "name_he": null,
+  "name_he": "חצץ",
   "rank": "lithology",
   "group": null,
   "age": "Quaternary",
@@ -264,7 +264,7 @@
  },
  "sinkholes": {
   "name_en": "Sinkholes",
-  "name_he": null,
+  "name_he": "בולענים",
   "rank": "unit",
   "group": null,
   "age": "Holocene (since ~1980s along the Dead Sea)",
@@ -572,7 +572,7 @@
  },
  "gadot": {
   "name_en": "Gadot Formation",
-  "name_he": null,
+  "name_he": "תצורת גדות",
   "rank": "formation",
   "group": "Hula Group",
   "age": "Early Pleistocene (~1.6–0.9 Ma)",
@@ -594,7 +594,7 @@
  },
  "hazor": {
   "name_en": "Hazor Formation",
-  "name_he": null,
+  "name_he": "תצורת חצור",
   "rank": "formation",
   "group": "Hula Group",
   "age": "Pleistocene",
@@ -708,7 +708,7 @@
  },
  "fazael": {
   "name_en": "Fazael Formation",
-  "name_he": null,
+  "name_he": "תצורת פצאל",
   "rank": "formation",
   "group": null,
   "age": "Late Pleistocene–Early Holocene",
@@ -2922,7 +2922,7 @@
  },
  "en-zetim": {
   "name_en": "En Zetim Formation",
-  "name_he": null,
+  "name_he": "תצורת עין זיתים",
   "rank": "formation",
   "group": "Judea Group",
   "age": "Upper Cretaceous (Cenomanian–Turonian?)",
@@ -3103,7 +3103,7 @@
  },
  "raqefet-basalt": {
   "name_en": "Raqefet Basalt",
-  "name_he": null,
+  "name_he": "בזלת רקפת",
   "rank": "volcanic",
   "group": "Judea Group",
   "age": "Middle Cenomanian (~96.7 Ma)",
@@ -3922,7 +3922,7 @@
  },
  "upper-jurassic": {
   "name_en": "Upper Jurassic (undifferentiated)",
-  "name_he": "יורא עליון",
+  "name_he": "יורה עליון",
   "rank": "unit",
   "group": "Arad Group",
   "age": "Late Jurassic",

@@ -1,0 +1,439 @@
+{
+ "alluvium": {
+  "name_en": "Alluvium, colluvium and soil",
+  "name_he": "אלוביום, קולוביום, קרקע",
+  "age": "Holocene (locally Late Pleistocene)",
+  "lithology": "Unconsolidated gravel, sand, silt and clay in wadi beds, valley floors and slope foot; includes colluvium and soils (locally gypsiferous in arid areas).",
+  "thickness_m": "Usually a few metres; tens of metres in large valleys and grabens",
+  "fossils": "Generally none; occasional land snails and reworked fossils from older rocks.",
+  "environment": "Fluvial, slope and soil-forming processes",
+  "notes": "Covers valley floors and wadi beds; flash floods rework it every few years in the desert. Gypsiferous soils (Al(g)) form where gypsum dust and evaporation dominate."
+ },
+ "terrace-conglomerate": {
+  "name_en": "Terrace conglomerate",
+  "name_he": "קונגלומרט טרסה",
+  "age": "Pleistocene",
+  "lithology": "Poorly to moderately cemented, rounded to subangular gravel and conglomerate with sand lenses, forming flat terraces above present stream beds; high (Q1/Qc1), intermediate (Q2) and low (Q3/Qc2) levels.",
+  "thickness_m": "A few metres to ~20 m",
+  "fossils": "Generally none; rare land snails.",
+  "environment": "Fluvial (older stream beds abandoned by incision)",
+  "notes": "Higher terraces are older and usually more cemented, with calcic soils on top. Terrace levels record successive stages of wadi down-cutting."
+ },
+ "gravel": {
+  "name_en": "Gravel",
+  "name_he": null,
+  "age": "Quaternary",
+  "lithology": "Unconsolidated or weakly cemented gravel and pebbles of local rocks.",
+  "fossils": "None",
+  "environment": "Fluvial / alluvial",
+  "notes": "Generic gravel cover mapped where no formal unit is assigned."
+ },
+ "alluvial-fan": {
+  "name_en": "Recent alluvial fan",
+  "name_he": "מניפה רצנטית",
+  "age": "Holocene",
+  "lithology": "Poorly sorted gravel, sand and boulders spread as fans at wadi mouths along escarpments.",
+  "thickness_m": "A few metres to tens of metres",
+  "fossils": "None",
+  "environment": "Alluvial fan (flash-flood deposition)",
+  "notes": "Typical along the Dead Sea and Arava fault escarpments; active surfaces are grey and unvarnished, older ones darker with desert pavement."
+ },
+ "playa": {
+  "name_en": "Playa deposits",
+  "name_he": "משקעי פלייה",
+  "age": "Late Pleistocene–Holocene",
+  "lithology": "Fine silt and clay, often laminated and mud-cracked, locally with gypsum/salt crusts, in closed desert depressions.",
+  "thickness_m": "Usually a few metres",
+  "fossils": "None (occasional ostracods)",
+  "environment": "Ephemeral desert lake / flat floodable pan",
+  "notes": "Flat, vegetation-free mud surfaces that flood briefly after rain; well known in the Arava (e.g. Yotvata, Evrona) and in Sinai-border basins."
+ },
+ "sabkha": {
+  "name_en": "Sabkha soil",
+  "name_he": "קרקע סבחה",
+  "age": "Holocene",
+  "lithology": "Saline silt and sand with salt and gypsum crusts over a shallow saline water table.",
+  "thickness_m": "Few metres",
+  "fossils": "None",
+  "environment": "Coastal or inland salt flat with evaporating groundwater",
+  "notes": "Soft, crusty white surface that is often wet below; vehicles bog down. Examples in the southern Arava (Evrona, Yotvata) and the Dead Sea margins."
+ },
+ "sand-dunes": {
+  "name_en": "Sand dunes and dune sand",
+  "name_he": "דיונות חול",
+  "age": "Holocene (locally Late Pleistocene)",
+  "lithology": "Loose, well-sorted, mostly quartz sand forming active or stabilized dunes.",
+  "thickness_m": "A few metres to ~30 m (dune height)",
+  "fossils": "None, apart from land snails and shell fragments",
+  "environment": "Aeolian",
+  "notes": "Coastal dunes derive from Nile sand carried by longshore currents; inland dunes of the western Negev (Haluza, Agur) were mobilized during the late Pleistocene."
+ },
+ "sand-sheets": {
+  "name_en": "Sand sheets",
+  "name_he": "משטחי חול",
+  "age": "Late Pleistocene–Holocene",
+  "lithology": "Thin, flat-lying aeolian sand covers without well-developed dune forms.",
+  "thickness_m": "Generally <2 m",
+  "fossils": "None",
+  "environment": "Aeolian",
+  "notes": "Often stabilized by vegetation and biological crusts."
+ },
+ "beach-rock": {
+  "name_en": "Beach rock and reefs",
+  "name_he": "סלעי חוף ושוניות",
+  "age": "Holocene",
+  "lithology": "Beach sand and gravel rapidly cemented by carbonate in the intertidal zone; abrasion platforms capped by vermetid (worm-gastropod) reefs on the Mediterranean coast and coral reefs at Elat.",
+  "thickness_m": "Up to a few metres",
+  "fossils": "Marine shells, vermetid gastropods (Dendropoma), coralline algae; corals in the Gulf of Elat.",
+  "environment": "Intertidal to shallow marine",
+  "notes": "Beach rock may contain modern debris (pottery, glass), showing how fast it cements."
+ },
+ "loess": {
+  "name_en": "Loess",
+  "name_he": "לס",
+  "age": "Late Pleistocene (mainly), locally Middle Pleistocene",
+  "lithology": "Yellow-brown calcareous silt and fine sand of wind-blown dust, often reworked by streams; with buried calcic paleosols.",
+  "thickness_m": "A few metres; up to tens of metres in the northern Negev",
+  "fossils": "Land snails; rare bones and prehistoric artifacts.",
+  "environment": "Aeolian dust trapped and reworked by water",
+  "notes": "Forms the soft rolling plains and badlands of the northern Negev (Be'er Sheva region); erodes into gullies. Dust sources are Sahara/Sinai."
+ },
+ "tufa": {
+  "name_en": "Tufa (travertine)",
+  "name_he": "טופה (טרוורטין)",
+  "age": "Quaternary",
+  "lithology": "Porous to dense calcium carbonate precipitated at springs and waterfalls, encrusting plant stems and mosses.",
+  "thickness_m": "A few metres to tens of metres",
+  "fossils": "Plant impressions (leaves, reeds, mosses), freshwater and land snails.",
+  "environment": "Spring and stream carbonate precipitation",
+  "notes": "Records wetter periods with active springs; in the coastal plain it occurs within the Kurkar Group."
+ },
+ "landslide": {
+  "name_en": "Landslide",
+  "name_he": "גלישה",
+  "age": "Quaternary (some active today)",
+  "lithology": "Displaced blocks and chaotic debris of the parent formation, moved downslope on slip surfaces.",
+  "fossils": "Those of the parent formation",
+  "environment": "Mass wasting on steep or clay-rich slopes",
+  "notes": "Typical where hard limestone or basalt overlies clay or marl (e.g. Mount Scopus Group, Kurnub, Taqiye); hummocky ground and back-tilted blocks."
+ },
+ "slope-movement": {
+  "name_en": "Slope movement material",
+  "name_he": "תנועת חומר במדרון",
+  "age": "Quaternary",
+  "lithology": "Creep, slump and debris on slopes, derived from the underlying rocks.",
+  "fossils": "Those of the parent rock",
+  "environment": "Mass wasting",
+  "notes": "Mapped where slopes show creep or slumping too diffuse to map as discrete landslides."
+ },
+ "sinkholes": {
+  "name_en": "Sinkholes",
+  "name_he": null,
+  "age": "Holocene (since ~1980s along the Dead Sea)",
+  "lithology": "Collapse pits in alluvium and lake sediments caused by dissolution of buried salt layers.",
+  "fossils": "None",
+  "environment": "Subsurface salt dissolution by fresher groundwater as the Dead Sea level drops",
+  "notes": "Thousands have formed along the western Dead Sea shore (Ein Gedi, Mineral Beach, Ze'elim fan) since the 1980s; they appear suddenly and are dangerous - stay out of fenced areas."
+ },
+ "ruin": {
+  "name_en": "Ruin (archaeological mound)",
+  "name_he": "עיי חורבות",
+  "age": "Historic",
+  "lithology": "Building stones, rubble, pottery and anthropogenic soil.",
+  "fossils": "None (archaeological finds)",
+  "environment": "Human settlement",
+  "notes": "Mapped where ruins mask the bedrock; antiquities are protected by law."
+ },
+ "mine-tailings": {
+  "name_en": "Mine tailings",
+  "name_he": "תוצרי כרייה",
+  "age": "Modern",
+  "lithology": "Waste rock, spoil heaps and processing residues from quarries and mines.",
+  "fossils": "None (reworked)",
+  "environment": "Human (mining)",
+  "notes": "E.g. phosphate spoil around Oron, Zin and Arad, and copper slag/spoil at Timna."
+ },
+ "mining-effluents": {
+  "name_en": "Mining effluents",
+  "name_he": "שפכי מכרות",
+  "age": "Modern",
+  "lithology": "Fine slurry and evaporite residues discharged from mineral processing.",
+  "fossils": "None",
+  "environment": "Human (mining/processing ponds)",
+  "notes": "Unstable, possibly chemically aggressive ground; do not walk on it."
+ },
+ "kurkar-group": {
+  "name_en": "Kurkar Group",
+  "name_he": "חבורת כורכר",
+  "age": "Pleistocene–Holocene (base possibly latest Pliocene)",
+  "lithology": "Alternating calcareous sandstone (kurkar), red loamy paleosols (hamra), marine sands, clays and conglomerates of the Mediterranean coastal plain.",
+  "fossils": "Marine shells (Glycymeris and others) in marine beds; land snails in hamra.",
+  "environment": "Coastal: aeolian dunes, beaches, shallow marine, and soils between them",
+  "notes": "Builds the coast-parallel kurkar ridges of the coastal plain and hosts the Coastal Aquifer, Israel's main sandy aquifer. Overlies the Saqiye Group."
+ },
+ "kurkar": {
+  "name_en": "Kurkar (calcareous sandstone)",
+  "name_he": "כורכר",
+  "age": "Pleistocene",
+  "group": "Kurkar Group",
+  "lithology": "Calcareous sandstone: quartz sand with shell debris cemented by calcite; cross-bedded aeolianite and marine calcarenite.",
+  "thickness_m": "Single units a few metres to tens of metres; ridges up to ~50 m high",
+  "fossils": "Usually shell fragments; marine beds contain bivalves and gastropods.",
+  "environment": "Coastal aeolian dunes and beaches",
+  "notes": "Forms the coastal cliffs and ridges (e.g. Netanya, Apollonia, Dor); traditional building stone of coastal towns. The Tel Aviv calcarenite is a local kurkar unit mapped in the Tel Aviv area."
+ },
+ "hamra": {
+  "name_en": "Hamra (red sand and loam)",
+  "name_he": "חמרה",
+  "age": "Pleistocene",
+  "group": "Kurkar Group",
+  "lithology": "Red to brown loamy sand, clay-enriched paleosol developed on dune sand and kurkar.",
+  "thickness_m": "A few metres",
+  "fossils": "Land snails; prehistoric artifacts in places.",
+  "environment": "Soil formation on stabilized dunes",
+  "notes": "The red soil of the Sharon citrus belt; forms the red bands between kurkar layers in coastal cliffs."
+ },
+ "dead-sea-group": {
+  "name_en": "Dead Sea Group",
+  "name_he": "חבורת ים המלח",
+  "age": "Pleistocene–Holocene",
+  "lithology": "Lacustrine and evaporitic sediments of the Dead Sea basin: laminated aragonite and detritus, gypsum, halite, marl, with marginal gravels.",
+  "fossils": "Largely unfossiliferous; ostracods and rare fish; mollusks in marginal facies.",
+  "environment": "Saline terminal lakes of the Dead Sea rift (Amora, Samra, Lisan, Dead Sea)",
+  "notes": "Includes the Amora, Samra, Lisan and Ze'elim formations, recording the lakes that filled the rift during glacial-interglacial cycles."
+ },
+ "lisan": {
+  "name_en": "Lisan Formation",
+  "name_he": "תצורת הלשון",
+  "age": "Late Pleistocene (~70–14 ka)",
+  "group": "Dead Sea Group",
+  "lithology": "White-and-dark laminated aragonite and silty detritus ('aad'), gypsum and marl; grades to sand and gravel at the basin margins (Iddan facies in the Arava).",
+  "thickness_m": "~30–40 m in exposed sections along the western Dead Sea (Masada, Perazim)",
+  "fossils": "Almost none; ostracods, diatoms; Melanopsis snails in marginal and freshwater facies.",
+  "environment": "Lake Lisan, a hypersaline last-glacial lake reaching ~-160 m and stretching from the Sea of Galilee to Hazeva",
+  "type_locality": "Lisan Peninsula, Dead Sea (Jordan)",
+  "notes": "Its soft, finely banded white cliffs and badlands frame the Dead Sea shore (Masada, Perazim valley, Sedom). Seismites in the laminae record ancient earthquakes. The Iddan facies (Qli(i)) is its marginal clastic equivalent in the northern Arava."
+ },
+ "zeelim": {
+  "name_en": "Ze'elim Formation",
+  "name_he": "תצורת צאלים",
+  "age": "Holocene",
+  "group": "Dead Sea Group",
+  "lithology": "Laminated aragonite, silt and clay, gypsum and salt, interfingering with alluvial-fan gravels along the Dead Sea shore.",
+  "fossils": "None field-visible; organic debris used for radiocarbon dating.",
+  "environment": "Holocene Dead Sea and its fan deltas",
+  "type_locality": "Nahal Ze'elim fan, western Dead Sea",
+  "notes": "Exposed in gullies cut by the falling Dead Sea level; records Holocene lake-level changes. Sinkholes form in it along the shore."
+ },
+ "amora": {
+  "name_en": "Amora Formation",
+  "name_he": "תצורת עמורה",
+  "age": "Early(?)–Late Pleistocene (exposed part ~740–70 ka)",
+  "group": "Dead Sea Group",
+  "lithology": "Laminated aragonite and silty detritus, gypsum and other Ca-sulfates, thick halite (Amora salt) and clastic units; Lower and Upper members.",
+  "fossils": "Largely unfossiliferous.",
+  "environment": "Lake Amora, a saline lake in the Dead Sea basin across several glacial-interglacial cycles",
+  "type_locality": "Amiaz plain / Mount Sedom area, southwest Dead Sea",
+  "notes": "Steeply tilted and folded against the Mount Sedom salt diapir, so its laminated beds stand on end in the Amiaz plain. Overlain by the Samra and Lisan formations."
+ },
+ "ubeidiya": {
+  "name_en": "Ubeidiya Formation",
+  "name_he": "תצורת עובידיה",
+  "age": "Early Pleistocene (~1.6–1.2 Ma)",
+  "lithology": "Folded alternations of lacustrine clay, marl and limestone and fluvial conglomerate and sand, in two lake-river cycles.",
+  "thickness_m": "~150 m (tilted section at the type site)",
+  "fossils": "Rich vertebrate fauna (hippopotamus, horse, deer, elephant, carnivores) and freshwater mollusks (Melanopsis, Theodoxus, Viviparus).",
+  "environment": "Lake shore and rivers in the central Jordan Valley",
+  "type_locality": "Tel Ubeidiya, ~3 km south of the Sea of Galilee",
+  "notes": "Hosts one of the oldest Acheulean sites outside Africa, with early hominin stone tools."
+ },
+ "gesher-bnot-yaaqov": {
+  "name_en": "Gesher Bnot Ya'aqov Formation",
+  "name_he": "תצורת גשר בנות יעקב",
+  "age": "Middle Pleistocene (~0.78 Ma)",
+  "group": "Hula Group",
+  "lithology": "Lacustrine and lake-margin sediments: coquina, marl, silt, clay and sand with organic layers, interfingering with basalt-derived gravels.",
+  "fossils": "Freshwater mollusks (Viviparus, Melanopsis), fish, Elephas antiquus and other mammals; exceptionally preserved wood, seeds and fruits.",
+  "environment": "Paleo-Lake Hula shore",
+  "type_locality": "Jordan River at Gesher Bnot Ya'aqov, south of the Hula Valley",
+  "notes": "Acheulean site with some of the oldest evidence of controlled fire; the Matuyama-Brunhes boundary lies in the section."
+ },
+ "hula-group": {
+  "name_en": "Hula Group",
+  "name_he": "חבורת חולה",
+  "age": "Pleistocene–Holocene",
+  "lithology": "Lacustrine marl, chalk and clay, peat and fluvial gravels filling the Hula basin, with basalt interbeds.",
+  "fossils": "Freshwater mollusks, ostracods, fish, plant remains and pollen.",
+  "environment": "Lakes and swamps of the Hula pull-apart basin",
+  "notes": "Includes units such as Gadot, Gesher Bnot Ya'aqov and Ashmura formations and the Holocene peat."
+ },
+ "malaha": {
+  "name_en": "Malaha Formation (peat)",
+  "name_he": "תצורת מלכה",
+  "age": "Holocene (to Late Pleistocene)",
+  "group": "Hula Group",
+  "lithology": "Peat and black organic clay of the former Hula lake and swamp.",
+  "fossils": "Plant remains (papyrus, reeds), freshwater snails, pollen.",
+  "environment": "Swamp and lake (Lake Hula / Hula marshes)",
+  "notes": "The drained Hula peatland; dried peat subsides and can burn underground."
+ },
+ "gadot": {
+  "name_en": "Gadot Formation",
+  "name_he": null,
+  "age": "Early Pleistocene (~1.6–0.9 Ma)",
+  "group": "Hula Group",
+  "lithology": "Lacustrine limestone and chalk.",
+  "fossils": "Freshwater mollusks",
+  "environment": "Lake extending south of the present Hula Valley",
+  "notes": "Lies between the Ruman Basalt (below) and Yarda Basalt (above) in the southern Hula Valley, which bracket its age."
+ },
+ "hazor": {
+  "name_en": "Hazor Formation",
+  "name_he": null,
+  "age": "Pleistocene",
+  "group": "Hula Group",
+  "lithology": "Fluvial-lacustrine sediments on the western margin of the Hula Valley.",
+  "notes": "Mapped together with the Gadot Formation on 1:50,000 sheets."
+ },
+ "ashmura": {
+  "name_en": "Ashmura Formation",
+  "name_he": "תצורת אשמורה",
+  "age": "Late Pleistocene",
+  "group": "Hula Group",
+  "lithology": "Fluvial and lacustrine silt, sand and gravel of the southern Hula Valley.",
+  "fossils": "Freshwater mollusks; Middle Paleolithic artifacts.",
+  "environment": "River and lake margin",
+  "notes": "Hosts the Nahal Mahanayeem Outlet Middle Paleolithic site (OSL ~65–55 ka)."
+ },
+ "en-awwazim": {
+  "name_en": "En Awwazim Conglomerate",
+  "name_he": "קונגלומרט עין- אוזים",
+  "age": "Pleistocene",
+  "lithology": "Conglomerate.",
+  "environment": "Fluvial / alluvial fan"
+ },
+ "sion": {
+  "name_en": "Si'on Conglomerate",
+  "name_he": "קונגלומרט שיאון",
+  "age": "Pleistocene",
+  "lithology": "Conglomerate.",
+  "environment": "Fluvial / alluvial fan"
+ },
+ "naharayim": {
+  "name_en": "Naharayim Formation",
+  "name_he": "תצורת נהריים",
+  "age": "Middle Pleistocene",
+  "lithology": "Cyclic fluvial gravels and lacustrine marl/clay of the central Jordan Valley.",
+  "fossils": "Freshwater mollusks",
+  "environment": "River and lake in the Jordan rift",
+  "type_locality": "Naharayim, Jordan-Yarmouk confluence"
+ },
+ "wadi-malih": {
+  "name_en": "Wadi Malih Conglomerate",
+  "name_he": "קונגלומרט וואדי מליח",
+  "age": "Pleistocene",
+  "lithology": "Conglomerate.",
+  "environment": "Fluvial / alluvial fan",
+  "type_locality": "Wadi el-Malih, northern Jordan Valley"
+ },
+ "fazael": {
+  "name_en": "Fazael Formation",
+  "name_he": null,
+  "age": "Late Pleistocene–Early Holocene",
+  "lithology": "Coarse clastics (gravel) and fine clastics (silt, clay) eroded from the Samaria hills into the lower Jordan Valley.",
+  "environment": "Alluvial fans and floodplains on the retreating Lake Lisan shore",
+  "type_locality": "Wadi Fazael, lower Jordan Valley",
+  "notes": "Mapped as coarse (Qfz(c)) and fine (Qfz(f)) facies. Natufian and early Neolithic sites lie on it."
+ },
+ "daliyya": {
+  "name_en": "Daliyya Formation",
+  "name_he": null,
+  "age": "Quaternary",
+  "lithology": "Unknown in detail."
+ },
+ "zehiha": {
+  "name_en": "Zehiha Formation",
+  "name_he": "תצורת צחיחה",
+  "age": "Early Pleistocene",
+  "lithology": "Alluvial conglomerate and sand of the southern Arava.",
+  "environment": "Alluvial fans and streams",
+  "notes": "Overlies the Pliocene Arava Formation; deposition broadly coeval with the faulting that ended Arava Formation deposition."
+ },
+ "seif": {
+  "name_en": "Seif Formation",
+  "name_he": "תצורת סייף",
+  "age": "Quaternary",
+  "lithology": "Unknown in detail; Quaternary clastic unit mapped on GSI 1:50,000 sheets."
+ },
+ "yeelim": {
+  "name_en": "Ye'elim Formation",
+  "name_he": "תצורת יעלים",
+  "age": "Quaternary",
+  "lithology": "Unknown in detail; Quaternary clastic unit mapped on GSI 1:50,000 sheets."
+ },
+ "garof": {
+  "name_en": "Garof Formation",
+  "name_he": "תצורת גרוף",
+  "age": "Quaternary",
+  "lithology": "Unknown in detail; Quaternary clastic unit mapped on GSI 1:50,000 sheets."
+ },
+ "sede-zin": {
+  "name_en": "Sede Zin Formation",
+  "name_he": "תצורת שדה צין",
+  "age": "Quaternary",
+  "lithology": "Unknown in detail; Quaternary clastic unit mapped on GSI 1:50,000 sheets."
+ },
+ "ramat-gerofit": {
+  "name_en": "Ramat Gerofit Conglomerate",
+  "name_he": "קונגלומרט רמת גרופית",
+  "age": "Quaternary",
+  "lithology": "Conglomerate.",
+  "environment": "Fluvial / alluvial",
+  "type_locality": "southern Arava margin"
+ },
+ "biqat-uvda": {
+  "name_en": "Biq'at Uvda Conglomerate",
+  "name_he": "קונגלומרט בקעת עובדה",
+  "age": "Quaternary",
+  "lithology": "Conglomerate.",
+  "environment": "Fluvial / alluvial",
+  "type_locality": "Uvda Valley, southern Negev"
+ },
+ "nahshon": {
+  "name_en": "Nahshon Conglomerate",
+  "name_he": "קונגלומרט נחשון",
+  "age": "Quaternary",
+  "lithology": "Conglomerate.",
+  "environment": "Fluvial / alluvial"
+ },
+ "bethlehem": {
+  "name_en": "Bethlehem Conglomerate",
+  "name_he": "קונגלומרט בית לחם",
+  "age": "Quaternary",
+  "lithology": "Conglomerate.",
+  "environment": "Fluvial / alluvial"
+ },
+ "eden": {
+  "name_en": "Eden Conglomerate",
+  "name_he": "קונגלומרט עדן",
+  "age": "Quaternary",
+  "lithology": "Conglomerate.",
+  "environment": "Fluvial / alluvial"
+ },
+ "ruhama": {
+  "name_en": "Ruhama Loess",
+  "name_he": "לס וחול רוחמה",
+  "age": "Pleistocene",
+  "lithology": "Loess and sand.",
+  "fossils": "Land snails; prehistoric artifacts nearby (Bizat Ruhama).",
+  "environment": "Aeolian dust and sand",
+  "type_locality": "Ruhama badlands, northern Negev",
+  "notes": "Erodes into the Ruhama badlands."
+ },
+ "nevatim": {
+  "name_en": "Nevatim Formation",
+  "name_he": "תצורת נבטים",
+  "age": "Quaternary",
+  "lithology": "Mapped red unit (Qn(r)); details uncertain."
+ }
+}
