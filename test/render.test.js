@@ -48,3 +48,34 @@ test('elevation line: terrain model, with GPS altitude, GPS only, none', async (
   assert.equal(elevationLine({ elevation: null }), '');
   assert.equal(elevationLine({ elevation: { m: -382, resM: 56 } }).includes('-382 m'), true);
 });
+
+test('faults section: radius selector, GSI labels, active faults first, empty state', async () => {
+  const { faultsSection } = await import('../src/render.js');
+  const styles = { faults50k: { values: { 1: { label: 'Plain fault' }, 4: { label: 'Conceale fault' } } } };
+  const html = faultsSection({
+    radiusM: 1000, scale: '1:50,000',
+    mapped: [{ fault: 1, distanceM: 240, compass: 'NE' }, { fault: 4, distanceM: 610, compass: 'S' }],
+    active: [{ fault_name: 'Roman Theatre', activity: 'Active', source: 'Katz & Amit', distanceM: 800, compass: 'W' }],
+  }, styles);
+  assert.match(html, /<option value="1000" selected>1 km<\/option>/);
+  assert.match(html, /Plain fault <span class="muted">· 240 m NE/);
+  assert.match(html, /Concealed fault/);
+  assert.ok(html.indexOf('Roman Theatre') < html.indexOf('Plain fault'), 'active faults listed first');
+  const empty = faultsSection({ radiusM: 250, scale: '1:200,000', mapped: [], active: [] }, styles);
+  assert.match(empty, /No mapped faults within 250 m/);
+  assert.equal(faultsSection(undefined, styles), '');
+});
+
+test('faults section says "you are on it" within 20 m', async () => {
+  const { faultsSection } = await import('../src/render.js');
+  const html = faultsSection({ radiusM: 250, scale: '1:50,000', mapped: [{ fault: 1, distanceM: 4, compass: 'N' }], active: [] }, { faults50k: { values: { 1: { label: 'Plain fault' } } } });
+  assert.match(html, /you are on it/);
+  assert.ok(!html.includes('4 m N'));
+});
+
+test('no 1:50k sheet citation when the unit comes from the 1:200k map', () => {
+  const sheet = { mapcode: '21-III', mapname_en: 'Har Loz', referencee: 'Avni 2001', legend: 'https://x/l.tif', mapdown: 'https://x/m.zip' };
+  const html = renderResult({ ...base, scale: '1:200,000', unit50k: null, unit200k: { symbol: 'eav', code: 1106, name_eng: 'Avedat Group' }, sheet }, { styles: {}, online: true });
+  assert.ok(!html.includes('Avni 2001'));
+  assert.ok(!html.includes('Download sheet'));
+});

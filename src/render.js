@@ -44,6 +44,27 @@ function guideSection(formations) {
   return `<h3>Formation guide ${badge}</h3>${formations.map((f) => guideEntry(f, formations.length > 1)).join('')}`;
 }
 
+export const FAULT_RADII_M = [250, 500, 1000, 2000, 5000];
+const km = (m) => (m >= 1000 ? `${m / 1000} km` : `${m} m`);
+// Direction is meaningless when you're standing on the fault.
+const where = (h) => (h.distanceM < 20 ? 'you are on it' : `${km(h.distanceM)} ${h.compass}`);
+// GSI legend typo fix for display.
+const faultLabel = (s) => (s === 'Conceale fault' ? 'Concealed fault' : s);
+
+export function faultsSection(f, styles) {
+  if (!f) return '';
+  const options = FAULT_RADII_M.map((m) => `<option value="${m}"${m === f.radiusM ? ' selected' : ''}>${km(m)}</option>`).join('');
+  const mapped = f.mapped.map((h) => {
+    const type = h.fault !== undefined ? styles?.faults50k?.values?.[h.fault]?.label ?? 'Fault (unclassified)' : h.name_eng ?? 'Fault';
+    return `<li>${esc(faultLabel(type))} <span class="muted">· ${where(h)}</span></li>`;
+  });
+  const active = f.active.map((h) => `<li class="active-fault">⚠ ${esc(h.activity === 'Active' ? 'Active fault' : 'Potentially active fault')}${h.fault_name ? `: <b>${esc(h.fault_name)}</b>` : ''} <span class="muted">· ${where(h)}</span>${h.source ? `<div class="cite">${esc(h.source)}</div>` : ''}</li>`);
+  const none = !mapped.length && !active.length ? `<p class="muted">No mapped faults within ${km(f.radiusM)}.</p>` : '';
+  return `
+    <h3>Faults within <select data-fault-radius aria-label="Fault search radius">${options}</select> <span class="badge ok">${esc(f.scale)}</span></h3>
+    ${none}${active.length ? `<ul class="faults">${active.join('')}</ul>` : ''}${mapped.length ? `<ul class="faults">${mapped.join('')}</ul>` : ''}`;
+}
+
 export function elevationLine(r) {
   const e = r.elevation?.m;
   const g = r.gpsAltitude;
@@ -74,7 +95,8 @@ export function renderResult(r, { styles, online = true, accuracyM = null } = {}
   const litho = cleanLabel(styleOf(styles, 'litho', r.litho)?.label);
   // Hydro labels are "P Permeable" (code, space, label) — no comma.
   const hydro = styleOf(styles, 'hydro', r.hydro)?.label?.trim().replace(/^\S+\s+/, '') ?? null;
-  const s = r.sheet;
+  // Cite a 1:50k sheet only when the answer came from it; in 1:50k gaps the data is the 1:200k map.
+  const s = r.unit50k ? r.sheet : null;
 
   const nearby = r.nearby.length
     ? `<h3>Also within GPS error</h3><ul class="nearby">${r.nearby
@@ -106,6 +128,7 @@ export function renderResult(r, { styles, online = true, accuracyM = null } = {}
     ${s ? `<p class="cite">${esc(s.referencee)}</p><p class="cite he" lang="he">${esc(s.referenceh)}</p>` : ''}
     ${links}
     ${nearby}
+    ${faultsSection(r.faults, styles)}
     ${guideSection(r.formations)}
     <p class="coords">${esc(coords)} · lookup ${r.ms} ms</p>`;
 }

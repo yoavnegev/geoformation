@@ -26,7 +26,28 @@ test('round-trips polygons, holes and multipolygons at 1e-5 precision', () => {
   assert.deepEqual(back.features[0].geometry.coordinates[0][0], [35.21374, 31.76831]);
 });
 
-test('rejects unknown format', () => {
-  assert.throws(() => decode({ type: 'CompactFC', v: 2, scale: 1e5, features: [] }));
+test('round-trips lines and points', () => {
+  const lines = { type: 'FeatureCollection', features: [
+    { type: 'Feature', properties: { fault: 1 }, geometry: { type: 'LineString', coordinates: [[35, 31], [35.00123, 31.00456]] } },
+    { type: 'Feature', properties: { fault: 2 }, geometry: { type: 'MultiLineString', coordinates: [[[34, 30], [34.1, 30.1]], [[34.2, 30.2], [34.3, 30.3]]] } },
+  ] };
+  const back = decode(JSON.parse(JSON.stringify(encode(lines))));
+  assert.equal(back.features[0].geometry.type, 'LineString');
+  assert.deepEqual(back.features[0].geometry.coordinates, [[35, 31], [35.00123, 31.00456]]);
+  assert.equal(back.features[1].geometry.type, 'MultiLineString');
+  assert.deepEqual(back.features[1].properties, { fault: 2 });
+  const pts = { type: 'FeatureCollection', features: [{ type: 'Feature', properties: { dip: 27 }, geometry: { type: 'Point', coordinates: [35.21374, 31.76831] } }] };
+  assert.deepEqual(decode(encode(pts)).features[0].geometry, { type: 'Point', coordinates: [35.21374, 31.76831] });
+});
+
+test('reads v1 (polygon-only) files from before v2', () => {
+  const v2 = encode(fc);
+  const v1 = { type: 'CompactFC', v: 1, scale: 1e5, features: v2.features };
+  assert.equal(decode(v1).features[0].geometry.type, 'Polygon');
+});
+
+test('rejects mixed geometry families and unknown format', () => {
+  assert.throws(() => encode({ features: [fc.features[0], { properties: {}, geometry: { type: 'Point', coordinates: [0, 0] } }] }));
+  assert.throws(() => decode({ type: 'CompactFC', v: 3, scale: 1e5, features: [] }));
   assert.throws(() => decode({ type: 'FeatureCollection', features: [] }));
 });

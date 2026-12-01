@@ -1,16 +1,16 @@
 /* global L */
-import { buildIndex, identify } from './lookup.js';
+import { buildIndex, identify, faultsNear } from './lookup.js';
 import { decode } from './compact.js';
 import { parseCoords, inIsraelBBox } from './geo.js';
 import { renderResult, esc } from './render.js';
 import { decodeDem, elevationAt, demResolutionM } from './dem.js';
 
 const GSI = 'https://egozi.gsi.gov.il/arcgis/rest/services/Hosted';
-const LAYER_FILES = ['geo50k', 'geo200k', 'sheets', 'groups', 'litho', 'hydro'];
+const LAYER_FILES = ['geo50k', 'geo200k', 'sheets', 'groups', 'litho', 'hydro', 'faults50k', 'faults200k', 'activeFaults', 'dips'];
 const MOVE_THRESHOLD_M = 15; // re-identify while tracking only after real movement
 const MIN_ZOOM_50K = 10; // below this the 1:200k layer is shown alone
 const PREFS_KEY = 'geoformation.prefs';
-const prefs = { base: 'Street map', geoOpacity: 0.8, ...JSON.parse(localStorage.getItem(PREFS_KEY) || '{}') };
+const prefs = { base: 'Street map', geoOpacity: 0.8, faultRadiusM: 1000, ...JSON.parse(localStorage.getItem(PREFS_KEY) || '{}') };
 const savePrefs = () => localStorage.setItem(PREFS_KEY, JSON.stringify(prefs));
 
 const $ = (id) => document.getElementById(id);
@@ -58,9 +58,51 @@ function fillFor(layerId, code) {
   return state.styles[layerId]?.values?.[code]?.color ?? '#ccc';
 }
 
+// Canvas renderer that erases its drawing wherever `mask()` paints. Used so the 1:200k geology only
+// shows where the 1:50k map has no polygon (issue #2). Relies on Leaflet 1.9.4 internals (_draw, _parts),
+// which is fine because Leaflet is vendored at that version.
+const MaskedCanvas = L.Canvas.extend({
+  _draw() {
+    L.Canvas.prototype._draw.call(this);
+    if (!this.options.mask) return;
+    const ctx = this._ctx;
+    ctx.save();
+    ctx.globalCompositeOperation = 'destination-out';
+    ctx.fillStyle = '#000';
+    this.options.mask(ctx);
+    ctx.restore();
+  },
+});
+
+// GSI fault classes: dashed where GSI dashes them (concealed, inferred, single side).
+const FAULT_DASHED = new Set(['esriSLSDash']);
+const DIP_MIN_ZOOM = 12;
+
+function dipIcon({ diptype, azimuth, dip }) {
+  // GSI symbols drawn north-up then rotated by azimuth (dip direction), as GSI's renderer does.
+  const t = Number(diptype);
+  const rot = (((Number(azimuth) || 0) % 360) + 360) % 360; // GSI has values like 500.5 and -70
+  let glyph;
+  if (t === 5 || t === 2) glyph = '<path d="M-6 0H6M0 -6V6"/>'; // horizontal bed
+  else if (t === 4) glyph = '<path d="M0 -9V9M-3 0H3"/>'; // vertical bed
+  else if (t === 1 || t === 3) glyph = '<path d="M-8 0H8M0 0V-7"/><path d="M-2.5 -4.5a2.5 2.5 0 0 1 5 0" fill="none"/>'; // overturned
+  else glyph = '<path d="M-8 0H8M0 0V-6"/>'; // inclined bed
+  const label = t === 5 || t === 2 || t === 4 || !(dip > 0) ? '' : `<span class="dip-label">${dip}</span>`;
+  return L.divIcon({
+    className: 'dip-icon',
+    iconSize: [24, 24],
+    iconAnchor: [12, 12],
+    html: `<svg viewBox="-12 -12 24 24" width="24" height="24" style="transform:rotate(${rot}deg)"><g stroke="#111" stroke-width="1.8" stroke-linecap="square">${glyph}</g></svg>${label}`,
+  });
+}
+
 function initMap(raw) {
   const map = L.map('map', { preferCanvas: true, zoomControl: true }).setView([31.4, 35.0], 8);
-  const renderer = L.canvas({ padding: 0.3 });
+  // Panes, bottom to top: 1:200k geology (masked) < 1:50k geology < 1:50k faults < active faults < dips.
+  [['geo200k', 380], ['geo50k', 390], ['faults', 410], ['activeFaults', 420], ['dips', 610]].forEach(([n, z]) => {
+    map.createPane(n).style.zIndex = z;
+  });
+  map.getPane('dips').style.pointerEvents = 'none';
 
   // Base maps need a connection; tiles already viewed are cached by sw.js for offline use.
   const bases = {
@@ -82,24 +124,42 @@ function initMap(raw) {
     console.info('[geoformation] base map', e.name);
   });
 
+  // ---- geology: one scale at a time (issue #2) ----
+  const built = new Map(); // 1:50k index entry -> Leaflet layer (only polygons in view)
+  const r50 = L.canvas({ padding: 0.3, pane: 'geo50k' });
+  const r200 = new MaskedCanvas({
+    padding: 0.3,
+    pane: 'geo200k',
+    mask: (ctx) => {
+      // Erase 1:200k wherever a 1:50k polygon is drawn; holes stay, so 1:200k shows through real gaps.
+      for (const group of built.values()) {
+        group.eachLayer((poly) => {
+          if (!poly._parts?.length) return;
+          ctx.beginPath();
+          for (const ring of poly._parts) ring.forEach((p, i) => (i ? ctx.lineTo(p.x, p.y) : ctx.moveTo(p.x, p.y)));
+          ctx.fill('evenodd');
+        });
+      }
+    },
+  });
   const geo200k = L.geoJSON(raw.geo200k, {
-    renderer, interactive: false,
+    renderer: r200, interactive: false,
     style: (f) => ({ fillColor: fillFor('geo200k', f.properties.code), fillOpacity: prefs.geoOpacity, color: '#666', weight: 0.3 }),
-  }).addTo(map);
-  // 1:50k has ~2.5M vertices: only build Leaflet layers for polygons in view, from zoom 10 up.
-  const geo50k = L.layerGroup().addTo(map);
-  const built = new Map(); // index entry -> Leaflet layer
+  });
+  const faults200k = L.geoJSON(raw.faults200k, {
+    renderer: r200, interactive: false, style: { color: '#111', weight: 1, opacity: 0.9 },
+  });
+  const geo50k = L.layerGroup();
   const style50k = (f) => ({ fillColor: fillFor('geo50k', f.properties.code_geo50), fillOpacity: prefs.geoOpacity, color: '#444', weight: 0.4 });
   const sync50k = () => {
-    if (!map.hasLayer(geo50k)) return;
     const visible = new Set();
-    if (map.getZoom() >= MIN_ZOOM_50K) {
+    if (map.hasLayer(geo50k) && map.getZoom() >= MIN_ZOOM_50K) {
       const b = map.getBounds().pad(0.25);
       for (const entry of state.layers.geo50k) {
         const [minX, minY, maxX, maxY] = entry.bbox;
         if (maxX < b.getWest() || minX > b.getEast() || maxY < b.getSouth() || minY > b.getNorth()) continue;
         visible.add(entry);
-        if (!built.has(entry)) built.set(entry, L.geoJSON(entry.feature, { renderer, interactive: false, style: style50k }));
+        if (!built.has(entry)) built.set(entry, L.geoJSON(entry.feature, { renderer: r50, interactive: false, style: style50k }));
         geo50k.addLayer(built.get(entry));
       }
     }
@@ -108,24 +168,88 @@ function initMap(raw) {
       geo50k.removeLayer(layer);
       built.delete(entry); // free memory; rebuilt cheaply if panned back
     }
+    // The mask depends on which 1:50k polygons exist; repaint 1:200k after they are projected.
+    if (r200._map) L.Util.requestAnimFrame(() => r200._redraw());
+    scaleLabel?.update();
   };
-  map.on('moveend', sync50k);
-  map.on('overlayadd', sync50k);
+  const geology = L.layerGroup([geo200k, geo50k]);
+
+  // ---- faults (issue #3) ----
+  const faults50k = L.geoJSON(raw.faults50k, {
+    pane: 'faults', interactive: false,
+    style: (f) => {
+      const st = state.styles.faults50k?.values?.[f.properties.fault];
+      const major = Number(f.properties.fault) === 10;
+      return { color: '#111', weight: major ? 2.2 : 1.3, opacity: 0.9, dashArray: FAULT_DASHED.has(st?.style) ? '5 4' : null };
+    },
+  });
+  const faults = L.layerGroup([faults200k]); // 1:50k faults join from zoom MIN_ZOOM_50K, like the geology
+  const syncFaults = () => {
+    const want = map.hasLayer(faults) && map.getZoom() >= MIN_ZOOM_50K;
+    if (want && !faults.hasLayer(faults50k)) faults.addLayer(faults50k);
+    if (!want && faults.hasLayer(faults50k)) faults.removeLayer(faults50k);
+  };
+  const activeFaults = L.geoJSON(raw.activeFaults, {
+    pane: 'activeFaults', interactive: false,
+    style: (f) => ({ color: '#d62828', weight: 3, opacity: 0.95, dashArray: f.properties.activity === 'Active' ? null : '7 5' }),
+  });
+
+  // ---- dip & strike (issue #4): only in view, from zoom DIP_MIN_ZOOM ----
+  const dips = L.layerGroup();
+  const dipMarkers = new Map();
+  const syncDips = () => {
+    const show = map.hasLayer(dips) && map.getZoom() >= DIP_MIN_ZOOM;
+    const b = map.getBounds().pad(0.2);
+    const keep = new Set();
+    if (show) {
+      for (const f of raw.dips.features) {
+        const [lon, lat] = f.geometry.coordinates;
+        if (!b.contains([lat, lon])) continue;
+        keep.add(f);
+        if (!dipMarkers.has(f)) {
+          const m = L.marker([lat, lon], { icon: dipIcon(f.properties), pane: 'dips', interactive: false, keyboard: false });
+          dipMarkers.set(f, m);
+          dips.addLayer(m);
+        }
+      }
+    }
+    for (const [f, m] of dipMarkers) {
+      if (keep.has(f)) continue;
+      dips.removeLayer(m);
+      dipMarkers.delete(f);
+    }
+  };
+
   const sheets = L.geoJSON(raw.sheets, {
     interactive: false, style: { fill: false, color: '#5b3a1e', weight: 1.5, dashArray: '4 4' },
   });
 
-  L.control.layers(
-    bases,
-    { 'Geology 1:50,000': geo50k, 'Geology 1:200,000': geo200k, 'Sheet outlines': sheets },
-    { collapsed: true },
-  ).addTo(map);
+  const overlays = {
+    Geology: geology,
+    Faults: faults,
+    'Active faults (GSI 2025)': activeFaults,
+    'Dip & strike (zoom in)': dips,
+    'Sheet outlines': sheets,
+  };
+  const defaults = { Geology: true, Faults: true, 'Active faults (GSI 2025)': true, 'Dip & strike (zoom in)': true, 'Sheet outlines': false };
+  prefs.overlays = { ...defaults, ...prefs.overlays };
+  for (const [name, layer] of Object.entries(overlays)) if (prefs.overlays[name]) layer.addTo(map);
+  const onOverlay = (on) => (e) => {
+    prefs.overlays[e.name] = on;
+    savePrefs();
+    console.info('[geoformation] overlay', e.name, on);
+    syncAll();
+  };
+  map.on('overlayadd', onOverlay(true));
+  map.on('overlayremove', onOverlay(false));
+  L.control.layers(bases, overlays, { collapsed: true }).addTo(map);
 
-  // Geology transparency, so the satellite / topo base shows through.
+  // Geology transparency + which scale is showing.
+  let scaleLabel;
   const opacity = L.control({ position: 'bottomleft' });
   opacity.onAdd = () => {
     const div = L.DomUtil.create('div', 'leaflet-bar opacity-ctl');
-    div.innerHTML = `<label title="Geology transparency">🪨 <input type="range" min="0" max="1" step="0.05" value="${prefs.geoOpacity}" aria-label="Geology opacity"></label>`;
+    div.innerHTML = `<label title="Geology transparency">🪨 <span class="scale-tag"></span> <input type="range" min="0" max="1" step="0.05" value="${prefs.geoOpacity}" aria-label="Geology opacity"></label>`;
     L.DomEvent.disableClickPropagation(div);
     L.DomEvent.disableScrollPropagation(div);
     div.querySelector('input').addEventListener('input', (e) => {
@@ -134,12 +258,22 @@ function initMap(raw) {
       for (const layer of built.values()) layer.setStyle({ fillOpacity: prefs.geoOpacity });
     });
     div.querySelector('input').addEventListener('change', savePrefs);
+    scaleLabel = { update: () => (div.querySelector('.scale-tag').textContent = map.getZoom() >= MIN_ZOOM_50K ? '1:50k' : '1:200k') };
     return div;
   };
   opacity.addTo(map);
+  scaleLabel.update();
   L.control.scale({ imperial: false }).addTo(map);
   // The result card changes height and shrinks the map; Leaflet must re-measure or the view drifts off-centre.
   new ResizeObserver(() => map.invalidateSize()).observe(document.getElementById('map'));
+
+  const syncAll = () => {
+    sync50k();
+    syncFaults();
+    syncDips();
+  };
+  map.on('moveend', syncAll);
+  syncAll();
 
   map.on('click', (e) => {
     stopFollow();
@@ -166,16 +300,27 @@ function identifyAt(lat, lon, { accuracyM = 0, source = 'manual', pan = false } 
   }
   if (source !== 'gps') setPickMarker(lat, lon);
   if (pan) state.map.setView([lat, lon], Math.max(state.map.getZoom(), 13));
+  state.lastQuery = { lat, lon, accuracyM, source };
 
   const r = identify(state.layers, state.guide, lat, lon, { accuracyM });
+  r.faults = faultsNear(state.layers, lat, lon, prefs.faultRadiusM, { has50k: !!r.unit50k });
   r.elevation = state.dem ? { m: elevationAt(state.dem, lat, lon), resM: Math.round(demResolutionM(state.dem, lat)) } : null;
   r.gpsAltitude = source === 'gps' ? state.gpsAltitude : null;
   const unit = r.unit50k ?? r.unit200k;
-  console.info('[geoformation] identify', { source, lat, lon, accuracyM, scale: r.scale, symbol: unit?.symbol, formations: r.formationKeys, elevation: r.elevation?.m, nearby: r.nearby.length, ms: r.ms });
+  console.info('[geoformation] identify', { source, lat, lon, accuracyM, scale: r.scale, symbol: unit?.symbol, formations: r.formationKeys, elevation: r.elevation?.m, nearby: r.nearby.length, faults: r.faults.mapped.length, activeFaults: r.faults.active.length, faultRadiusM: prefs.faultRadiusM, ms: r.ms });
   if (r.scale === '1:200,000') console.warn('[geoformation] no 1:50k coverage, used 1:200k', { lat, lon });
   if (unit && (!r.formations.length || r.missingKeys.length)) console.warn('[geoformation] missing guide entry', { symbol: unit.symbol, name: unit.name_eng, missing: r.missingKeys });
   resultEl.innerHTML = renderResult(r, { styles: state.styles, online: navigator.onLine, accuracyM: source === 'gps' ? accuracyM : null });
 }
+
+// Fault search radius selector lives inside the result card (re-rendered each lookup).
+resultEl.addEventListener('change', (e) => {
+  if (!e.target.matches('select[data-fault-radius]')) return;
+  prefs.faultRadiusM = Number(e.target.value);
+  savePrefs();
+  const q = state.lastQuery;
+  if (q) identifyAt(q.lat, q.lon, { accuracyM: q.accuracyM, source: q.source });
+});
 
 // ---- GPS ----
 let locMarker = null;

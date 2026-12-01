@@ -8,13 +8,13 @@ import { gzipSync } from 'node:zlib';
 import { encode } from '../src/compact.js';
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
-const TOLERANCE_M = { geo50k: 5, sheets: 10, geo200k: 10, groups: 25, litho: 25, hydro: 25 };
+const TOLERANCE_M = { geo50k: 5, sheets: 10, geo200k: 10, groups: 25, litho: 25, hydro: 25, faults50k: 5, faults200k: 10, activeFaults: 5, dips: 0 };
 const DECIMALS = 5; // ~1.1 m
 
 const M_LAT = 111_320;
 
-function simplifyRing(ring, tolM) {
-  if (ring.length <= 4) return ring;
+function simplifyRing(ring, tolM, minPts = 4) {
+  if (ring.length <= minPts) return ring;
   const kx = M_LAT * Math.cos((ring[0][1] * Math.PI) / 180);
   const keep = new Uint8Array(ring.length);
   keep[0] = keep[ring.length - 1] = 1;
@@ -38,8 +38,8 @@ function simplifyRing(ring, tolM) {
     }
   }
   const out = ring.filter((_, i) => keep[i]);
-  // A closed ring needs >= 4 points; keep the original if simplification collapses it.
-  return out.length >= 4 ? out : ring;
+  // A closed ring needs >= 4 points (a line >= 2); keep the original if simplification collapses it.
+  return out.length >= minPts ? out : ring;
 }
 
 const round = (p) => [+p[0].toFixed(DECIMALS), +p[1].toFixed(DECIMALS)];
@@ -50,6 +50,10 @@ export function simplifyGeometry(g, tolM) {
   const ring = (r) => dedupe(simplifyRing(r, tolM).map(round));
   if (g.type === 'Polygon') return { type: 'Polygon', coordinates: g.coordinates.map(ring) };
   if (g.type === 'MultiPolygon') return { type: 'MultiPolygon', coordinates: g.coordinates.map((p) => p.map(ring)) };
+  const line = (l) => dedupe(simplifyRing(l, tolM, 2).map(round));
+  if (g.type === 'LineString') return { type: 'LineString', coordinates: line(g.coordinates) };
+  if (g.type === 'MultiLineString') return { type: 'MultiLineString', coordinates: g.coordinates.map(line) };
+  if (g.type === 'Point') return { type: 'Point', coordinates: round(g.coordinates) };
   return g;
 }
 

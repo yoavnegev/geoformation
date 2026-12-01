@@ -1,5 +1,5 @@
 // Offline support: precache app + data, stale-while-revalidate for them, cache-first for viewed map tiles.
-const VERSION = 'v3';
+const VERSION = 'v4';
 const APP_CACHE = `geoformation-app-${VERSION}`;
 const TILE_CACHE = 'geoformation-tiles';
 const MAX_TILES = 3000; // shared by all base maps; oldest evicted first
@@ -12,6 +12,7 @@ const PRECACHE = [
   'vendor/leaflet/images/layers.png', 'vendor/leaflet/images/layers-2x.png',
   'vendor/leaflet/images/marker-icon.png', 'vendor/leaflet/images/marker-icon-2x.png', 'vendor/leaflet/images/marker-shadow.png',
   'data/geo50k.json', 'data/geo200k.json', 'data/sheets.json', 'data/groups.json', 'data/litho.json', 'data/hydro.json',
+  'data/faults50k.json', 'data/faults200k.json', 'data/activeFaults.json', 'data/dips.json',
   'data/styles.json', 'data/meta.json', 'data/formations.json', 'data/symbol-map.json', 'data/dem.bin.gz',
 ];
 

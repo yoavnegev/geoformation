@@ -6,3 +6,4 @@ build/fetch.log
 build/ids.txt
 .DS_Store
 build/raw/
+build/*.log

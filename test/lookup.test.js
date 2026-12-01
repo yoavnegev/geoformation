@@ -125,3 +125,60 @@ test('unmapped symbol yields null formation, not a crash', () => {
   assert.equal(r.unit50k.symbol, 'Kua');
   assert.deepEqual(r.formationKeys, ['turonian', 'ghost']); // falls back to 200k mapping
 });
+
+// ---- faults ----
+import { nearestOnGeometry, linesNear, faultsNear } from '../src/lookup.js';
+const mPerDegLon = (lat) => 111320 * Math.cos((lat * Math.PI) / 180);
+const line = (coords, properties) => ({ type: 'Feature', properties, geometry: { type: 'LineString', coordinates: coords } });
+
+test('nearestOnGeometry: distance and bearing to a N-S fault east of the point', () => {
+  const lat = 31.5, lon = 35;
+  const fault = { type: 'LineString', coordinates: [[35 + 300 / mPerDegLon(lat), 31.4], [35 + 300 / mPerDegLon(lat), 31.6]] };
+  const n = nearestOnGeometry(lon, lat, fault);
+  assert.ok(Math.abs(n.distanceM - 300) <= 1, `got ${n.distanceM}`);
+  assert.equal(n.compass, 'E');
+  assert.ok(Math.abs(n.bearing - 90) <= 1);
+});
+
+test('linesNear: radius filter, nearest first, merges split rows of one fault', () => {
+  const lat = 31.5, lon = 35, dx = (m) => m / mPerDegLon(lat);
+  const idx = buildIndex(fc(
+    line([[35 + dx(200), 31.4], [35 + dx(200), 31.5]], { fault: 1 }), // split fault: two rows meeting near the point
+    line([[35 + dx(200), 31.5], [35 + dx(200), 31.6]], { fault: 1 }),
+    line([[35 - dx(700), 31.4], [35 - dx(700), 31.6]], { fault: 2 }),
+    line([[35 + dx(3000), 31.4], [35 + dx(3000), 31.6]], { fault: 6 }),
+  ));
+  const hits = linesNear(idx, lon, lat, 1000);
+  assert.deepEqual(hits.map((h) => [h.fault, h.compass]), [[1, 'E'], [2, 'W']]);
+  assert.deepEqual(linesNear(idx, lon, lat, 100), []);
+  assert.deepEqual(linesNear(idx, lon, lat, 0), []);
+});
+
+test('faultsNear picks 1:50k or 1:200k faults to match the map, always adds active faults', () => {
+  const lat = 31.5, lon = 35, dx = (m) => m / mPerDegLon(lat);
+  const near = [[35 + dx(100), 31.4], [35 + dx(100), 31.6]];
+  const layers = {
+    faults50k: buildIndex(fc(line(near, { fault: 1 }))),
+    faults200k: buildIndex(fc(line(near, { code: 1, name_eng: 'Plain fault' }))),
+    activeFaults: buildIndex(fc(line(near, { fault_name: 'Test', activity: 'Active' }))),
+  };
+  const a = faultsNear(layers, lat, lon, 500, { has50k: true });
+  assert.equal(a.scale, '1:50,000');
+  assert.equal(a.mapped[0].fault, 1);
+  assert.equal(a.active[0].fault_name, 'Test');
+  const b = faultsNear(layers, lat, lon, 500, { has50k: false });
+  assert.equal(b.mapped[0].name_eng, 'Plain fault');
+});
+
+test('faultsNear lists each named active fault once', () => {
+  const lat = 31.5, lon = 35, dx = (m) => m / mPerDegLon(lat);
+  const layers = {
+    faults50k: buildIndex(fc()),
+    activeFaults: buildIndex(fc(
+      line([[35 + dx(50), 31.4], [35 + dx(50), 31.5]], { fault_name: 'Roman Theatre', activity: 'Active' }),
+      line([[35 + dx(60), 31.5], [35 + dx(60), 31.6]], { fault_name: 'Roman Theatre', activity: 'Active' }),
+      line([[35 - dx(300), 31.4], [35 - dx(300), 31.6]], { fault_name: 'Other', activity: 'Potentially active' }),
+    )),
+  };
+  assert.deepEqual(faultsNear(layers, lat, lon, 1000, { has50k: true }).active.map((h) => h.fault_name), ['Roman Theatre', 'Other']);
+});

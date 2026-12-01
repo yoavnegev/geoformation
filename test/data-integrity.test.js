@@ -50,3 +50,18 @@ test('every unit in the data has a style colour', () => {
   assert.deepEqual([...miss50], []);
   assert.deepEqual([...miss200], []);
 });
+
+test('fault and dip layers are present and styled', () => {
+  const faults = decode(load('faults50k.json'));
+  const dips = decode(load('dips.json'));
+  const active = decode(load('activeFaults.json'));
+  assert.ok(faults.features.length > 11000, `faults50k ${faults.features.length}`);
+  assert.ok(dips.features.length > 5000, `dips ${dips.features.length}`);
+  assert.ok(active.features.length > 100, `activeFaults ${active.features.length}`);
+  // Codes 0 and 5 (9 of ~11.5k faults) aren't in GSI's legend; drawn as plain, labelled 'unclassified'.
+  const KNOWN_UNSTYLED = ['0', '5'];
+  const unstyled = new Set(faults.features.map((f) => String(f.properties.fault)).filter((c) => !styles.faults50k.values[c] && !KNOWN_UNSTYLED.includes(c)));
+  assert.deepEqual([...unstyled], []);
+  // ~14% of GSI azimuths are outside 0–360 (e.g. 500.5, -70); rotation is mod 360, so only require numbers.
+  for (const f of dips.features) assert.ok(Number.isFinite(f.properties.azimuth), `azimuth ${f.properties.azimuth}`);
+});

@@ -10,9 +10,18 @@ function ringsOf(geometry) {
   return [];
 }
 
+// Vertex paths of any geometry (rings, lines, or a single point), for bboxes and distances.
+function pathsOf(geometry) {
+  if (!geometry) return [];
+  if (geometry.type === 'LineString') return [geometry.coordinates];
+  if (geometry.type === 'MultiLineString') return geometry.coordinates;
+  if (geometry.type === 'Point') return [[geometry.coordinates]];
+  return ringsOf(geometry);
+}
+
 function bboxOf(geometry) {
   let minX = Infinity, minY = Infinity, maxX = -Infinity, maxY = -Infinity;
-  for (const ring of ringsOf(geometry)) {
+  for (const ring of pathsOf(geometry)) {
     for (const [x, y] of ring) {
       if (x < minX) minX = x;
       if (x > maxX) maxX = x;
@@ -77,6 +86,84 @@ export function distanceToEdgeM(lon, lat, geometry) {
     }
   }
   return best;
+}
+
+const COMPASS = ['N', 'NE', 'E', 'SE', 'S', 'SW', 'W', 'NW'];
+
+/** Nearest point of a line/point geometry: { distanceM, bearing (deg from N), compass }. */
+export function nearestOnGeometry(lon, lat, geometry) {
+  const kx = M_PER_DEG_LAT * Math.cos((lat * Math.PI) / 180);
+  let best = { d: Infinity, dx: 0, dy: 0 };
+  for (const path of pathsOf(geometry)) {
+    if (path.length === 1) {
+      const dx = (path[0][0] - lon) * kx, dy = (path[0][1] - lat) * M_PER_DEG_LAT;
+      const d = Math.hypot(dx, dy);
+      if (d < best.d) best = { d, dx, dy };
+      continue;
+    }
+    for (let i = 1; i < path.length; i++) {
+      const ax = (path[i - 1][0] - lon) * kx, ay = (path[i - 1][1] - lat) * M_PER_DEG_LAT;
+      const bx = (path[i][0] - lon) * kx, by = (path[i][1] - lat) * M_PER_DEG_LAT;
+      const sx = bx - ax, sy = by - ay, len2 = sx * sx + sy * sy;
+      const t = len2 ? Math.max(0, Math.min(1, -(ax * sx + ay * sy) / len2)) : 0;
+      const dx = ax + t * sx, dy = ay + t * sy, d = Math.hypot(dx, dy);
+      if (d < best.d) best = { d, dx, dy };
+    }
+  }
+  const bearing = (Math.atan2(best.dx, best.dy) * 180) / Math.PI;
+  const b = Math.round((bearing + 360) % 360);
+  return { distanceM: Math.round(best.d), bearing: b, compass: COMPASS[Math.round(b / 45) % 8] };
+}
+
+/**
+ * Line/point features within radiusM, nearest first. Features whose nearest points are within
+ * mergeM of an already-listed one are dropped: one fault is often split into several rows.
+ */
+export function linesNear(index, lon, lat, radiusM, { limit = 8, mergeM = 50 } = {}) {
+  if (!(radiusM > 0)) return [];
+  const padY = radiusM / M_PER_DEG_LAT;
+  const padX = radiusM / (M_PER_DEG_LAT * Math.cos((lat * Math.PI) / 180));
+  const hits = [];
+  for (const { feature, bbox } of index) {
+    if (!inBbox(bbox, lon, lat, padX, padY)) continue;
+    const n = nearestOnGeometry(lon, lat, feature.geometry);
+    if (n.distanceM <= radiusM) hits.push({ ...feature.properties, ...n });
+  }
+  hits.sort((a, b) => a.distanceM - b.distanceM);
+  const kept = [];
+  const xy = (h) => [h.distanceM * Math.sin((h.bearing * Math.PI) / 180), h.distanceM * Math.cos((h.bearing * Math.PI) / 180)];
+  for (const h of hits) {
+    const [x, y] = xy(h);
+    if (kept.some((k) => { const [kx, ky] = xy(k); return Math.hypot(kx - x, ky - y) < mergeM; })) continue;
+    kept.push(h);
+    if (kept.length >= limit) break;
+  }
+  return kept;
+}
+
+function uniqueByName(hits) {
+  const seen = new Set();
+  return hits.filter((h) => {
+    if (!h.fault_name) return true;
+    if (seen.has(h.fault_name)) return false;
+    seen.add(h.fault_name);
+    return true;
+  });
+}
+
+/**
+ * Faults near a point. Uses the same scale as the map shows there: 1:50k faults where the point
+ * has 1:50k geology, else 1:200k faults. Active faults (GSI 2025) are always listed separately.
+ */
+export function faultsNear(layers, lat, lon, radiusM, { has50k }) {
+  const mapped = has50k ? layers.faults50k : layers.faults200k;
+  return {
+    radiusM,
+    scale: has50k ? '1:50,000' : '1:200,000',
+    mapped: mapped ? linesNear(mapped, lon, lat, radiusM) : [],
+    // Named active faults are split into several rows (and sources); list each name once, nearest row.
+    active: layers.activeFaults ? uniqueByName(linesNear(layers.activeFaults, lon, lat, radiusM, { mergeM: 0, limit: 50 })).slice(0, 8) : [],
+  };
 }
 
 /** Features not containing the point but within radiusM of it, nearest first. */

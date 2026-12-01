@@ -61,3 +61,12 @@ h4 { margin: 10px 0 4px; font-size: .95rem; }
 .elev { margin: -4px 0 8px; font-size: .95rem; }
 .opacity-ctl { background: #fff; padding: 4px 8px; font-size: 14px; }
 .opacity-ctl input { width: 90px; vertical-align: middle; }
+.faults { margin: 2px 0 6px; padding-inline-start: 18px; font-size: .9rem; }
+.faults li { margin: 2px 0; }
+.active-fault { color: #b00020; list-style: none; margin-inline-start: -18px !important; }
+.active-fault .cite { color: var(--muted); font-size: .75rem; }
+h3 select { font-size: .8rem; text-transform: none; padding: 1px 2px; }
+.dip-icon { position: relative; }
+.dip-icon svg { position: absolute; left: 0; top: 0; overflow: visible; }
+.dip-label { position: absolute; left: 17px; top: -2px; font: 600 11px system-ui, sans-serif; color: #111; text-shadow: 0 0 2px #fff, 0 0 2px #fff, 0 0 3px #fff; }
+.scale-tag { font-size: 12px; font-weight: 600; color: #5b3a1e; }

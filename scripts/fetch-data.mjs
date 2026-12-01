@@ -1,6 +1,6 @@
 #!/usr/bin/env node
 // Downloads GSI geology layers into data/ for offline use. Run: node scripts/fetch-data.mjs
-import { writeFile, mkdir } from 'node:fs/promises';
+import { writeFile, mkdir, readFile } from 'node:fs/promises';
 import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 
@@ -25,7 +25,14 @@ const LAYERS = [
   { id: 'groups', path: 'Israel_200000_2014_Derivatives/FeatureServer/1', minCount: 1, styleField: 'code_gr200', fields: ['code_gr200'] },
   { id: 'litho', path: 'Israel_200000_2014_Derivatives/FeatureServer/3', minCount: 1, styleField: 'code_litho', fields: ['code_litho'] },
   { id: 'hydro', path: 'Israel_200000_2014_Derivatives/FeatureServer/5', minCount: 1, styleField: 'code_hydro', fields: ['code_hydro'] },
+  // Faults and dips: Map50000toc only holds placeholders for these; Map50000lbl_1026 is the same edition (1,820 polygons) with the full sets.
+  { id: 'faults50k', path: 'Map50000lbl_1026/FeatureServer/5', minCount: 11000, styleField: 'fault', fields: ['fault'] },
+  { id: 'dips', path: 'Map50000lbl_1026/FeatureServer/4', minCount: 5000, styleField: 'diptype', fields: ['diptype', 'azimuth', 'dip'] },
+  { id: 'faults200k', path: 'Israel_200000_2014_geology/FeatureServer/0', minCount: 3400, fields: ['code', 'name_eng'] },
+  { id: 'activeFaults', path: 'Active_Faults/FeatureServer/0', minCount: 130, styleField: 'activity', fields: ['fault_name', 'activity', 'source'] },
 ];
+// Optional: node scripts/fetch-data.mjs faults50k dips  -> refresh only those layers (styles/meta are merged).
+const ONLY = process.argv.slice(2);
 
 async function getJson(url, tries = 4, body = null) {
   for (let i = 1; ; i++) {
@@ -79,16 +86,18 @@ async function fetchLayer(layer) {
   const styles = {};
   for (const u of renderer?.uniqueValueInfos ?? []) {
     const [r, g, b] = u.symbol?.color ?? [200, 200, 200];
-    styles[u.value] = { color: `rgb(${r},${g},${b})`, label: u.label.trim() };
+    styles[u.value] = { color: `rgb(${r},${g},${b})`, label: u.label.trim(), ...(u.symbol?.style ? { style: u.symbol.style } : {}) };
   }
   return { geojson: { type: 'FeatureCollection', features }, styles, lastEditDate: meta.editingInfo?.lastEditDate ?? null, count };
 }
 
 await mkdir(OUT, { recursive: true });
 await mkdir(RAW, { recursive: true });
-const styles = {};
-const meta = { fetchedAt: new Date().toISOString(), source: BASE, layers: {} };
-for (const layer of LAYERS) {
+const prev = async (f, d) => (ONLY.length ? JSON.parse(await readFile(join(OUT, f), 'utf8')) : d);
+const styles = await prev('styles.json', {});
+const meta = await prev('meta.json', { source: BASE, layers: {} });
+meta.fetchedAt = new Date().toISOString();
+for (const layer of LAYERS.filter((l) => !ONLY.length || ONLY.includes(l.id))) {
   console.info(`Fetching ${layer.id} (${layer.path})`);
   const r = await fetchLayer(layer);
   // Raw full-resolution copy; scripts/simplify-data.mjs writes the shippable data/ version.

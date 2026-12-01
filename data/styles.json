@@ -2091,5 +2091,99 @@
     "label": "Al Alluvium"
    }
   }
+ },
+ "faults50k": {
+  "field": "fault",
+  "values": {
+   "1": {
+    "color": "rgb(0,0,0)",
+    "label": "Plain fault",
+    "style": "esriSLSSolid"
+   },
+   "2": {
+    "color": "rgb(0,0,0)",
+    "label": "Inferred fault",
+    "style": "esriSLSDash"
+   },
+   "3": {
+    "color": "rgb(0,0,0)",
+    "label": "Throw direction unknown",
+    "style": "esriSLSSolid"
+   },
+   "4": {
+    "color": "rgb(0,0,0)",
+    "label": "Conceale fault",
+    "style": "esriSLSDash"
+   },
+   "6": {
+    "color": "rgb(0,0,0)",
+    "label": "Lineament",
+    "style": "esriSLSSolid"
+   },
+   "7": {
+    "color": "rgb(0,0,0)",
+    "label": "Thrust fault",
+    "style": "esriSLSSolid"
+   },
+   "10": {
+    "color": "rgb(0,0,0)",
+    "label": "Major fault",
+    "style": "esriSLSSolid"
+   },
+   "11": {
+    "color": "rgb(0,0,0)",
+    "label": "Single side fault",
+    "style": "esriSLSDash"
+   },
+   "12": {
+    "color": "rgb(0,0,0)",
+    "label": "Ring fault",
+    "style": "esriSLSSolid"
+   }
+  }
+ },
+ "dips": {
+  "field": "diptype",
+  "values": {
+   "0": {
+    "color": "rgb(200,200,200)",
+    "label": "dip"
+   },
+   "1": {
+    "color": "rgb(200,200,200)",
+    "label": "reversed dip"
+   },
+   "2": {
+    "color": "rgb(200,200,200)",
+    "label": "dip180"
+   },
+   "3": {
+    "color": "rgb(200,200,200)",
+    "label": "dip270"
+   },
+   "4": {
+    "color": "rgb(200,200,200)",
+    "label": "dip90"
+   },
+   "5": {
+    "color": "rgb(200,200,200)",
+    "label": "horizontal dip"
+   }
+  }
+ },
+ "activeFaults": {
+  "field": "activity",
+  "values": {
+   "Active": {
+    "color": "rgb(255,0,0)",
+    "label": "Active",
+    "style": "esriSLSSolid"
+   },
+   "Potentially active": {
+    "color": "rgb(0,112,255)",
+    "label": "Potentially active",
+    "style": "esriSLSSolid"
+   }
+  }
  }
 }
