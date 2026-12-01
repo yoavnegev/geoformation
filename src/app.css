@@ -66,7 +66,7 @@ h4 { margin: 10px 0 4px; font-size: .95rem; }
 .active-fault { color: #b00020; list-style: none; margin-inline-start: -18px !important; }
 .active-fault .cite { color: var(--muted); font-size: .75rem; }
 h3 select { font-size: .8rem; text-transform: none; padding: 1px 2px; }
-.dip-icon { position: relative; }
+/* No position rule on .dip-icon: Leaflet needs .leaflet-marker-icon absolute, or markers stack in flow (issue #5). */
 .dip-icon svg { position: absolute; left: 0; top: 0; overflow: visible; }
 .dip-label { position: absolute; left: 17px; top: -2px; font: 600 11px system-ui, sans-serif; color: #111; text-shadow: 0 0 2px #fff, 0 0 2px #fff, 0 0 3px #fff; }
 .scale-tag { font-size: 12px; font-weight: 600; color: #5b3a1e; }
