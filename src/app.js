@@ -1,7 +1,7 @@
 /* global L */
 import { buildIndex, identify, faultsNear } from './lookup.js';
 import { decode } from './compact.js';
-import { parseCoords, inIsraelBBox } from './geo.js';
+import { parseCoords, inIsraelBBox, coordsFromSearch } from './geo.js';
 import { renderResult, esc } from './render.js';
 import { STRINGS, defaultLang } from './i18n.js';
 import { decodeDem, elevationAt, demResolutionM } from './dem.js';
@@ -532,6 +532,12 @@ async function main() {
     state.map = initMap(data.raw);
     setDataDate();
     showMessage(esc(T().hint));
+    // A link with ?ll=lat,lon (or ?lat=&lon=) opens on that spot.
+    const linked = coordsFromSearch(location.search);
+    if (linked) {
+      $('coord-input').value = `${linked.lat}, ${linked.lon}`;
+      identifyAt(linked.lat, linked.lon, { source: 'link', pan: true });
+    }
     checkForGsiUpdate(data.meta);
     loadDem(); // not awaited: elevation appears once loaded; geology works without it
   } catch (err) {
