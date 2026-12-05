@@ -2,6 +2,9 @@
 
 An offline mobile web app (PWA). Give it your GPS position, a tap on the map, or typed coordinates. It shows you on the GSI geological map and tells you the formation you're on: age, rock types, fossils, thickness, depositional environment, and the citation for the map sheet.
 
+## Link to a spot
+`https://yoavnegev.github.io/geoformation/?ll=31.7683,35.2137` (or `?lat=31.7683&lon=35.2137`) opens the map on that point and shows its formation, as if the coordinates were typed in.
+
 ## Run locally
 ```sh
 python3 -m http.server 8000   # then open http://localhost:8000

@@ -1,6 +1,6 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
-import { parseCoords, inIsraelBBox } from '../src/geo.js';
+import { parseCoords, inIsraelBBox, coordsFromSearch } from '../src/geo.js';
 
 const close = (a, b, eps = 1e-4) => assert.ok(Math.abs(a - b) < eps, `${a} != ${b}`);
 
@@ -43,4 +43,15 @@ test('Israel bbox', () => {
   assert.ok(inIsraelBBox(33.3, 35.75)); // Hermon
   assert.ok(!inIsraelBBox(40, 40));
   assert.ok(!inIsraelBBox(31.7, 36.5)); // Jordan interior
+});
+
+test('reads a location from the URL query string', () => {
+  for (const s of ['?ll=31.7683,35.2137', '?ll=31.7683%2C35.2137', '?lat=31.7683&lon=35.2137']) {
+    const r = coordsFromSearch(s);
+    close(r.lat, 31.7683);
+    close(r.lon, 35.2137);
+  }
+  assert.equal(coordsFromSearch(''), null);
+  assert.equal(coordsFromSearch('?lat=31.7'), null);
+  assert.equal(coordsFromSearch('?ll=nonsense'), null);
 });

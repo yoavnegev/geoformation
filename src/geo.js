@@ -38,3 +38,13 @@ export function parseCoords(input) {
   if (!Number.isFinite(lat) || !Number.isFinite(lon) || Math.abs(lat) > 90 || Math.abs(lon) > 180) return null;
   return { lat, lon };
 }
+
+/**
+ * Coordinates from a page URL's query string, so other sites can link to a spot:
+ * ?ll=31.7683,35.2137 or ?lat=31.7683&lon=35.2137. Returns {lat, lon} or null.
+ */
+export function coordsFromSearch(search) {
+  const q = new URLSearchParams(search);
+  const ll = q.get('ll') ?? (q.has('lat') && q.has('lon') ? `${q.get('lat')},${q.get('lon')}` : null);
+  return ll === null ? null : parseCoords(ll);
+}
