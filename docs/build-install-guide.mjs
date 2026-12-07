@@ -204,23 +204,29 @@ const T = {
       ['Allow location', 'Tap <b>📍 My location</b> and choose <b>While visiting the site</b> (or <b>Allow</b>). If you blocked it: long-press the app icon → <i>App info → Permissions → Location → Allow</i>.'],
     ],
     firstRun: `<b>Before a trip, on Wi-Fi:</b><ol>
-      <li>Open the app and wait until the map appears. This saves the whole geological map and the elevation data (about 16&nbsp;MB) on the phone; from then on they work with no reception.</li>
+      <li>Open the app and wait until the map appears. This saves the whole geological map and the elevation data (about 17&nbsp;MB) on the phone; from then on they work with no reception.</li>
       <li>Want a background map offline too? Choose it (street, topographic or satellite) and pan and zoom over the area you'll hike. Only areas you have viewed are saved, and only for that map.</li>
       <li>Open the app on Wi-Fi again shortly before each trip, so it updates and keeps its saved data.</li></ol>`,
     note: 'The illustrations are simplified; screens may look slightly different on your phone or system version.',
     use: [
-      ['📍 Where am I?', 'Tap <b>My location</b>. A blue dot shows your position on the geological map, and the card below names the formation under your feet. The card updates as you walk; tap the button again to re-center.'],
+      ['📍 Where am I?', 'Tap <b>📍 My location</b>. A blue dot shows your position on the geological map, and the card below names the formation under your feet. The card updates as you walk; tap the button again to re-center.'],
       ['👆 Any other point', 'Tap anywhere on the map, or type coordinates such as <b>31.7683, 35.2137</b> (degrees-minutes-seconds also work) and tap <b>Go</b>.'],
-      ['🪨 What the card shows', '<b>Mapped by GSI</b> is the official Geological Survey of Israel map: formation, sheet and citation. <b>Formation guide</b> adds age, rock types, fossils, thickness and environment. The guide is a summary of the scientific literature and is marked <b>unverified</b>; it has not been checked by a geologist.'],
+      ['🪨 What the card shows', '<b>Mapped by GSI</b> is the official Geological Survey of Israel map: formation, sheet and citation. <b>Faults within</b> lists the nearest faults (choose 250 m to 5 km) with type, distance and direction; active faults come first, in red. <b>Formation guide</b> adds age, rock types, fossils, thickness and environment; it summarises the scientific literature, is marked <b>unverified</b> and has not been checked by a geologist.'],
+      ['📚 Stratigraphic column', 'The strip beside the card lists the formations of the map sheet you are on, youngest at the top, in the Geological Survey\'s own legend order. Yours is highlighted. Tap any unit to read its description, and <b>back</b> to return. Where there is no 1:50,000 map, it lists the area\'s 1:200,000 units by age.'],
       ['⛰ Elevation', 'Every result shows the elevation of the point, from a terrain model stored on the phone (~65 m grid), so it also works offline. Sharp peaks read 10–30 m low. While tracking, your phone\'s GPS altitude is shown next to it.'],
-      ['🗺 Background maps', 'The layers button (top right) picks the background: street, topographic (Israel Hiking Map), satellite or none, and turns the geology layers and sheet outlines on and off. The 🪨 slider (bottom left) makes the geology see-through so the background shows.'],
-      ['📶 Offline', 'Always offline: geology, formation details, elevation and GPS. Background maps only for areas you viewed online, per map; elsewhere the background is blank under the geology. Browse your hiking area before the trip to save it. The phone keeps about 3,000 map tiles (a few hiking areas); the oldest are dropped first.'],
-      ['🎯 Near a contact', 'If the GPS accuracy is low and you are close to the boundary between two formations, the card also lists the other formations within the error range.'],
     ],
+    use2: [
+      ['🗺 Map layers', 'The layers button (top right) chooses the background (street, topographic, satellite or none) and the layers on top: <b>Geology</b>, shown at 1:200,000 when zoomed out and at 1:50,000 when zoomed in (1:200,000 only where 1:50,000 is missing); <b>Faults</b> (dashed = concealed or inferred); <b>Active faults</b> in red; <b>Dip &amp; strike</b> from zoom 12, with the dip angle; and <b>sheet outlines</b>. The 🪨 slider makes the geology see-through.'],
+      ['🌐 עברית / English', 'The <b>עב / EN</b> button at the top switches the whole app, formation descriptions included, and remembers your choice. The app starts in Hebrew on phones set to Hebrew.'],
+      ['📶 Offline', 'Always offline: geology, faults, dip &amp; strike, formation details, the column, elevation and GPS. Background maps only for areas you viewed online, per map; elsewhere the background is blank under the geology. The phone keeps about 3,000 map tiles (a few hiking areas); the oldest are dropped first.'],
+      ['🎯 Near a contact', 'If the GPS accuracy is low and you are close to the boundary between two formations, the card also lists the other formations within the error range.'],
+      ['🔄 Updates', 'The app updates itself when it has reception. If a bar says a new version is ready, tap <b>Reload</b>.'],
+    ],
+    useTitle2: 'Using Geoformation (continued)',
     disclaimer: 'Data: Geological Survey of Israel (GSI), 1:50,000 geological map; 1:200,000 where 1:50,000 is not available. The sheets were compiled by different authors, with different approaches, over the last 50 years, and the map is updated from time to time. Check that you have current information before relying on it. Citation: Geological Survey of Israel. Geological map at 1:50,000, Israel. The app is not an official GSI product and is not for safety or navigation decisions.',
     coverTag: 'What rock am I standing on?',
     coverLead: 'A free app that shows your location on the Geological Survey of Israel map and tells you which geological formation you are standing on, with its age, rock types, fossils and more. <b>Works with no reception.</b>',
-    toc: 'Installation and usage in English: pages 2–4 · in Hebrew: pages 5–7',
+    toc: 'Installation and usage in English: pages 2–5 · in Hebrew: pages 6–9',
   },
   he: {
     dir: 'rtl', lang: 'he',
@@ -235,29 +241,35 @@ const T = {
       ['הוספה למסך הבית', 'גוללים מטה בתפריט השיתוף ולוחצים על <b>הוספה למסך הבית</b> (Add to Home Screen) <span class="k">⊞</span>. אם האפשרות לא מופיעה, לוחצים על <b>עוד</b> / <b>עריכת פעולות</b>.'],
       ['אישור', 'משאירים את השם <b>Geoformation</b> ולוחצים על <b>הוספה</b> (Add) בפינה העליונה.'],
       ['פותחים ממסך הבית', 'סמל האפליקציה מופיע עכשיו במסך הבית. פותחים את האפליקציה תמיד מכאן; היא עובדת כמו אפליקציה רגילה.'],
-      ['מאשרים מיקום', 'לוחצים על <b>📍 My location</b> ומאשרים גישה. אם נלחץ ״אל תאפשר״: <i>הגדרות ← פרטיות ואבטחה ← שירותי מיקום ← אתרי Safari ← בעת השימוש ביישום</i>.'],
+      ['מאשרים מיקום', 'לוחצים על <b>📍 המיקום שלי</b> ומאשרים גישה. אם נלחץ ״אל תאפשר״: <i>הגדרות ← פרטיות ואבטחה ← שירותי מיקום ← אתרי Safari ← בעת השימוש ביישום</i>.'],
     ],
     andSteps: [
       ['פותחים את האתר בכרום', 'פותחים את הקישור ב-<b>Chrome</b> ומחכים שהמפה תופיע. לוחצים על התפריט <b>⋮</b> בפינה העליונה. לפעמים Chrome מציע לבד פס ״התקנת האפליקציה״ בתחתית המסך; אפשר ללחוץ עליו במקום.'],
       ['התקנת האפליקציה', 'לוחצים על <b>התקנת האפליקציה</b> (Install app). בחלק מהמכשירים האפשרות נקראת <b>הוספה למסך הבית</b> (Add to Home screen).'],
       ['אישור', 'לוחצים על <b>התקנה</b> (Install). אחרי כמה שניות האפליקציה מתווספת למסך הבית ולמגירת האפליקציות.'],
       ['פותחים ממסך הבית', 'פותחים את <b>Geoformation</b> מהסמל שלה; היא נפתחת במסך מלא כמו אפליקציה רגילה.'],
-      ['מאשרים מיקום', 'לוחצים על <b>📍 My location</b> ובוחרים <b>בזמן הביקור באתר</b> (או <b>אישור</b>). אם נחסם: לחיצה ארוכה על סמל האפליקציה ← <i>פרטי האפליקציה ← הרשאות ← מיקום ← אישור</i>.'],
+      ['מאשרים מיקום', 'לוחצים על <b>📍 המיקום שלי</b> ובוחרים <b>בזמן הביקור באתר</b> (או <b>אישור</b>). אם נחסם: לחיצה ארוכה על סמל האפליקציה ← <i>פרטי האפליקציה ← הרשאות ← מיקום ← אישור</i>.'],
     ],
     firstRun: `<b>לפני טיול, ב-Wi-Fi:</b><ol>
-      <li>פותחים את האפליקציה ומחכים שהמפה תופיע. כך כל המפה הגיאולוגית ונתוני הגובה (כ-16&nbsp;MB) נשמרים בטלפון, ומאותו רגע עובדים גם בלי קליטה.</li>
+      <li>פותחים את האפליקציה ומחכים שהמפה תופיע. כך כל המפה הגיאולוגית ונתוני הגובה (כ-17&nbsp;MB) נשמרים בטלפון, ומאותו רגע עובדים גם בלי קליטה.</li>
       <li>רוצים גם מפת רקע בלי קליטה? בוחרים אותה (רחובות, טופוגרפית או לוויין) ומזיזים ומגדילים את המפה על אזור הטיול. נשמרים רק אזורים שצפיתם בהם, ורק במפה שבחרתם.</li>
       <li>פותחים את האפליקציה שוב ב-Wi-Fi זמן קצר לפני כל טיול, כדי שתתעדכן ותשמור על הנתונים.</li></ol>`,
     note: 'האיורים מפושטים; המסכים בטלפון שלכם עשויים להיראות מעט אחרת, בהתאם לדגם ולגרסת המערכת.',
     use: [
-      ['📍 איפה אני?', 'לוחצים על <b>My location</b>. נקודה כחולה מסמנת את המיקום על המפה הגיאולוגית, והכרטיס למטה מציג את התצורה שעליה אתם עומדים. הכרטיס מתעדכן תוך כדי הליכה; לחיצה נוספת על הכפתור ממרכזת את המפה מחדש.'],
-      ['👆 כל נקודה אחרת', 'לוחצים על כל מקום במפה, או מקלידים קואורדינטות כמו <b dir="ltr">31.7683, 35.2137</b> (אפשר גם מעלות-דקות-שניות) ולוחצים <b>Go</b>.'],
-      ['🪨 מה מופיע בכרטיס', '<b>Mapped by GSI</b> הוא המידע הרשמי מהמפה של המכון הגיאולוגי: התצורה, הגיליון והציטוט. <b>Formation guide</b> מוסיף גיל, סוגי סלעים, מאובנים, עובי וסביבת השקיעה. המדריך הוא סיכום של הספרות המדעית ומסומן <b>unverified</b>; הוא לא נבדק על ידי גיאולוג.'],
+      ['📍 איפה אני?', 'לוחצים על <b>📍 המיקום שלי</b>. נקודה כחולה מסמנת את המיקום על המפה הגיאולוגית, והכרטיס למטה מציג את התצורה שעליה אתם עומדים. הכרטיס מתעדכן תוך כדי הליכה; לחיצה נוספת על הכפתור ממרכזת את המפה מחדש.'],
+      ['👆 כל נקודה אחרת', 'לוחצים על כל מקום במפה, או מקלידים קואורדינטות כמו <b dir="ltr">31.7683, 35.2137</b> (אפשר גם מעלות-דקות-שניות) ולוחצים <b>הצג</b>.'],
+      ['🪨 מה מופיע בכרטיס', '<b>מיפוי המכון הגיאולוגי</b> הוא המידע הרשמי מהמפה של המכון הגיאולוגי לישראל: התצורה, הגיליון והציטוט. <b>העתקים בטווח</b> מציג את ההעתקים הקרובים (בטווח שבוחרים, 250 מ׳ עד 5 ק״מ) עם סוג, מרחק וכיוון; העתקים פעילים מופיעים ראשונים, באדום. <b>מדריך התצורה</b> מוסיף גיל, סוגי סלעים, מאובנים, עובי וסביבת שקיעה; הוא סיכום של הספרות המדעית, מסומן <b>לא מאומת</b> ולא נבדק על ידי גיאולוג.'],
+      ['📚 עמודה סטרטיגרפית', 'הפס שליד הכרטיס מציג את התצורות של גיליון המפה שבו אתם נמצאים, הצעירות למעלה, לפי סדר המקרא של המכון הגיאולוגי. התצורה שלכם מודגשת. לחיצה על יחידה מציגה את התיאור שלה, ו<b>חזרה</b> מחזירה לתצורה שלכם. היכן שאין מפה בקנ״מ 1:50,000 מוצגות יחידות 1:200,000 של האזור לפי גיל.'],
       ['⛰ גובה', 'כל תוצאה מציגה את גובה הנקודה, ממודל פני שטח השמור בטלפון (רשת של כ-65 מ׳), ולכן עובד גם בלי קליטה. בפסגות חדות הגובה נמוך ב-10–30 מ׳. בזמן מעקב מוצג לידו גם גובה ה-GPS של הטלפון.'],
-      ['🗺 מפות רקע', 'כפתור השכבות (בפינה העליונה) בוחר את הרקע: רחובות, טופוגרפית (מפה לטיולים בישראל), לוויין או ללא, ומציג או מסתיר את שכבות הגיאולוגיה וגבולות הגיליונות. המחוון 🪨 (בפינה התחתונה) הופך את הגיאולוגיה לשקופה כדי לראות את הרקע.'],
-      ['📶 בלי קליטה', 'זמינים תמיד: גיאולוגיה, פרטי התצורה, גובה ו-GPS. מפות רקע: רק לאזורים שצפיתם בהם עם קליטה, ובנפרד לכל מפה; במקומות אחרים הרקע ריק מתחת לגיאולוגיה. עברו על אזור הטיול מראש כדי לשמור אותו. הטלפון שומר כ-3,000 אריחי מפה (כמה אזורי טיול), והישנים נמחקים ראשונים.'],
-      ['🎯 ליד מגע בין תצורות', 'אם דיוק ה-GPS נמוך ואתם קרובים לגבול בין שתי תצורות, הכרטיס יציג גם את התצורות הנוספות שבטווח השגיאה.'],
     ],
+    use2: [
+      ['🗺 שכבות מפה', 'כפתור השכבות (בפינה העליונה) בוחר את הרקע (רחובות, טופוגרפית, לוויין או ללא) ואת השכבות שמעליו: <b>גיאולוגיה</b>, בקנ״מ 1:200,000 בתצוגה רחוקה ובקנ״מ 1:50,000 בהגדלה (1:200,000 רק היכן שאין 1:50,000); <b>העתקים</b> (קו מקווקו = מכוסה או משוער); <b>העתקים פעילים</b> באדום; <b>נטיית שכבות</b> מהגדלה 12, עם זווית הנטייה; ו<b>גבולות גיליונות</b>. המחוון 🪨 הופך את הגיאולוגיה לשקופה.'],
+      ['🌐 עברית / English', 'הכפתור <b>EN / עב</b> בראש המסך מחליף את שפת האפליקציה כולה, כולל תיאורי התצורות, וזוכר את הבחירה. בטלפון בעברית האפליקציה נפתחת בעברית.'],
+      ['📶 בלי קליטה', 'זמינים תמיד: גיאולוגיה, העתקים, נטיית שכבות, פרטי התצורה, העמודה הסטרטיגרפית, גובה ו-GPS. מפות רקע: רק לאזורים שצפיתם בהם עם קליטה, ובנפרד לכל מפה; במקומות אחרים הרקע ריק מתחת לגיאולוגיה. הטלפון שומר כ-3,000 אריחי מפה (כמה אזורי טיול), והישנים נמחקים ראשונים.'],
+      ['🎯 ליד מגע בין תצורות', 'אם דיוק ה-GPS נמוך ואתם קרובים לגבול בין שתי תצורות, הכרטיס יציג גם את התצורות הנוספות שבטווח השגיאה.'],
+      ['🔄 עדכונים', 'האפליקציה מתעדכנת לבד כשיש קליטה. אם מופיע פס שאומר שגרסה חדשה מוכנה, לוחצים <b>טעינה מחדש</b>.'],
+    ],
+    useTitle2: 'שימוש באפליקציה (המשך)',
     disclaimer: 'מקור הנתונים: המכון הגיאולוגי לישראל, המפה הגיאולוגית בקנ״מ 1:50,000, ובקנ״מ 1:200,000 היכן שאין כיסוי של 1:50,000. גיליונות המפה הגיאולוגית בקנ״מ 1:50,000 של ישראל נוצרו בידי מחברים שונים, בגישות שונות, במהלך 50 השנים האחרונות. המפה מתעדכנת מעת לעת, ועל המשתמש לוודא שברשותו המידע העדכני. ציטוט: המכון הגיאולוגי לישראל. מפה גיאולוגית בקנ״מ 1:50,000, ישראל. האפליקציה אינה מוצר רשמי של המכון, ואין להסתמך עליה להחלטות בטיחות או ניווט.',
   },
 };
@@ -277,25 +289,29 @@ const platformPage = (L, which, n) => {
   <p class="note">${L.note}</p>
   ${footer(n, L)}</div>`;
 };
-const usePage = (L, n) => `<div class="page" dir="${L.dir}" lang="${L.lang}">
-  ${header(L.useTitle, `<span dir="ltr">${URL_}</span>`, L)}
+const usePage = (L, n, part) => {
+  const shots = part === 1 ? [`gps-${L.lang}`, `column-${L.lang}`] : ['layers', L.lang === 'he' ? 'card-en' : 'card-he'];
+  const items = part === 1 ? L.use : L.use2;
+  return `<div class="page" dir="${L.dir}" lang="${L.lang}">
+  ${header(part === 1 ? L.useTitle : L.useTitle2, `<span dir="ltr">${URL_}</span>`, L)}
   <div class="use">
-    <div class="shots"><img src="${img('img/app-gps.png')}" alt=""><img src="${img('img/app-satellite.png')}" alt=""><img src="${img('img/app-guide.png')}" alt=""></div>
-    <div class="items">${L.use.map(([h, p]) => `<div class="item"><h3>${h}</h3><p>${p}</p></div>`).join('')}</div>
+    <div class="shots">${shots.map((f) => `<img src="${img(`img/${f}.png`)}" alt="">`).join('')}</div>
+    <div class="items">${items.map(([h, p]) => `<div class="item"><h3>${h}</h3><p>${p}</p></div>`).join('')}</div>
   </div>
-  <div class="disc">${L.disclaimer}</div>
+  ${part === 2 ? `<div class="disc">${L.disclaimer}</div>` : ''}
   ${footer(n, L)}</div>`;
+};
 const cover = () => `<div class="page cover">
   <div class="brand"><img src="${ICON}" alt=""><div><h1>Geoformation</h1><p class="he" dir="rtl">על איזה סלע אני עומד?</p><p>${T.en.coverTag}</p></div></div>
   <div class="cv">
-    <div class="cv-shot"><img src="${img('img/app-gps.png')}" alt=""></div>
+    <div class="cv-shot"><img src="${img('img/gps-en.png')}" alt=""></div>
     <div class="cv-txt">
       <p>${T.en.coverLead}</p>
       <p dir="rtl" class="he">אפליקציה חינמית שמציגה את המיקום שלכם על המפה הגיאולוגית של המכון הגיאולוגי לישראל, ואומרת על איזו תצורה גיאולוגית אתם עומדים: הגיל שלה, סוגי הסלעים, המאובנים ועוד. <b>עובדת גם בלי קליטה.</b></p>
       <div class="qr"><img src="${QR}" alt="QR"><div><b>Scan to open · סרקו לפתיחה</b><span dir="ltr">${URL_}</span><small>iPhone: Safari · Android: Chrome</small></div></div>
     </div>
   </div>
-  <div class="toc"><p>${T.en.toc}</p><p dir="rtl">התקנה ושימוש בעברית: עמודים <span dir="ltr">5–7</span> · באנגלית: עמודים <span dir="ltr">2–4</span></p></div>
+  <div class="toc"><p>${T.en.toc}</p><p dir="rtl">התקנה ושימוש בעברית: עמודים <span dir="ltr">6–9</span> · באנגלית: עמודים <span dir="ltr">2–5</span></p></div>
   ${footer(1)}</div>`;
 
 const css = `
@@ -324,7 +340,7 @@ body { margin: 0; font-family: -apple-system, "Helvetica Neue", Arial, "Arial He
 .note { font-size: 7.5pt; color: #888; margin: 2mm 0 0; }
 footer { position: absolute; bottom: 7mm; left: 13mm; right: 13mm; display: flex; justify-content: space-between; font-size: 7.5pt; color: #999; border-top: .3mm solid #ddd; padding-top: 2mm; direction: ltr; }
 .use { display: flex; gap: 6mm; }
-.shots { flex: 0 0 50mm; display: flex; flex-direction: column; gap: 3mm; }
+.shots { flex: 0 0 64mm; display: flex; flex-direction: column; gap: 3mm; }
 .shots img { width: 100%; display: block; border-radius: 3mm; box-shadow: 0 .8mm 2.5mm rgba(0,0,0,.25); }
 .items { flex: 1; }
 .item { margin-bottom: 3mm; }
@@ -353,8 +369,8 @@ footer { position: absolute; bottom: 7mm; left: 13mm; right: 13mm; display: flex
 
 const html = `<!DOCTYPE html><html><head><meta charset="utf-8"><title>Geoformation — installation guide</title><style>${css}</style></head><body>
 ${cover()}
-${platformPage(T.en, 'ios', 2)}${platformPage(T.en, 'android', 3)}${usePage(T.en, 4)}
-${platformPage(T.he, 'ios', 5)}${platformPage(T.he, 'android', 6)}${usePage(T.he, 7)}
+${platformPage(T.en, 'ios', 2)}${platformPage(T.en, 'android', 3)}${usePage(T.en, 4, 1)}${usePage(T.en, 5, 2)}
+${platformPage(T.he, 'ios', 6)}${platformPage(T.he, 'android', 7)}${usePage(T.he, 8, 1)}${usePage(T.he, 9, 2)}
 </body></html>`;
 
 const htmlPath = join(DIR, 'install-guide.html');
