@@ -1,5 +1,6 @@
 /* global L */
-import { buildIndex, identify, faultsNear } from './lookup.js';
+import { buildIndex, identify, faultsNear, featuresAt } from './lookup.js';
+import { buildSheetColumns, column200k, columnFor } from './column.js';
 import { decode } from './compact.js';
 import { parseCoords, inIsraelBBox } from './geo.js';
 import { renderResult, esc } from './render.js';
@@ -17,7 +18,7 @@ const savePrefs = () => localStorage.setItem(PREFS_KEY, JSON.stringify(prefs));
 
 const $ = (id) => document.getElementById(id);
 const resultEl = $('result');
-const state = { dem: null, gpsAltitude: null, layers: null, guide: null, styles: null, meta: null, map: null, tracking: false, follow: true, watchId: null, lastFix: null, pickMarker: null };
+const state = { peek: null, columns: null, columns200k: null, dem: null, gpsAltitude: null, layers: null, guide: null, styles: null, meta: null, map: null, tracking: false, follow: true, watchId: null, lastFix: null, pickMarker: null };
 
 // Reverse lookup from a translated layer label to its stable id.
 function idOfLabel(label) {
@@ -349,7 +350,8 @@ function setPickMarker(lat, lon) {
   else state.pickMarker.setLatLng([lat, lon]);
 }
 
-function identifyAt(lat, lon, { accuracyM = 0, source = 'manual', pan = false } = {}) {
+function identifyAt(lat, lon, { accuracyM = 0, source = 'manual', pan = false, keepPeek = false } = {}) {
+  if (!keepPeek) state.peek = null;
   if (!inIsraelBBox(lat, lon)) {
     console.warn('[geoformation] outside Israel', { lat, lon, source });
     showMessage(esc(T().outside(lat.toFixed(4), lon.toFixed(4))), 'error');
@@ -368,8 +370,72 @@ function identifyAt(lat, lon, { accuracyM = 0, source = 'manual', pan = false } 
   if (r.scale === '1:200,000') console.warn('[geoformation] no 1:50k coverage, used 1:200k', { lat, lon });
   if (unit && (!r.formations.length || r.missingKeys.length)) console.warn('[geoformation] missing guide entry', { symbol: unit.symbol, name: unit.name_eng, missing: r.missingKeys });
   r.formations = localiseFormations(r.formationKeys);
-  resultEl.innerHTML = renderResult(r, { styles: state.styles, online: navigator.onLine, accuracyM: source === 'gps' ? accuracyM : null, lang: prefs.lang });
+  const column = columnAt(r, lat, lon);
+  const peek = column && state.peek !== null ? peekUnit(column, state.peek) : null;
+  resultEl.innerHTML = renderResult(r, { styles: state.styles, online: navigator.onLine, accuracyM: source === 'gps' ? accuracyM : null, lang: prefs.lang, column, peek });
+  centreColumn();
 }
+
+// ---- stratigraphic column ----
+const keysOf = (layer, code) => state.guide.symbolMap[layer]?.[code] ?? [];
+function guideAge(layer, code) {
+  for (const k of keysOf(layer, code)) if (state.guide.formations[k]?.age_ma) return state.guide.formations[k].age_ma;
+  return null;
+}
+
+// Column for a lookup: the 1:50k sheet's GSI legend, or (outside 1:50k coverage) 1:200k units on the sheet.
+function columnAt(r, lat, lon) {
+  let units, currentId, scale, sheet;
+  if (r.unit50k) {
+    units = state.columns[r.unit50k.mapcode];
+    currentId = r.unit50k.code_geo50;
+    scale = '1:50,000';
+    sheet = r.unit50k.mapcode;
+  } else if (r.unit200k) {
+    const sheetF = featuresAt(state.layers.sheets, lon, lat)[0];
+    if (!sheetF) return null;
+    sheet = sheetF.properties.mapcode;
+    if (!state.columns200k.has(sheet)) state.columns200k.set(sheet, column200k(state.layers.geo200k, sheetF, (code) => guideAge('geo200k', code)));
+    units = state.columns200k.get(sheet);
+    currentId = r.unit200k.code;
+    scale = '1:200,000';
+  }
+  if (!units?.length) return null;
+  const layer = scale === '1:200,000' ? 'geo200k' : 'geo50k';
+  const withAge = units.map((u) => ({ ...u, age: localiseFormations(keysOf(layer, u.id))[0]?.age ?? null }));
+  return { ...columnFor(withAge, currentId), scale, sheet };
+}
+
+function peekUnit(column, id) {
+  const u = column.units.find((x) => x.id === id);
+  if (!u) return null;
+  const layer = column.scale === '1:200,000' ? 'geo200k' : 'geo50k';
+  const name = prefs.lang === 'he' ? (u.name_heb?.trim() || u.name_eng) : u.name_eng;
+  return { id, name, formations: localiseFormations(keysOf(layer, id)) };
+}
+
+// Keep the highlighted unit in view by scrolling the strip itself, not the page.
+function centreColumn() {
+  const strip = resultEl.querySelector('.strat');
+  const cur = strip?.querySelector('button.peek') ?? strip?.querySelector('button.here');
+  if (cur) strip.scrollTop += cur.getBoundingClientRect().top - strip.getBoundingClientRect().top - strip.clientHeight / 2 + cur.offsetHeight / 2;
+}
+
+resultEl.addEventListener('click', (e) => {
+  const unitBtn = e.target.closest('[data-unit-id]');
+  const back = e.target.closest('[data-unit-back]');
+  if (!unitBtn && !back) return;
+  const id = unitBtn ? Number(unitBtn.dataset.unitId) : null;
+  // Tapping your own unit (or "back") returns to it.
+  state.peek = unitBtn && !unitBtn.classList.contains('here') ? id : null;
+  console.info('[geoformation] column unit', state.peek ?? 'back');
+  const q = state.lastQuery;
+  if (!q) return;
+  identifyAt(q.lat, q.lon, { accuracyM: q.accuracyM, source: q.source, keepPeek: true });
+  // The description is lower in the card; bring it into view (the strip is sticky, it stays put).
+  const target = resultEl.querySelector('.viewing') ?? resultEl.querySelector('.details h3:last-of-type');
+  if (target) resultEl.scrollTop += target.getBoundingClientRect().top - resultEl.getBoundingClientRect().top - 8;
+});
 
 // Fault search radius selector lives inside the result card (re-rendered each lookup).
 resultEl.addEventListener('change', (e) => {
@@ -377,7 +443,7 @@ resultEl.addEventListener('change', (e) => {
   prefs.faultRadiusM = Number(e.target.value);
   savePrefs();
   const q = state.lastQuery;
-  if (q) identifyAt(q.lat, q.lon, { accuracyM: q.accuracyM, source: q.source });
+  if (q) identifyAt(q.lat, q.lon, { accuracyM: q.accuracyM, source: q.source, keepPeek: true });
 });
 
 $('btn-lang').addEventListener('click', () => {
@@ -387,7 +453,7 @@ $('btn-lang').addEventListener('click', () => {
   applyLanguage();
   state.relabelLayers?.();
   const q = state.lastQuery;
-  if (q) identifyAt(q.lat, q.lon, { accuracyM: q.accuracyM, source: q.source });
+  if (q) identifyAt(q.lat, q.lon, { accuracyM: q.accuracyM, source: q.source, keepPeek: true });
   else if (state.layers) showMessage(esc(T().hint));
 });
 
@@ -513,7 +579,7 @@ async function loadDem() {
     console.info('[geoformation] elevation grid loaded', { ms: Math.round(performance.now() - t0), w: state.dem.w, h: state.dem.h, z: state.dem.z });
     // A lookup made before the grid arrived has no elevation; redraw it now.
     const q = state.lastQuery;
-    if (q) identifyAt(q.lat, q.lon, { accuracyM: q.accuracyM, source: q.source });
+    if (q) identifyAt(q.lat, q.lon, { accuracyM: q.accuracyM, source: q.source, keepPeek: true });
   } catch (err) {
     console.warn('[geoformation] elevation grid unavailable', err.message);
   }
@@ -558,6 +624,8 @@ async function main() {
   try {
     const data = await loadData();
     Object.assign(state, { layers: data.layers, guide: data.guide, styles: data.styles, meta: data.meta });
+    state.columns = buildSheetColumns(data.raw.geo50k.features, (code) => guideAge('geo50k', code));
+    state.columns200k = new Map();
     state.map = initMap(data.raw);
     setDataDate();
     showMessage(esc(T().hint));

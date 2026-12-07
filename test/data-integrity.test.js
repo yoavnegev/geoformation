@@ -74,3 +74,18 @@ test('Hebrew guide covers every entry and translated field', () => {
     for (const f of fields) if (e[f]) assert.match(he[k][f] ?? '', /[֐-׿]/, `${k}.${f} not Hebrew`);
   }
 });
+
+test('every 1:50k sheet has a stratigraphic column, and each unit has one GSI order', async () => {
+  const { buildSheetColumns } = await import('../src/column.js');
+  const cols = buildSheetColumns(geo50k.features);
+  const sheets = new Set(geo50k.features.map((f) => f.properties.mapcode));
+  for (const s of sheets) assert.ok(cols[s]?.length > 0, `sheet ${s} has no column`);
+  const order = new Map();
+  for (const { properties: p } of geo50k.features) {
+    if (order.has(p.code_geo50)) assert.equal(order.get(p.code_geo50), p.ordercode, `unit ${p.code_geo50} has two ordercodes`);
+    order.set(p.code_geo50, p.ordercode);
+  }
+  // Jerusalem: Shivta above Weradim, Kefar Sha'ul below (GSI legend, sheet 11-II).
+  const j = cols['11-II'].map((u) => u.symbol);
+  assert.ok(j.indexOf('Kush') < j.indexOf('Kuw(a)') && j.indexOf('Kuw(a)') < j.indexOf('Kuks'), j.join(' '));
+});

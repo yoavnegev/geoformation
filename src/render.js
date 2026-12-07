@@ -1,4 +1,5 @@
 // Builds the result card HTML from an identify() result. Pure: no DOM, testable in node.
+import { shortName } from './column.js';
 import { STRINGS, FAULT_TYPES, GROUP_HE, LITHO_HE, LITHO_EN_FIX, HYDRO_HE, HYDRO_EN_FIX } from './i18n.js';
 
 export const esc = (v) =>
@@ -99,7 +100,31 @@ function derivedLabels(r, styles, lang) {
  * @param r  identify() result (+ elevation, faults; formations already localised by the caller)
  * @param ctx { styles, online, accuracyM, lang }
  */
-export function renderResult(r, { styles, online = true, accuracyM = null, lang = 'en' } = {}) {
+// Stratigraphic column strip (issue: show which formations lie above and below).
+// column: { units: [{ id, scale, symbol, name_eng, name_heb, age }], index, sheet, scale }; peekId: unit being viewed.
+export function columnStrip(column, styles, lang = 'en', peekId = null) {
+  if (!column?.units?.length) return '';
+  const T = STRINGS[lang];
+  const layer = column.scale === '1:200,000' ? 'geo200k' : 'geo50k';
+  const rows = column.units.map((u, i) => {
+    const name = lang === 'he' ? (u.name_heb?.trim() || u.name_eng) : u.name_eng;
+    const cls = [i === column.index ? 'here' : '', u.id === peekId ? 'peek' : ''].join(' ').trim();
+    const title = `${name ?? ''}${u.age ? ` — ${u.age}` : ''}`;
+    return `<li><button type="button" class="${cls}" data-unit-id="${esc(u.id)}" title="${esc(title)}"${i === column.index ? ' aria-current="true"' : ''}>`
+      + `<span class="sw" style="background:${esc(styleOf(styles, layer, u.id)?.color ?? '#eee')}"></span>`
+      + `<span class="tx"><span class="sy" dir="ltr">${esc(u.symbol || '—')}</span><span class="nm">${esc(shortName(name))}</span></span></button></li>`;
+  });
+  return `<aside class="strat" aria-label="${esc(T.columnLabel)}">
+    <div class="strat-title">${esc(T.columnTitle(column.sheet, column.scale))}</div>
+    <div class="strat-dir">↑ ${esc(T.younger)}</div><ol>${rows.join('')}</ol><div class="strat-dir">↓ ${esc(T.older)}</div></aside>`;
+}
+
+/**
+ * @param r  identify() result (+ elevation, faults; formations already localised by the caller)
+ * @param ctx { styles, online, accuracyM, lang, column, peek }
+ *   peek: { id, name, formations } — another unit of the column whose description replaces the guide.
+ */
+export function renderResult(r, { styles, online = true, accuracyM = null, lang = 'en', column = null, peek = null } = {}) {
   const T = STRINGS[lang];
   const coords = ltr(esc(`${r.lat.toFixed(5)}, ${r.lon.toFixed(5)}${accuracyM ? ` ± ${Math.round(accuracyM)} ${T.m}` : ''}`));
   if (!r.scale) {
@@ -130,6 +155,13 @@ export function renderResult(r, { styles, online = true, accuracyM = null, lang 
   const titleMain = lang === 'he' && nameHe ? he(nameHe) : esc(nameEn);
   const titleSub = lang === 'he' && nameHe ? en(nameEn) : he(nameHe);
 
+  const guide = peek
+    ? `<h3>${esc(T.guide)} <span class="badge" title="${esc(T.unverifiedTitle)}">${esc(T.unverified)}</span></h3>
+       <div class="viewing">${esc(T.viewing(peek.name))} · <button type="button" class="link" data-unit-back>${esc(T.back(lang === 'he' ? nameHe || nameEn : nameEn))}</button></div>
+       ${peek.formations.length ? peek.formations.map((pf) => guideEntry(pf, peek.formations.length > 1, T, lang)).join('') : `<p class="muted">${esc(T.noGuide)}</p>`}`
+    : guideSection(r.formations, T, lang);
+  const strip = columnStrip(column, styles, lang, peek?.id ?? null);
+
   return `
     <div class="title">
       <span class="chip" dir="ltr" style="background:${esc(color ?? '#eee')}">${esc(unit.symbol)}</span>
@@ -137,7 +169,7 @@ export function renderResult(r, { styles, online = true, accuracyM = null, lang 
     </div>
     <p class="subtitle">${titleSub}</p>
     ${elevationLine(r, lang)}
-
+    <div class="${strip ? 'card-body' : ''}">${strip}<div class="details">
     <h3>${esc(T.mappedByGsi)} <span class="badge ok">${esc(r.scale)}</span></h3>
     <dl>
       ${r.unit50k ? row(T.mapUnit, pair(r.unit50k.name_eng, r.unit50k.name_heb)) : ''}
@@ -151,6 +183,7 @@ export function renderResult(r, { styles, online = true, accuracyM = null, lang 
     ${links}
     ${nearby}
     ${faultsSection(r.faults, styles, lang)}
-    ${guideSection(r.formations, T, lang)}
-    <p class="coords">${coords} · ${esc(T.lookupMs(r.ms))}</p>`;
+    ${guide}
+    <p class="coords">${coords} · ${esc(T.lookupMs(r.ms))}</p>
+    </div></div>`;
 }

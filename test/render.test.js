@@ -81,3 +81,45 @@ test('no 1:50k sheet citation when the unit comes from the 1:200k map', () => {
   assert.ok(!html.includes('Avni 2001'));
   assert.ok(!html.includes('Download sheet'));
 });
+
+// ---- stratigraphic column ----
+import { columnStrip } from '../src/render.js';
+const col = {
+  sheet: '11-II', scale: '1:50,000', index: 1,
+  units: [
+    { id: 4425, symbol: 'Kush', name_eng: 'Shivta Fm.', name_heb: 'תצורת שבטה', age: 'Middle Turonian' },
+    { id: 349, symbol: 'Kuw(a)', name_eng: 'Weradim Fm. (Mizi Ahmar)', name_heb: 'תצורת ורדים (מיזי אחמר)', age: 'Late Cenomanian' },
+    { id: 5711, symbol: 'Kuks', name_eng: 'Kefar Sha`ul Fm.', name_heb: 'תצורת כפר שאול', age: null },
+  ],
+};
+const colStyles = { geo50k: { values: { 349: { color: 'rgb(204,255,143)' } } } };
+
+test('column strip: order, current unit highlighted, short names, colours', () => {
+  const html = columnStrip(col, colStyles, 'en');
+  const syms = [...html.matchAll(/class="sy" dir="ltr">([^<]+)</g)].map((m) => m[1]);
+  assert.deepEqual(syms, ['Kush', 'Kuw(a)', 'Kuks']);
+  assert.match(html, /class="here" data-unit-id="349"[^>]*aria-current="true"/);
+  assert.match(html, /class="nm">Weradim</);
+  assert.match(html, /background:rgb\(204,255,143\)/);
+  assert.match(html, /Column · sheet 11-II/);
+  assert.match(html, /↑ younger[\s\S]*↓ older/);
+});
+
+test('column strip in Hebrew uses Hebrew names and labels', () => {
+  const html = columnStrip(col, colStyles, 'he');
+  assert.match(html, /class="nm">ורדים</);
+  assert.match(html, /עמודה סטרטיגרפית · גיליון 11-II/);
+  assert.match(html, /צעירות[\s\S]*קדומות/);
+});
+
+test('viewed (peek) unit is outlined and its description replaces the guide', () => {
+  const peek = { id: 5711, name: 'Kefar Sha`ul Fm.', formations: [{ name_en: 'Kefar Sha`ul Formation', age: 'Late Cenomanian' }] };
+  const r2 = { ...base, unit50k: { symbol: 'Kuw(a)', code_geo50: 349, name_eng: 'Weradim Fm.', mapcode: '11-II' }, formations: [{ name_en: 'Weradim Formation', age: 'Late Cenomanian' }] };
+  const html = renderResult(r2, { styles: colStyles, column: col, peek });
+  assert.match(html, /class="peek" data-unit-id="5711"/);
+  assert.match(html, /Viewing Kefar Sha`ul Fm\./);
+  assert.match(html, /data-unit-back>← back to Weradim Formation/);
+  assert.match(html, /class="card-body"/);
+  const noCol = renderResult(r2, { styles: colStyles });
+  assert.ok(!noCol.includes('class="strat"'));
+});
