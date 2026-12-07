@@ -74,3 +74,4 @@ h3 select { font-size: .8rem; text-transform: none; padding: 1px 2px; }
 .pill.lang { border: 0; color: #fff; font: inherit; font-size: .8rem; cursor: pointer; }
 html[lang="he"] .en-only, html:not([lang="he"]) .he-only { display: none; }
 html[dir="rtl"] .faults { padding-inline-start: 18px; }
+.banner button { margin-inline-start: 8px; font: inherit; padding: 2px 10px; border-radius: 6px; border: 1px solid #b38f2e; background: #fff; }

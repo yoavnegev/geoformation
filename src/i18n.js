@@ -83,6 +83,8 @@ export const STRINGS = {
     },
     geologyOpacity: 'Geology transparency',
     footerSummary: 'Data source, disclaimer & citation',
+    updateReady: 'A new version of the app is ready.',
+    reload: 'Reload',
   },
   he: {
     dir: 'rtl',
@@ -155,6 +157,8 @@ export const STRINGS = {
     },
     geologyOpacity: 'שקיפות הגיאולוגיה',
     footerSummary: 'מקור הנתונים, הסתייגות וציטוט',
+    updateReady: 'גרסה חדשה של האפליקציה מוכנה.',
+    reload: 'טעינה מחדש',
   },
 };
 

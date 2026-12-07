@@ -519,6 +519,35 @@ async function loadDem() {
   }
 }
 
+// ---- updates ----
+// A new version (new sw.js) installs in the background and takes over. Reload into it right away
+// unless the user is looking at a result; then offer a one-tap reload instead.
+function registerServiceWorker() {
+  if (!('serviceWorker' in navigator)) return;
+  const hadController = !!navigator.serviceWorker.controller;
+  navigator.serviceWorker.register('sw.js', { updateViaCache: 'none' }).then(
+    (reg) => {
+      console.info('[geoformation] service worker registered', reg.scope);
+      window.addEventListener('online', () => reg.update().catch(() => {}));
+    },
+    (err) => console.warn('[geoformation] service worker failed', err.message),
+  );
+  let reloading = false;
+  navigator.serviceWorker.addEventListener('controllerchange', () => {
+    if (!hadController || reloading) return; // first install: nothing to switch from
+    console.info('[geoformation] new version active');
+    if (!state.lastQuery) {
+      reloading = true;
+      location.reload();
+      return;
+    }
+    const b = $('banner');
+    b.innerHTML = `${esc(T().updateReady)} <button type="button" id="btn-reload">${esc(T().reload)}</button>`;
+    b.hidden = false;
+    $('btn-reload').addEventListener('click', () => location.reload());
+  });
+}
+
 // ---- boot ----
 async function main() {
   updateNet();
@@ -538,12 +567,7 @@ async function main() {
     console.error('[geoformation] failed to load data', err);
     showMessage(esc(T().loadFailed(err.message)), 'error');
   }
-  if ('serviceWorker' in navigator) {
-    navigator.serviceWorker.register('sw.js').then(
-      (reg) => console.info('[geoformation] service worker registered', reg.scope),
-      (err) => console.warn('[geoformation] service worker failed', err.message),
-    );
-  }
+  registerServiceWorker();
 }
 
 main();

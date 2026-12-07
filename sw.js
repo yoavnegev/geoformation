@@ -1,5 +1,8 @@
-// Offline support: precache app + data, stale-while-revalidate for them, cache-first for viewed map tiles.
-const VERSION = 'v6';
+// Offline support. Each VERSION is one complete, consistent copy of the app + data, downloaded fresh
+// at install and served only from its own cache: files from different versions are never mixed
+// (mixing an old app.js with a new index.html broke loading after the Hebrew release).
+// Viewed map tiles are cached separately, cache-first.
+const VERSION = 'v7';
 const APP_CACHE = `geoformation-app-${VERSION}`;
 const TILE_CACHE = 'geoformation-tiles';
 const MAX_TILES = 3000; // shared by all base maps; oldest evicted first
@@ -19,7 +22,9 @@ const PRECACHE = [
 self.addEventListener('install', (event) => {
   event.waitUntil(
     caches.open(APP_CACHE)
-      .then((c) => c.addAll(PRECACHE))
+      // cache: 'reload' skips the browser HTTP cache (GitHub Pages allows 10 min), so a new version
+      // can't be assembled from copies left over from the previous one.
+      .then((c) => c.addAll(PRECACHE.map((u) => new Request(u, { cache: 'reload' }))))
       .then(() => console.info('[sw] precached', PRECACHE.length, 'files', VERSION))
       .then(() => self.skipWaiting()),
   );
@@ -65,21 +70,17 @@ self.addEventListener('fetch', (event) => {
 
   if (url.origin !== self.location.origin) return; // GSI freshness check etc. go straight to network
 
-  // Stale-while-revalidate: instant offline, picks up new data on the next load.
+  // Cache-first from this version only. Updates arrive as a whole new version (new sw.js), never per file.
   event.respondWith(
     caches.open(APP_CACHE).then(async (cache) => {
-      const hit = await cache.match(event.request, { ignoreSearch: true });
-      const network = fetch(event.request)
-        .then((res) => {
-          if (res.ok) cache.put(event.request, res.clone());
-          return res;
-        })
-        .catch(() => null);
-      if (hit) {
-        event.waitUntil(network);
-        return hit;
+      const key = event.request.mode === 'navigate' ? './' : event.request;
+      const hit = await cache.match(key, { ignoreSearch: true });
+      if (hit) return hit;
+      try {
+        return await fetch(event.request);
+      } catch {
+        return new Response('Offline and not cached', { status: 503 });
       }
-      return (await network) ?? new Response('Offline and not cached', { status: 503 });
     }),
   );
 });
