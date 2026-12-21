@@ -71,6 +71,7 @@ export const STRINGS = {
     km: km.en,
     compass: { N: 'N', NE: 'NE', E: 'E', SE: 'SE', S: 'S', SW: 'SW', W: 'W', NW: 'NW' },
     layers: {
+      'Offline map (Israel)': 'Offline map (Israel)',
       'Street map': 'Street map',
       'Topographic (Israel Hiking Map)': 'Topographic (Israel Hiking Map)',
       Satellite: 'Satellite',
@@ -79,6 +80,7 @@ export const STRINGS = {
       Faults: 'Faults',
       'Active faults (GSI 2025)': 'Active faults (GSI 2025)',
       'Dip & strike (zoom in)': 'Dip & strike (zoom in)',
+      'Hillshade (offline)': 'Hillshade (offline)',
       'Sheet outlines': 'Sheet outlines',
     },
     geologyOpacity: 'Geology transparency',
@@ -151,6 +153,7 @@ export const STRINGS = {
     km: km.he,
     compass: { N: 'צפון', NE: 'צפון-מזרח', E: 'מזרח', SE: 'דרום-מזרח', S: 'דרום', SW: 'דרום-מערב', W: 'מערב', NW: 'צפון-מערב' },
     layers: {
+      'Offline map (Israel)': 'מפה ללא רשת (ישראל)',
       'Street map': 'מפת רחובות',
       'Topographic (Israel Hiking Map)': 'טופוגרפית (מפה לטיולים בישראל)',
       Satellite: 'לוויין',
@@ -159,6 +162,7 @@ export const STRINGS = {
       Faults: 'העתקים',
       'Active faults (GSI 2025)': 'העתקים פעילים (המכון הגיאולוגי 2025)',
       'Dip & strike (zoom in)': 'נטיית שכבות (בהגדלה)',
+      'Hillshade (offline)': 'הצללת תבליט (ללא רשת)',
       'Sheet outlines': 'גבולות גיליונות',
     },
     geologyOpacity: 'שקיפות הגיאולוגיה',

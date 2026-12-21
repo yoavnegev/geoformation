@@ -96,3 +96,5 @@ html[dir="rtl"] .faults { padding-inline-start: 18px; }
 .viewing { background: #fff4e6; border-inline-start: 3px solid #e8590c; padding: 4px 8px; font-size: .85rem; margin: 6px 0; border-radius: 3px; }
 button.link { border: 0; background: none; padding: 0; font: inherit; color: #b4470a; text-decoration: underline; cursor: pointer; }
 @media (min-width: 900px) { .card-body { grid-template-columns: 150px 1fr; } .strat { max-height: 70vh; } }
+/* Hillshade multiplies onto everything below: white is no change, shadows darken map and geology alike. */
+.hillshade-pane { mix-blend-mode: multiply; opacity: 0.55; }

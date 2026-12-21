@@ -35,6 +35,17 @@ node --test test/*.test.js      # unit + data-integrity tests
 ```
 Bump `VERSION` in `sw.js` after changing app files, so installed copies pick up the new version.
 
+## Android app (APK)
+The same app, packaged with Capacitor (`android/`), with the data and an **offline map of Israel** inside, so the phone cannot evict them. Installed from the APK file directly, not from Google Play.
+
+- **Offline map:** OpenStreetMap data in the Protomaps basemap, cut to Israel (bbox 34.15,29.4,36.0,33.45) up to zoom 14, about 96 MB. Shown with `vendor/protomaps-leaflet`. The web version never downloads it: the layer appears only when `data/israel.pmtiles` exists. The map file is stored uncompressed in the APK, and `MapRangeClient.java` serves its byte ranges (Capacitor's file server starts every range at byte 0).
+- **Hillshade:** `src/hillshade.js` shades the elevation grid the app already has (no download), in a worker. On the web too.
+- **Build:**
+  1. Once: JDK 21 and the Android SDK (`brew install openjdk@21 && brew install --cask android-commandlinetools`, then `sdkmanager "platform-tools" "platforms;android-37" "build-tools;37.0.0"`), and a signing key: `keytool -genkeypair -keystore ~/.geoformation/release.keystore -alias geoformation -keyalg RSA -keysize 4096 -validity 10000`. **Back up the key and its password: without them no update can be installed over the app.**
+  2. The map: `pmtiles extract https://build.protomaps.com/<YYYYMMDD>.pmtiles build/map/israel.pmtiles --bbox=34.15,29.4,36.0,33.45 --maxzoom=14` (a build date from https://build-metadata.protomaps.dev/builds.json).
+  3. `npm ci && GEOFORMATION_KEYSTORE_PASS=... npm run apk` gives `build/geoformation-1.<n>.apk`.
+- **Updates:** a new APK installs over the old one when it is signed with the same key and has a higher version (the version counts git commits).
+
 ## Disclaimer & citation (GSI terms)
 > גיליונות המפה הגיאולוגית בקנ"מ 1:50,000 של ישראל נוצרו בידי מחברים שונים, בגישות שונות, במהלך 50 השנים האחרונות. המפה הגיאולוגית מתעדכנת מעת לעת ועל המשתמש לוודא שברשותו המידע העדכני.
 
