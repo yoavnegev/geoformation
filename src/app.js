@@ -624,7 +624,8 @@ const demWaiters = [];
 async function loadDem() {
   const t0 = performance.now();
   try {
-    const res = await fetch('data/dem.bin.gz');
+    // Android's build tools unpack .gz assets, so the app ships dem.bin; the web serves the gzipped file.
+    const res = await fetch(NATIVE ? 'data/dem.bin' : 'data/dem.bin.gz');
     if (!res.ok) throw new Error(`HTTP ${res.status}`);
     // Pre-gzipped file (see scripts/fetch-dem.mjs). Inflate only if the server didn't already (gzip magic 1f 8b).
     let buf = await res.arrayBuffer();

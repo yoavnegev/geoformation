@@ -25,7 +25,7 @@ android {
     }
     // The map is read in small ranges at random offsets: stored uncompressed, so a read seeks instead of inflating 96 MB.
     androidResources {
-        noCompress += ['pmtiles', 'gz']
+        noCompress += ['pmtiles']
     }
     buildTypes {
         release {

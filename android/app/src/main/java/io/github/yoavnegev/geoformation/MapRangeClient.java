@@ -7,19 +7,25 @@ import android.webkit.WebResourceResponse;
 import android.webkit.WebView;
 import com.getcapacitor.Bridge;
 import com.getcapacitor.BridgeWebViewClient;
+import java.io.ByteArrayInputStream;
 import java.io.FileInputStream;
-import java.io.FilterInputStream;
 import java.io.IOException;
 import java.io.InputStream;
+import java.nio.channels.FileChannel;
 import java.util.HashMap;
 import java.util.Map;
 import java.util.regex.Matcher;
 import java.util.regex.Pattern;
 
 /**
- * Serves byte ranges of the bundled offline map (data/israel.pmtiles). The map reader asks for small ranges at
- * random offsets; Capacitor's own file server sends the right headers but always starts at byte 0.
- * The file is stored uncompressed in the APK (build.gradle noCompress), so a range is a seek, not an inflate.
+ * Serves byte ranges of the bundled offline map (data/israel.pmtiles, about 96 MB). The map reader asks for small
+ * ranges at random offsets, one per tile.
+ *
+ * How the WebView treats a range request answered by shouldInterceptRequest (seen on Android 16, WebView 133):
+ * it checks the range against stream.available(), skip()s the stream to the first byte, then reads until the
+ * stream ends. So the stream returned here looks like the whole file to available() and skip(), and ends right
+ * after the last requested byte; otherwise every tile would read the rest of the 96 MB.
+ * The file is stored uncompressed in the APK (build.gradle noCompress), so skip() is a seek.
  */
 class MapRangeClient extends BridgeWebViewClient {
     private static final String TAG = "Geoformation";
@@ -46,13 +52,9 @@ class MapRangeClient extends BridgeWebViewClient {
                 from = Long.parseLong(m.group(1));
                 if (!m.group(2).isEmpty()) to = Math.min(total - 1, Long.parseLong(m.group(2)));
             }
-            if (from > to) return error(416, "Range Not Satisfiable", total);
-            FileInputStream in = fd.createInputStream();
-            long skipped = 0;
-            while (skipped < from) {
-                long n = in.skip(from - skipped);
-                if (n <= 0) throw new IOException("could not seek to " + from);
-                skipped += n;
+            if (from > to) {
+                fd.close();
+                return error(416, "Range Not Satisfiable", total);
             }
             Map<String, String> headers = new HashMap<>();
             headers.put("Accept-Ranges", "bytes");
@@ -61,7 +63,7 @@ class MapRangeClient extends BridgeWebViewClient {
             boolean partial = range != null;
             if (partial) headers.put("Content-Range", "bytes " + from + "-" + to + "/" + total);
             return new WebResourceResponse("application/octet-stream", null, partial ? 206 : 200, partial ? "Partial Content" : "OK",
-                headers, new Limited(in, to - from + 1));
+                headers, new RangeStream(fd, to));
         } catch (IOException e) {
             Log.w(TAG, "offline map read failed: " + e.getMessage());
             return error(404, "Not Found", -1);
@@ -78,32 +80,59 @@ class MapRangeClient extends BridgeWebViewClient {
     private static WebResourceResponse error(int code, String reason, long total) {
         Map<String, String> headers = new HashMap<>();
         if (total >= 0) headers.put("Content-Range", "bytes */" + total);
-        return new WebResourceResponse("text/plain", "utf-8", code, reason, headers, new java.io.ByteArrayInputStream(new byte[0]));
+        return new WebResourceResponse("text/plain", "utf-8", code, reason, headers, new ByteArrayInputStream(new byte[0]));
     }
 
-    /** Ends the stream after `left` bytes. */
-    private static final class Limited extends FilterInputStream {
-        private long left;
+    /** The asset from its first byte: available() and skip() see the whole file, reading ends after byte `last`. */
+    static final class RangeStream extends InputStream {
+        private final AssetFileDescriptor fd;
+        private final FileInputStream in;
+        private final FileChannel channel;
+        private final long start, length, last;
+        private long pos = 0; // offset within the asset
 
-        Limited(InputStream in, long left) {
-            super(in);
-            this.left = left;
+        RangeStream(AssetFileDescriptor fd, long last) throws IOException {
+            this.fd = fd;
+            this.in = new FileInputStream(fd.getFileDescriptor());
+            this.channel = in.getChannel();
+            this.start = fd.getStartOffset();
+            this.length = fd.getLength();
+            this.last = last;
+            channel.position(start);
+        }
+
+        @Override
+        public int available() {
+            return (int) Math.min(Integer.MAX_VALUE, length - pos);
+        }
+
+        @Override
+        public long skip(long n) throws IOException {
+            long to = Math.max(0, Math.min(length, pos + n));
+            long done = to - pos;
+            pos = to;
+            channel.position(start + pos);
+            return done;
         }
 
         @Override
         public int read() throws IOException {
-            if (left <= 0) return -1;
-            int b = super.read();
-            if (b >= 0) left--;
-            return b;
+            byte[] one = new byte[1];
+            return read(one, 0, 1) == 1 ? one[0] & 0xff : -1;
         }
 
         @Override
         public int read(byte[] buf, int off, int len) throws IOException {
-            if (left <= 0) return -1;
-            int n = super.read(buf, off, (int) Math.min(len, left));
-            if (n > 0) left -= n;
+            if (pos > last) return -1;
+            int n = in.read(buf, off, (int) Math.min(len, last - pos + 1));
+            if (n > 0) pos += n;
             return n;
+        }
+
+        @Override
+        public void close() throws IOException {
+            in.close();
+            fd.close();
         }
     }
 }
