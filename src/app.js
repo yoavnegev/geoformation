@@ -7,6 +7,7 @@ import { renderResult, esc } from './render.js';
 import { STRINGS, defaultLang } from './i18n.js';
 import { decodeDem, elevationAt, demResolutionM } from './dem.js';
 import { renderTile } from './hillshade.js';
+import { contourTile, stepFor } from './contours.js';
 
 const GSI = 'https://egozi.gsi.gov.il/arcgis/rest/services/Hosted';
 const LAYER_FILES = ['geo50k', 'geo200k', 'sheets', 'groups', 'litho', 'hydro', 'faults50k', 'faults200k', 'activeFaults', 'dips'];
@@ -154,7 +155,7 @@ function dipIcon({ diptype, azimuth, dip }) {
 function initMap(raw) {
   const map = L.map('map', { preferCanvas: true, zoomControl: true }).setView([31.4, 35.0], 8);
   // Panes, bottom to top: 1:200k geology (masked) < 1:50k geology < 1:50k faults < active faults < dips.
-  [['geo200k', 380], ['geo50k', 390], ['hillshade', 395], ['faults', 410], ['activeFaults', 420], ['dips', 610]].forEach(([n, z]) => {
+  [['geo200k', 380], ['geo50k', 390], ['hillshade', 395], ['contours', 400], ['faults', 410], ['activeFaults', 420], ['dips', 610]].forEach(([n, z]) => {
     map.createPane(n).style.zIndex = z;
   });
   map.getPane('dips').style.pointerEvents = 'none';
@@ -300,6 +301,19 @@ function initMap(raw) {
   const hillshade = new HillshadeLayer({ pane: 'hillshade', maxNativeZoom: 14, maxZoom: 19, minZoom: 7 });
   hillshade.on('add', () => startHillshade(() => hillshade.redraw()));
 
+  // ---- contour lines from the same grid: 20 m, every 100 m bold and labelled (50 m at zoom 12, where 20 m crowds) ----
+  const ContourLayer = L.GridLayer.extend({
+    createTile(coords) {
+      const tile = L.DomUtil.create('canvas');
+      const px = Math.min(2, window.devicePixelRatio || 1);
+      tile.width = tile.height = 256 * px;
+      if (state.dem) drawContours(tile.getContext('2d'), px, coords);
+      return tile;
+    },
+  });
+  const contours = new ContourLayer({ pane: 'contours', minZoom: 12, maxZoom: 19 });
+  contours.on('add', () => { if (!state.dem) demWaiters.push(() => contours.redraw()); });
+
   const sheets = L.geoJSON(raw.sheets, {
     interactive: false, style: { fill: false, color: '#5b3a1e', weight: 1.5, dashArray: '4 4' },
   });
@@ -310,9 +324,10 @@ function initMap(raw) {
     'Active faults (GSI 2025)': activeFaults,
     'Dip & strike (zoom in)': dips,
     'Hillshade (offline)': hillshade,
+    'Contours 20 m (offline)': contours,
     'Sheet outlines': sheets,
   };
-  const defaults = { Geology: true, Faults: true, 'Active faults (GSI 2025)': true, 'Dip & strike (zoom in)': true, 'Hillshade (offline)': true, 'Sheet outlines': false };
+  const defaults = { Geology: true, Faults: true, 'Active faults (GSI 2025)': true, 'Dip & strike (zoom in)': true, 'Hillshade (offline)': true, 'Contours 20 m (offline)': true, 'Sheet outlines': false };
   prefs.overlays = { ...defaults, ...prefs.overlays };
   for (const [name, layer] of Object.entries(overlays)) if (prefs.overlays[name]) layer.addTo(map);
   const onOverlay = (on) => (e) => {
@@ -595,6 +610,53 @@ async function checkForGsiUpdate(meta) {
     }
   } catch (err) {
     console.warn('[geoformation] freshness check failed', err.message);
+  }
+}
+
+// ---- contours: drawn per tile on the main thread (a few ms a tile) ----
+function drawContours(ctx, px, { x, y, z }) {
+  const interval = z <= 12 ? 50 : 20;
+  const lines = contourTile(state.dem, z, x, y, { interval, step: stepFor(state.dem, z) });
+  ctx.scale(px, px);
+  ctx.lineJoin = ctx.lineCap = 'round';
+  ctx.strokeStyle = '#7a4a1e';
+  for (const { level, segs } of lines) {
+    const index = level % 100 === 0;
+    ctx.globalAlpha = index ? 0.9 : 0.7;
+    ctx.lineWidth = index ? 1.4 : 0.8;
+    ctx.beginPath();
+    for (let i = 0; i < segs.length; i += 4) { ctx.moveTo(segs[i], segs[i + 1]); ctx.lineTo(segs[i + 2], segs[i + 3]); }
+    ctx.stroke();
+  }
+  // One label per bold line per tile, on its segment nearest the tile centre, kept off the edges so it is not cut.
+  ctx.globalAlpha = 1;
+  ctx.font = '600 10px system-ui, sans-serif';
+  ctx.textAlign = 'center';
+  ctx.textBaseline = 'middle';
+  const placed = [];
+  for (const { level, segs } of lines) {
+    if (level % 100 !== 0) continue;
+    let best = -1, bestD = Infinity;
+    for (let i = 0; i < segs.length; i += 4) {
+      const mx = (segs[i] + segs[i + 2]) / 2, my = (segs[i + 1] + segs[i + 3]) / 2;
+      if (mx < 24 || mx > 232 || my < 12 || my > 244) continue;
+      if (placed.some(([px2, py2]) => (mx - px2) ** 2 + (my - py2) ** 2 < 36 ** 2)) continue; // keep labels apart on steep slopes
+      const d = (mx - 128) ** 2 + (my - 128) ** 2;
+      if (d < bestD) { bestD = d; best = i; }
+    }
+    if (best < 0) continue;
+    placed.push([(segs[best] + segs[best + 2]) / 2, (segs[best + 1] + segs[best + 3]) / 2]);
+    let ang = Math.atan2(segs[best + 3] - segs[best + 1], segs[best + 2] - segs[best]);
+    if (ang > Math.PI / 2) ang -= Math.PI; else if (ang < -Math.PI / 2) ang += Math.PI;
+    ctx.save();
+    ctx.translate((segs[best] + segs[best + 2]) / 2, (segs[best + 1] + segs[best + 3]) / 2);
+    ctx.rotate(ang);
+    ctx.lineWidth = 3;
+    ctx.strokeStyle = 'rgba(255,255,255,0.9)';
+    ctx.strokeText(String(level), 0, 0);
+    ctx.fillStyle = '#5b3410';
+    ctx.fillText(String(level), 0, 0);
+    ctx.restore();
   }
 }
 

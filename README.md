@@ -40,6 +40,7 @@ The same app, packaged with Capacitor (`android/`), with the data and an **offli
 
 - **Offline map:** OpenStreetMap data in the Protomaps basemap, cut to Israel (bbox 34.15,29.4,36.0,33.45) up to zoom 14, about 96 MB. Shown with `vendor/protomaps-leaflet`. The web version never downloads it: the layer appears only when `data/israel.pmtiles` exists. The map file is stored uncompressed in the APK, and `MapRangeClient.java` serves its byte ranges: the Android WebView skips a returned stream to the start of the range itself and then reads to the end of the stream, so the stream must look like the whole file yet stop after the last requested byte (see the comment there).
 - **Hillshade:** `src/hillshade.js` shades the elevation grid the app already has (no download), in a worker. On the web too.
+- **Contours:** `src/contours.js` draws 20 m contour lines (bold and labelled every 100 m; 50 m at zoom 12) from the same grid, per tile. The grid is ~65 m, so lines are general. On the web too.
 - **Elevation file:** Android's build tools unpack `.gz` assets, so the app loads `data/dem.bin` where the web loads `data/dem.bin.gz`.
 - **Online badge:** `MainActivity` tells the WebView when the network comes and goes; without it `navigator.onLine` stays true in airplane mode.
 - **Build:**
