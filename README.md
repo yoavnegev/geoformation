@@ -35,6 +35,21 @@ node --test test/*.test.js      # unit + data-integrity tests
 ```
 Bump `VERSION` in `sw.js` after changing app files, so installed copies pick up the new version.
 
+## Android app (APK)
+The same app, packaged with Capacitor (`android/`), with the data and an **offline map of Israel** inside, so the phone cannot evict them. Installed from the APK file directly, not from Google Play.
+
+- **Offline map:** OpenStreetMap data in the Protomaps basemap, cut to Israel (bbox 34.15,29.4,36.0,33.45) up to zoom 14, about 96 MB. Shown with `vendor/protomaps-leaflet`. The web version never downloads it: the layer appears only when `data/israel.pmtiles` exists. The map file is stored uncompressed in the APK, and `MapRangeClient.java` serves its byte ranges: the Android WebView skips a returned stream to the start of the range itself and then reads to the end of the stream, so the stream must look like the whole file yet stop after the last requested byte (see the comment there).
+- **Hillshade:** `src/hillshade.js` shades the elevation grid the app already has (no download), in a worker. On the web too.
+- **Contours:** `src/contours.js` draws 20 m contour lines (bold and labelled every 100 m; 50 m at zoom 12) from the same grid, per tile. The grid is ~65 m, so lines are general. On the web too.
+- **Place search:** `data/places.json` holds names (Hebrew and English) of towns, peaks, wadis, reserves, sites and trails, extracted from the offline map (OpenStreetMap data, ODbL). Rebuild with `node scripts/build-places.mjs` after replacing the map file. On the web too.
+- **Elevation file:** Android's build tools unpack `.gz` assets, so the app loads `data/dem.bin` where the web loads `data/dem.bin.gz`.
+- **Online badge:** `MainActivity` tells the WebView when the network comes and goes; without it `navigator.onLine` stays true in airplane mode.
+- **Build:**
+  1. Once: JDK 21 and the Android SDK (`brew install openjdk@21 && brew install --cask android-commandlinetools`, then `sdkmanager "platform-tools" "platforms;android-37" "build-tools;37.0.0"`), and a signing key: `keytool -genkeypair -keystore ~/.geoformation/release.keystore -alias geoformation -keyalg RSA -keysize 4096 -validity 10000`. **Back up the key and its password: without them no update can be installed over the app.**
+  2. The map: `pmtiles extract https://build.protomaps.com/<YYYYMMDD>.pmtiles build/map/israel.pmtiles --bbox=34.15,29.4,36.0,33.45 --maxzoom=14` (a build date from https://build-metadata.protomaps.dev/builds.json).
+  3. `npm ci && GEOFORMATION_KEYSTORE_PASS=... npm run apk` gives `build/geoformation-1.<n>.apk`.
+- **Updates:** a new APK installs over the old one when it is signed with the same key and has a higher version (the version counts git commits).
+
 ## Disclaimer & citation (GSI terms)
 > גיליונות המפה הגיאולוגית בקנ"מ 1:50,000 של ישראל נוצרו בידי מחברים שונים, בגישות שונות, במהלך 50 השנים האחרונות. המפה הגיאולוגית מתעדכנת מעת לעת ועל המשתמש לוודא שברשותו המידע העדכני.
 

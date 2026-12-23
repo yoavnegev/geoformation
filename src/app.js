@@ -6,17 +6,23 @@ import { parseCoords, inIsraelBBox } from './geo.js';
 import { renderResult, esc } from './render.js';
 import { STRINGS, defaultLang } from './i18n.js';
 import { decodeDem, elevationAt, demResolutionM } from './dem.js';
+import { renderTile } from './hillshade.js';
+import { contourTile, stepFor } from './contours.js';
+import { indexPlaces, searchPlaces, zoomFor } from './places.js';
 
 const GSI = 'https://egozi.gsi.gov.il/arcgis/rest/services/Hosted';
 const LAYER_FILES = ['geo50k', 'geo200k', 'sheets', 'groups', 'litho', 'hydro', 'faults50k', 'faults200k', 'activeFaults', 'dips'];
 const MOVE_THRESHOLD_M = 15; // re-identify while tracking only after real movement
 const MIN_ZOOM_50K = 10; // below this the 1:200k layer is shown alone
 const PREFS_KEY = 'geoformation.prefs';
-const prefs = { base: 'Street map', geoOpacity: 0.8, faultRadiusM: 1000, lang: defaultLang(navigator.language), ...JSON.parse(localStorage.getItem(PREFS_KEY) || '{}') };
+const prefs = { base: null, geoOpacity: 0.8, faultRadiusM: 1000, lang: defaultLang(navigator.language), ...JSON.parse(localStorage.getItem(PREFS_KEY) || '{}') };
 const T = () => STRINGS[prefs.lang] ?? STRINGS.en;
 const savePrefs = () => localStorage.setItem(PREFS_KEY, JSON.stringify(prefs));
 
 const $ = (id) => document.getElementById(id);
+// Inside the Android app (Capacitor): files are bundled, so no service worker; the offline map file may be present.
+const NATIVE = !!window.Capacitor?.isNativePlatform?.();
+const OFFLINE_MAP = 'data/israel.pmtiles';
 const resultEl = $('result');
 const state = { peek: null, columns: null, columns200k: null, dem: null, gpsAltitude: null, layers: null, guide: null, styles: null, meta: null, map: null, tracking: false, follow: true, watchId: null, lastFix: null, pickMarker: null };
 
@@ -56,6 +62,7 @@ function applyLanguage() {
   $('btn-locate').textContent = state.tracking ? t.tracking : t.myLocation;
   $('coord-go').textContent = t.go;
   $('coord-input').setAttribute('aria-label', t.coordsLabel);
+  $('coord-input').placeholder = t.searchPlaceholder;
   $('btn-lang').textContent = t.langToggle;
   $('btn-lang').title = t.langToggleTitle;
   $('footer-summary').textContent = t.footerSummary;
@@ -150,10 +157,11 @@ function dipIcon({ diptype, azimuth, dip }) {
 function initMap(raw) {
   const map = L.map('map', { preferCanvas: true, zoomControl: true }).setView([31.4, 35.0], 8);
   // Panes, bottom to top: 1:200k geology (masked) < 1:50k geology < 1:50k faults < active faults < dips.
-  [['geo200k', 380], ['geo50k', 390], ['faults', 410], ['activeFaults', 420], ['dips', 610]].forEach(([n, z]) => {
+  [['geo200k', 380], ['geo50k', 390], ['hillshade', 395], ['contours', 400], ['faults', 410], ['activeFaults', 420], ['dips', 610]].forEach(([n, z]) => {
     map.createPane(n).style.zIndex = z;
   });
   map.getPane('dips').style.pointerEvents = 'none';
+  map.getPane('hillshade').classList.add('hillshade-pane');
 
   // Base maps need a connection; tiles already viewed are cached by sw.js for offline use.
   const bases = {
@@ -168,7 +176,19 @@ function initMap(raw) {
     }),
     'No base map': L.layerGroup(),
   };
-  (bases[prefs.base] ?? bases['Street map']).addTo(map);
+  // Vector map of Israel from OpenStreetMap (Protomaps build), bundled in the app: works with no connection.
+  // Its place names follow the app language, so it is rebuilt when the language changes.
+  const offlineMap = () => {
+    const lang = prefs.lang === 'he' ? 'he' : 'en';
+    const layer = protomapsL.leafletLayer({
+      url: OFFLINE_MAP, flavor: 'light', lang, maxDataZoom: 14,
+      attribution: '<a href="https://protomaps.com">Protomaps</a> © <a href="https://openstreetmap.org/copyright">OpenStreetMap</a>',
+    });
+    layer.geoLang = lang;
+    return layer;
+  };
+  if (state.offlineMap) bases['Offline map (Israel)'] = offlineMap();
+  (bases[prefs.base] ?? bases[state.offlineMap ? 'Offline map (Israel)' : 'Street map']).addTo(map);
   map.on('baselayerchange', (e) => {
     prefs.base = idOfLabel(e.name);
     savePrefs();
@@ -271,6 +291,31 @@ function initMap(raw) {
     }
   };
 
+  // ---- hillshade from the offline elevation grid: works without a connection ----
+  const HillshadeLayer = L.GridLayer.extend({
+    createTile(coords) {
+      const tile = L.DomUtil.create('canvas');
+      tile.width = tile.height = 256;
+      if (state.shade) tile.getContext('2d').putImageData(new ImageData(renderTile(state.shade, state.dem, coords.z, coords.x, coords.y), 256, 256), 0, 0);
+      return tile;
+    },
+  });
+  const hillshade = new HillshadeLayer({ pane: 'hillshade', maxNativeZoom: 14, maxZoom: 19, minZoom: 7 });
+  hillshade.on('add', () => startHillshade(() => hillshade.redraw()));
+
+  // ---- contour lines from the same grid: 20 m, every 100 m bold and labelled (50 m at zoom 12, where 20 m crowds) ----
+  const ContourLayer = L.GridLayer.extend({
+    createTile(coords) {
+      const tile = L.DomUtil.create('canvas');
+      const px = Math.min(2, window.devicePixelRatio || 1);
+      tile.width = tile.height = 256 * px;
+      if (state.dem) drawContours(tile.getContext('2d'), px, coords);
+      return tile;
+    },
+  });
+  const contours = new ContourLayer({ pane: 'contours', minZoom: 12, maxZoom: 19 });
+  contours.on('add', () => { if (!state.dem) demWaiters.push(() => contours.redraw()); });
+
   const sheets = L.geoJSON(raw.sheets, {
     interactive: false, style: { fill: false, color: '#5b3a1e', weight: 1.5, dashArray: '4 4' },
   });
@@ -280,9 +325,11 @@ function initMap(raw) {
     Faults: faults,
     'Active faults (GSI 2025)': activeFaults,
     'Dip & strike (zoom in)': dips,
+    'Hillshade (offline)': hillshade,
+    'Contours 20 m (offline)': contours,
     'Sheet outlines': sheets,
   };
-  const defaults = { Geology: true, Faults: true, 'Active faults (GSI 2025)': true, 'Dip & strike (zoom in)': true, 'Sheet outlines': false };
+  const defaults = { Geology: true, Faults: true, 'Active faults (GSI 2025)': true, 'Dip & strike (zoom in)': true, 'Hillshade (offline)': true, 'Contours 20 m (offline)': true, 'Sheet outlines': false };
   prefs.overlays = { ...defaults, ...prefs.overlays };
   for (const [name, layer] of Object.entries(overlays)) if (prefs.overlays[name]) layer.addTo(map);
   const onOverlay = (on) => (e) => {
@@ -296,6 +343,11 @@ function initMap(raw) {
   map.on('overlayremove', onOverlay(false));
   // Layer names are stable ids (also the saved-prefs keys); the control shows them translated.
   state.relabelLayers = () => {
+    const old = bases['Offline map (Israel)'];
+    if (old && old.geoLang !== (prefs.lang === 'he' ? 'he' : 'en')) {
+      bases['Offline map (Israel)'] = offlineMap();
+      if (map.hasLayer(old)) { map.removeLayer(old); bases['Offline map (Israel)'].addTo(map); }
+    }
     state.layerControl?.remove();
     const tr = (obj) => Object.fromEntries(Object.entries(obj).map(([id, layer]) => [T().layers[id] ?? id, layer]));
     state.layerControl = L.control.layers(tr(bases), tr(overlays), { collapsed: true }).addTo(map);
@@ -536,16 +588,73 @@ $('btn-locate').addEventListener('click', () => {
   stopTracking();
 });
 
-$('coord-form').addEventListener('submit', (e) => {
+$('coord-form').addEventListener('submit', async (e) => {
   e.preventDefault();
-  const c = parseCoords($('coord-input').value);
-  if (!c) {
-    showMessage(esc(T().badCoords), 'error');
+  const text = $('coord-input').value;
+  const c = parseCoords(text);
+  if (c) {
+    hidePlaces();
+    stopFollow();
+    identifyAt(c.lat, c.lon, { source: 'typed', pan: true });
     return;
   }
-  stopFollow();
-  identifyAt(c.lat, c.lon, { source: 'typed', pan: true });
+  // Not coordinates: go to the top place match.
+  const [first] = searchPlaces(await placeIndex(), text, 1);
+  if (first) goToPlace(first);
+  else showMessage(esc(/\d/.test(text) ? T().badCoords : T().noPlace(text.trim())), 'error');
 });
+
+// ---- place search: offline list of names from the map, loaded on first use ----
+let placesPromise = null;
+function placeIndex() {
+  placesPromise ??= getJson('data/places.json')
+    .then((rows) => { console.info('[geoformation] places loaded', { n: rows.length }); return indexPlaces(rows); })
+    .catch((err) => { console.warn('[geoformation] places failed', err.message); placesPromise = null; return []; });
+  return placesPromise;
+}
+const PLACE_ICON = { town: '🏘️', peak: '⛰️', water: '💧', nature: '🌳', site: '🏛️', trail: '🥾' };
+let placeResults = [];
+function hidePlaces() {
+  $('place-list').hidden = true;
+  $('coord-input').setAttribute('aria-expanded', 'false');
+}
+function goToPlace(p) {
+  hidePlaces();
+  $('coord-input').value = (prefs.lang === 'he' ? p.he || p.en : p.en || p.he);
+  $('coord-input').blur();
+  console.info('[geoformation] place chosen', { name: p.he || p.en, group: p.group });
+  stopFollow();
+  identifyAt(p.lat, p.lon, { source: 'typed' });
+  // After the result card opens: it shortens the map, which would leave the place off-centre.
+  requestAnimationFrame(() => { state.map.invalidateSize(); state.map.setView([p.lat, p.lon], zoomFor(p.group)); });
+}
+async function showPlaces() {
+  const text = $('coord-input').value;
+  if (parseCoords(text) || text.trim().length < 2) return hidePlaces();
+  const index = await placeIndex();
+  if ($('coord-input').value !== text) return; // typed on while the list loaded
+  placeResults = searchPlaces(index, text, 8);
+  const list = $('place-list');
+  list.innerHTML = placeResults.map((p, i) => {
+    const main = prefs.lang === 'he' ? p.he || p.en : p.en || p.he;
+    const other = main === p.he ? p.en : p.he;
+    const near = prefs.lang === 'he' ? p.nearHe || p.nearEn : p.nearEn || p.nearHe;
+    const sub = [other, near && near !== main ? T().near(near) : ''].filter(Boolean).join(' · ');
+    return `<li role="option" data-i="${i}"><span class="pi">${PLACE_ICON[p.group] ?? '📍'}</span><span class="pn">${esc(main)}</span>${sub ? `<span class="po">${esc(sub)}</span>` : ''}</li>`;
+  }).join('');
+  list.hidden = !placeResults.length;
+  $('coord-input').setAttribute('aria-expanded', String(!list.hidden));
+}
+$('coord-input').addEventListener('input', showPlaces);
+$('coord-input').addEventListener('focus', () => { placeIndex(); showPlaces(); });
+$('coord-input').addEventListener('keydown', (e) => { if (e.key === 'Escape') hidePlaces(); });
+// click, not pointerdown: hiding the list mid-tap lets the click through to the map, which then picks another point.
+$('place-list').addEventListener('click', (e) => {
+  const li = e.target.closest('li[data-i]');
+  if (!li) return;
+  goToPlace(placeResults[+li.dataset.i]);
+});
+document.addEventListener('pointerdown', (e) => { if (!e.target.closest('#coord-form')) hidePlaces(); });
 
 // ---- freshness vs GSI (online only) ----
 async function checkForGsiUpdate(meta) {
@@ -563,11 +672,81 @@ async function checkForGsiUpdate(meta) {
   }
 }
 
+// ---- contours: drawn per tile on the main thread (a few ms a tile) ----
+function drawContours(ctx, px, { x, y, z }) {
+  const interval = z <= 12 ? 50 : 20;
+  const lines = contourTile(state.dem, z, x, y, { interval, step: stepFor(state.dem, z) });
+  ctx.scale(px, px);
+  ctx.lineJoin = ctx.lineCap = 'round';
+  ctx.strokeStyle = '#7a4a1e';
+  for (const { level, segs } of lines) {
+    const index = level % 100 === 0;
+    ctx.globalAlpha = index ? 0.9 : 0.7;
+    ctx.lineWidth = index ? 1.4 : 0.8;
+    ctx.beginPath();
+    for (let i = 0; i < segs.length; i += 4) { ctx.moveTo(segs[i], segs[i + 1]); ctx.lineTo(segs[i + 2], segs[i + 3]); }
+    ctx.stroke();
+  }
+  // One label per bold line per tile, on its segment nearest the tile centre, kept off the edges so it is not cut.
+  ctx.globalAlpha = 1;
+  ctx.font = '600 10px system-ui, sans-serif';
+  ctx.textAlign = 'center';
+  ctx.textBaseline = 'middle';
+  const placed = [];
+  for (const { level, segs } of lines) {
+    if (level % 100 !== 0) continue;
+    let best = -1, bestD = Infinity;
+    for (let i = 0; i < segs.length; i += 4) {
+      const mx = (segs[i] + segs[i + 2]) / 2, my = (segs[i + 1] + segs[i + 3]) / 2;
+      if (mx < 24 || mx > 232 || my < 12 || my > 244) continue;
+      if (placed.some(([px2, py2]) => (mx - px2) ** 2 + (my - py2) ** 2 < 36 ** 2)) continue; // keep labels apart on steep slopes
+      const d = (mx - 128) ** 2 + (my - 128) ** 2;
+      if (d < bestD) { bestD = d; best = i; }
+    }
+    if (best < 0) continue;
+    placed.push([(segs[best] + segs[best + 2]) / 2, (segs[best + 1] + segs[best + 3]) / 2]);
+    let ang = Math.atan2(segs[best + 3] - segs[best + 1], segs[best + 2] - segs[best]);
+    if (ang > Math.PI / 2) ang -= Math.PI; else if (ang < -Math.PI / 2) ang += Math.PI;
+    ctx.save();
+    ctx.translate((segs[best] + segs[best + 2]) / 2, (segs[best + 1] + segs[best + 3]) / 2);
+    ctx.rotate(ang);
+    ctx.lineWidth = 3;
+    ctx.strokeStyle = 'rgba(255,255,255,0.9)';
+    ctx.strokeText(String(level), 0, 0);
+    ctx.fillStyle = '#5b3410';
+    ctx.fillText(String(level), 0, 0);
+    ctx.restore();
+  }
+}
+
+// ---- hillshade: computed once in a worker, when the layer is first shown and the grid has loaded ----
+let shadeWaiters = null;
+function startHillshade(onReady) {
+  if (state.shade) return onReady();
+  if (shadeWaiters) return shadeWaiters.push(onReady);
+  shadeWaiters = [onReady];
+  const run = () => {
+    const worker = new Worker(new URL('./hillshade-worker.js', import.meta.url), { type: 'module' });
+    worker.onmessage = (e) => {
+      state.shade = e.data.shade;
+      console.info('[geoformation] hillshade ready', { ms: e.data.ms });
+      worker.terminate();
+      shadeWaiters.forEach((f) => f());
+    };
+    worker.onerror = (e) => console.warn('[geoformation] hillshade failed', e.message);
+    const { z, x0, y0, w, h, grid } = state.dem;
+    worker.postMessage({ z, x0, y0, w, h, grid });
+  };
+  if (state.dem) run(); else demWaiters.push(run);
+}
+const demWaiters = [];
+
 // ---- elevation ----
 async function loadDem() {
   const t0 = performance.now();
   try {
-    const res = await fetch('data/dem.bin.gz');
+    // Android's build tools unpack .gz assets, so the app ships dem.bin; the web serves the gzipped file.
+    const res = await fetch(NATIVE ? 'data/dem.bin' : 'data/dem.bin.gz');
     if (!res.ok) throw new Error(`HTTP ${res.status}`);
     // Pre-gzipped file (see scripts/fetch-dem.mjs). Inflate only if the server didn't already (gzip magic 1f 8b).
     let buf = await res.arrayBuffer();
@@ -577,6 +756,7 @@ async function loadDem() {
     }
     state.dem = decodeDem(buf);
     console.info('[geoformation] elevation grid loaded', { ms: Math.round(performance.now() - t0), w: state.dem.w, h: state.dem.h, z: state.dem.z });
+    demWaiters.splice(0).forEach((f) => f());
     // A lookup made before the grid arrived has no elevation; redraw it now.
     const q = state.lastQuery;
     if (q) identifyAt(q.lat, q.lon, { accuracyM: q.accuracyM, source: q.source, keepPeek: true });
@@ -589,7 +769,7 @@ async function loadDem() {
 // A new version (new sw.js) installs in the background and takes over. Reload into it right away
 // unless the user is looking at a result; then offer a one-tap reload instead.
 function registerServiceWorker() {
-  if (!('serviceWorker' in navigator)) return;
+  if (NATIVE || !('serviceWorker' in navigator)) return;
   const hadController = !!navigator.serviceWorker.controller;
   navigator.serviceWorker.register('sw.js', { updateViaCache: 'none' }).then(
     (reg) => {
@@ -614,6 +794,27 @@ function registerServiceWorker() {
   });
 }
 
+// ---- offline base map: only where the file is bundled (the Android app), never downloaded on the web ----
+async function findOfflineMap() {
+  try {
+    const res = await fetch(OFFLINE_MAP, { headers: { Range: 'bytes=0-6' } });
+    const head = res.ok ? new TextDecoder().decode((await res.arrayBuffer()).slice(0, 7)) : '';
+    if (head !== 'PMTiles') return false;
+    await new Promise((ok, fail) => {
+      const tag = document.createElement('script');
+      tag.src = 'vendor/protomaps-leaflet/protomaps-leaflet.js';
+      tag.onload = ok;
+      tag.onerror = () => fail(new Error('map renderer missing'));
+      document.head.append(tag);
+    });
+    console.info('[geoformation] offline map found', { ranges: res.status === 206 });
+    return true;
+  } catch (err) {
+    console.warn('[geoformation] offline map unavailable', err.message);
+    return false;
+  }
+}
+
 // ---- boot ----
 async function main() {
   updateNet();
@@ -626,6 +827,7 @@ async function main() {
     Object.assign(state, { layers: data.layers, guide: data.guide, styles: data.styles, meta: data.meta });
     state.columns = buildSheetColumns(data.raw.geo50k.features, (code) => guideAge('geo50k', code));
     state.columns200k = new Map();
+    state.offlineMap = await findOfflineMap();
     state.map = initMap(data.raw);
     setDataDate();
     showMessage(esc(T().hint));

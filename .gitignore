@@ -7,3 +7,7 @@ build/ids.txt
 .DS_Store
 build/raw/
 build/*.log
+build/map/
+build/www/
+node_modules/
+build/*.apk

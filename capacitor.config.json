@@ -1,0 +1,7 @@
+{
+  "appId": "io.github.yoavnegev.geoformation",
+  "appName": "Geoformation",
+  "webDir": "build/www",
+  "android": { "allowMixedContent": false },
+  "server": { "androidScheme": "https" }
+}

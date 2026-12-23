@@ -1,0 +1,17 @@
+{
+  "name": "geoformation",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node --test test/*.test.js",
+    "apk": "node scripts/build-apk.mjs"
+  },
+  "devDependencies": {
+    "@capacitor/android": "^9.2.0",
+    "@capacitor/cli": "^9.2.0",
+    "@capacitor/core": "^9.2.0",
+    "@mapbox/vector-tile": "^2.0.5",
+    "pbf": "^4.0.2",
+    "pmtiles": "^4.5.0"
+  }
+}
