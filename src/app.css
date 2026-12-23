@@ -17,7 +17,7 @@ body { display: flex; flex-direction: column; background: var(--sand); }
 .pill { font-size: .75rem; padding: 2px 8px; border-radius: 10px; background: rgba(255,255,255,.2); }
 .pill.offline { background: #c0392b; }
 
-.controls { display: flex; gap: 6px; padding: 8px; background: #fff; border-bottom: 1px solid #ddd; }
+.controls { position: relative; display: flex; gap: 6px; padding: 8px; background: #fff; border-bottom: 1px solid #ddd; }
 .controls input { flex: 1; min-width: 0; font-size: 16px; padding: 8px; border: 1px solid #bbb; border-radius: 6px; }
 .controls button { font-size: 15px; padding: 8px 10px; border: 1px solid #bbb; border-radius: 6px; background: #f3f3f3; white-space: nowrap; }
 .controls button.primary { background: var(--brown); color: #fff; border-color: var(--brown); }
@@ -98,3 +98,12 @@ button.link { border: 0; background: none; padding: 0; font: inherit; color: #b4
 @media (min-width: 900px) { .card-body { grid-template-columns: 150px 1fr; } .strat { max-height: 70vh; } }
 /* Hillshade multiplies onto everything below: white is no change, shadows darken map and geology alike. */
 .hillshade-pane { mix-blend-mode: multiply; opacity: 0.55; }
+
+/* place search suggestions, under the search box */
+.place-list { position: absolute; top: 100%; inset-inline: 8px; z-index: 1200; margin: 0; padding: 4px 0; list-style: none; background: #fff; border: 1px solid #bbb; border-radius: 6px; box-shadow: 0 4px 14px rgba(0,0,0,.18); max-height: 60vh; overflow-y: auto; }
+.place-list li { display: flex; align-items: baseline; gap: 8px; padding: 10px 12px; cursor: pointer; }
+.place-list li + li { border-top: 1px solid #eee; }
+.place-list li:active, .place-list li:hover { background: #f5efe6; }
+.place-list .pi { flex: none; }
+.place-list .pn { font-weight: 600; }
+.place-list .po { color: #777; font-size: 0.9em; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }

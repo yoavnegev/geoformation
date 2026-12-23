@@ -8,6 +8,7 @@ import { STRINGS, defaultLang } from './i18n.js';
 import { decodeDem, elevationAt, demResolutionM } from './dem.js';
 import { renderTile } from './hillshade.js';
 import { contourTile, stepFor } from './contours.js';
+import { indexPlaces, searchPlaces, zoomFor } from './places.js';
 
 const GSI = 'https://egozi.gsi.gov.il/arcgis/rest/services/Hosted';
 const LAYER_FILES = ['geo50k', 'geo200k', 'sheets', 'groups', 'litho', 'hydro', 'faults50k', 'faults200k', 'activeFaults', 'dips'];
@@ -61,6 +62,7 @@ function applyLanguage() {
   $('btn-locate').textContent = state.tracking ? t.tracking : t.myLocation;
   $('coord-go').textContent = t.go;
   $('coord-input').setAttribute('aria-label', t.coordsLabel);
+  $('coord-input').placeholder = t.searchPlaceholder;
   $('btn-lang').textContent = t.langToggle;
   $('btn-lang').title = t.langToggleTitle;
   $('footer-summary').textContent = t.footerSummary;
@@ -586,16 +588,73 @@ $('btn-locate').addEventListener('click', () => {
   stopTracking();
 });
 
-$('coord-form').addEventListener('submit', (e) => {
+$('coord-form').addEventListener('submit', async (e) => {
   e.preventDefault();
-  const c = parseCoords($('coord-input').value);
-  if (!c) {
-    showMessage(esc(T().badCoords), 'error');
+  const text = $('coord-input').value;
+  const c = parseCoords(text);
+  if (c) {
+    hidePlaces();
+    stopFollow();
+    identifyAt(c.lat, c.lon, { source: 'typed', pan: true });
     return;
   }
-  stopFollow();
-  identifyAt(c.lat, c.lon, { source: 'typed', pan: true });
+  // Not coordinates: go to the top place match.
+  const [first] = searchPlaces(await placeIndex(), text, 1);
+  if (first) goToPlace(first);
+  else showMessage(esc(/\d/.test(text) ? T().badCoords : T().noPlace(text.trim())), 'error');
 });
+
+// ---- place search: offline list of names from the map, loaded on first use ----
+let placesPromise = null;
+function placeIndex() {
+  placesPromise ??= getJson('data/places.json')
+    .then((rows) => { console.info('[geoformation] places loaded', { n: rows.length }); return indexPlaces(rows); })
+    .catch((err) => { console.warn('[geoformation] places failed', err.message); placesPromise = null; return []; });
+  return placesPromise;
+}
+const PLACE_ICON = { town: '🏘️', peak: '⛰️', water: '💧', nature: '🌳', site: '🏛️', trail: '🥾' };
+let placeResults = [];
+function hidePlaces() {
+  $('place-list').hidden = true;
+  $('coord-input').setAttribute('aria-expanded', 'false');
+}
+function goToPlace(p) {
+  hidePlaces();
+  $('coord-input').value = (prefs.lang === 'he' ? p.he || p.en : p.en || p.he);
+  $('coord-input').blur();
+  console.info('[geoformation] place chosen', { name: p.he || p.en, group: p.group });
+  stopFollow();
+  identifyAt(p.lat, p.lon, { source: 'typed' });
+  // After the result card opens: it shortens the map, which would leave the place off-centre.
+  requestAnimationFrame(() => { state.map.invalidateSize(); state.map.setView([p.lat, p.lon], zoomFor(p.group)); });
+}
+async function showPlaces() {
+  const text = $('coord-input').value;
+  if (parseCoords(text) || text.trim().length < 2) return hidePlaces();
+  const index = await placeIndex();
+  if ($('coord-input').value !== text) return; // typed on while the list loaded
+  placeResults = searchPlaces(index, text, 8);
+  const list = $('place-list');
+  list.innerHTML = placeResults.map((p, i) => {
+    const main = prefs.lang === 'he' ? p.he || p.en : p.en || p.he;
+    const other = main === p.he ? p.en : p.he;
+    const near = prefs.lang === 'he' ? p.nearHe || p.nearEn : p.nearEn || p.nearHe;
+    const sub = [other, near && near !== main ? T().near(near) : ''].filter(Boolean).join(' · ');
+    return `<li role="option" data-i="${i}"><span class="pi">${PLACE_ICON[p.group] ?? '📍'}</span><span class="pn">${esc(main)}</span>${sub ? `<span class="po">${esc(sub)}</span>` : ''}</li>`;
+  }).join('');
+  list.hidden = !placeResults.length;
+  $('coord-input').setAttribute('aria-expanded', String(!list.hidden));
+}
+$('coord-input').addEventListener('input', showPlaces);
+$('coord-input').addEventListener('focus', () => { placeIndex(); showPlaces(); });
+$('coord-input').addEventListener('keydown', (e) => { if (e.key === 'Escape') hidePlaces(); });
+// click, not pointerdown: hiding the list mid-tap lets the click through to the map, which then picks another point.
+$('place-list').addEventListener('click', (e) => {
+  const li = e.target.closest('li[data-i]');
+  if (!li) return;
+  goToPlace(placeResults[+li.dataset.i]);
+});
+document.addEventListener('pointerdown', (e) => { if (!e.target.closest('#coord-form')) hidePlaces(); });
 
 // ---- freshness vs GSI (online only) ----
 async function checkForGsiUpdate(meta) {

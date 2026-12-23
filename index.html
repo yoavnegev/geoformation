@@ -22,8 +22,9 @@
 
   <form id="coord-form" class="controls" autocomplete="off">
     <button type="button" id="btn-locate" class="primary" aria-pressed="false">📍 My location</button>
-    <input id="coord-input" dir="ltr" inputmode="text" placeholder="31.7683, 35.2137" aria-label="Coordinates (lat, lon)">
+    <input id="coord-input" dir="auto" inputmode="search" enterkeyhint="search" placeholder="Place or 31.7683, 35.2137" aria-label="Place name or coordinates" role="combobox" aria-autocomplete="list" aria-controls="place-list" aria-expanded="false">
     <button type="submit" id="coord-go">Go</button>
+    <ul id="place-list" class="place-list" role="listbox" hidden></ul>
   </form>
 
   <div id="banner" class="banner" hidden></div>
