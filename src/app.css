@@ -97,7 +97,6 @@ html[dir="rtl"] .faults { padding-inline-start: 18px; }
 button.link { border: 0; background: none; padding: 0; font: inherit; color: #b4470a; text-decoration: underline; cursor: pointer; }
 @media (min-width: 900px) { .card-body { grid-template-columns: 150px 1fr; } .strat { max-height: 70vh; } }
 /* Hillshade multiplies onto everything below: white is no change, shadows darken map and geology alike. */
-.hillshade-pane { mix-blend-mode: multiply; opacity: 0.55; }
 
 /* place search suggestions, under the search box */
 .place-list { position: absolute; top: 100%; inset-inline: 8px; z-index: 1200; margin: 0; padding: 4px 0; list-style: none; background: #fff; border: 1px solid #bbb; border-radius: 6px; box-shadow: 0 4px 14px rgba(0,0,0,.18); max-height: 60vh; overflow-y: auto; }

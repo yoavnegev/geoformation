@@ -42,11 +42,14 @@ export function shadeGrid(dem, zFactor = 1.5) {
 }
 
 /**
- * RGBA pixels (size*size*4) for map tile z/x/y: grey from the shade grid, transparent where there is no data.
+ * RGBA pixels (size*size*4) for map tile z/x/y: black shadows, transparent on flat ground and where there is no data.
  * Grid and tiles share Web Mercator pixel space, so a tile pixel maps to grid cells by a power of two.
  */
+// Drawn as black with varying opacity: the same result as multiplying the map by the shade at 55%, but without CSS
+// blending, which Safari ignores here (the shade then hides the map under it).
+const STRENGTH = 0.55;
 export function renderTile(shade, dem, z, x, y, size = 256) {
-  const px = new Uint8ClampedArray(size * size * 4);
+  const px = new Uint8ClampedArray(size * size * 4); // all zero: black, fully transparent
   const k = 2 ** (dem.z - z) * (256 / size); // grid cells per tile pixel
   for (let j = 0; j < size; j++) {
     const fy = (y * size + j + 0.5) * k - dem.y0 - 0.5;
@@ -61,8 +64,7 @@ export function renderTile(shade, dem, z, x, y, size = 256) {
       if (!s00 || !s10 || !s01 || !s11) continue;
       const v = (s00 * (1 - dx) + s10 * dx) * (1 - dy) + (s01 * (1 - dx) + s11 * dx) * dy;
       const p = (j * size + i) * 4;
-      px[p] = px[p + 1] = px[p + 2] = v;
-      px[p + 3] = 255;
+      px[p + 3] = (255 - v) * STRENGTH;
     }
   }
   return px;
