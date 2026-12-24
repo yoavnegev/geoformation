@@ -2,7 +2,7 @@
 // at install and served only from its own cache: files from different versions are never mixed
 // (mixing an old app.js with a new index.html broke loading after the Hebrew release).
 // Viewed map tiles are cached separately, cache-first.
-const VERSION = 'v11';
+const VERSION = 'v12';
 const APP_CACHE = `geoformation-app-${VERSION}`;
 const TILE_CACHE = 'geoformation-tiles';
 const MAX_TILES = 3000; // shared by all base maps; oldest evicted first
