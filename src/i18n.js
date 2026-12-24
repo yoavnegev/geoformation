@@ -120,7 +120,7 @@ export const STRINGS = {
     tracking: '📍 במעקב…',
     go: 'הצג',
     coordsLabel: 'שם מקום או קואורדינטות',
-    searchPlaceholder: 'מקום או 31.7683, 35.2137',
+    searchPlaceholder: 'מקום או \u206631.7683, 35.2137\u2069', // isolated: otherwise shown longitude first
     near: (town) => `ליד ${town}`,
     noPlace: (q) => `לא נמצא מקום בשם "${q}" ברשימה. נסו כתיב אחר, בעברית או באנגלית, או קואורדינטות.`,
     langToggle: 'EN',
