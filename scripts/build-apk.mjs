@@ -36,9 +36,9 @@ const version = `1.${commits}`;
 console.info('[apk] version', version, 'data', meta.fetched ?? meta.date ?? '');
 
 run('npx', ['cap', 'sync', 'android']);
+// The password goes through the environment: arguments show up in errors and in ps.
 const gradleArgs = ['assembleRelease', `-PversionName=${version}`, `-PversionCode=${commits}`,
-  `-Pandroid.injected.signing.store.file=${KEYSTORE}`, `-Pandroid.injected.signing.store.password=${process.env.GEOFORMATION_KEYSTORE_PASS}`,
-  '-Pandroid.injected.signing.key.alias=geoformation', `-Pandroid.injected.signing.key.password=${process.env.GEOFORMATION_KEYSTORE_PASS}`];
+  `-PkeystoreFile=${KEYSTORE}`];
 run('./gradlew', gradleArgs, { cwd: join(ROOT, 'android') });
 
 const out = join(ROOT, 'build', `geoformation-${version}.apk`);

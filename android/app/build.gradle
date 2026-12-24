@@ -27,8 +27,19 @@ android {
     androidResources {
         noCompress += ['pmtiles']
     }
+    signingConfigs {
+        release {
+            if (project.hasProperty('keystoreFile')) {
+                storeFile file(keystoreFile)
+                storePassword System.getenv('GEOFORMATION_KEYSTORE_PASS')
+                keyAlias 'geoformation'
+                keyPassword System.getenv('GEOFORMATION_KEYSTORE_PASS')
+            }
+        }
+    }
     buildTypes {
         release {
+            if (project.hasProperty('keystoreFile')) signingConfig signingConfigs.release
             minifyEnabled true
             proguardFiles getDefaultProguardFile('proguard-android-optimize.txt'), 'proguard-rules.pro'
         }
