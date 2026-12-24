@@ -9,6 +9,7 @@ import { fileURLToPath } from 'node:url';
 const DIR = dirname(fileURLToPath(import.meta.url));
 const URL_ = 'https://yoavnegev.github.io/geoformation/';
 const HOST = 'yoavnegev.github.io';
+const APK = 'https://github.com/yoavnegev/geoformation/releases/latest';
 const img = (f, type = 'png') => `data:image/${type === 'svg' ? 'svg+xml' : type};base64,${readFileSync(join(DIR, f)).toString('base64')}`;
 const ICON = img('../icons/icon-192.png');
 const QR = img('img/qr.svg', 'svg');
@@ -204,23 +205,24 @@ const T = {
       ['Allow location', 'Tap <b>📍 My location</b> and choose <b>While visiting the site</b> (or <b>Allow</b>). If you blocked it: long-press the app icon → <i>App info → Permissions → Location → Allow</i>.'],
     ],
     firstRun: `<b>Before a trip, on Wi-Fi:</b><ol>
-      <li>Open the app and wait until the map appears. This saves the whole geological map and the elevation data (about 17&nbsp;MB) on the phone; from then on they work with no reception.</li>
-      <li>Want a background map offline too? Choose it (street, topographic or satellite) and pan and zoom over the area you'll hike. Only areas you have viewed are saved, and only for that map.</li>
-      <li>Open the app on Wi-Fi again shortly before each trip, so it updates and keeps its saved data.</li></ol>`,
+      <li>Open the app and wait until the map appears. This saves the whole geological map and the elevation data (about 18&nbsp;MB) on the phone; from then on they work with no reception.</li>
+      <li>Tap <b>⬇️ Download the offline map (96&nbsp;MB)</b> under the map. It adds roads, towns and trails of the whole country with no reception. If it stops, tap <b>Continue</b>.</li>
+      <li>Open the app on Wi-Fi again shortly before each trip, so it updates, and check that the offline map is still there: phones may delete saved data when space runs low.</li></ol>`,
     note: 'The illustrations are simplified; screens may look slightly different on your phone or system version.',
     use: [
       ['📍 Where am I?', 'Tap <b>📍 My location</b>. A blue dot shows your position on the geological map, and the card below names the formation under your feet. The card updates as you walk; tap the button again to re-center.'],
-      ['👆 Any other point', 'Tap anywhere on the map, or type coordinates such as <b>31.7683, 35.2137</b> (degrees-minutes-seconds also work) and tap <b>Go</b>.'],
+      ['🔍 Any other place', 'Tap anywhere on the map, or type a name in the search box, in Hebrew or English: towns, peaks, streams, nature reserves, sites and trails. Search works offline. You can also type coordinates such as <b>31.7683, 35.2137</b> (degrees-minutes-seconds also work) and tap <b>Go</b>.'],
       ['🪨 What the card shows', '<b>Mapped by GSI</b> is the official Geological Survey of Israel map: formation, sheet and citation. <b>Faults within</b> lists the nearest faults (choose 250 m to 5 km) with type, distance and direction; active faults come first, in red. <b>Formation guide</b> adds age, rock types, fossils, thickness and environment; it summarises the scientific literature, is marked <b>unverified</b> and has not been checked by a geologist.'],
       ['📚 Stratigraphic column', 'The strip beside the card lists the formations of the map sheet you are on, youngest at the top, in the Geological Survey\'s own legend order. Yours is highlighted. Tap any unit to read its description, and <b>back</b> to return. Where there is no 1:50,000 map, it lists the area\'s 1:200,000 units by age.'],
       ['⛰ Elevation', 'Every result shows the elevation of the point, from a terrain model stored on the phone (~65 m grid), so it also works offline. Sharp peaks read 10–30 m low. While tracking, your phone\'s GPS altitude is shown next to it.'],
     ],
     use2: [
-      ['🗺 Map layers', 'The layers button (top right) chooses the background (street, topographic, satellite or none) and the layers on top: <b>Geology</b>, shown at 1:200,000 when zoomed out and at 1:50,000 when zoomed in (1:200,000 only where 1:50,000 is missing); <b>Faults</b> (dashed = concealed or inferred); <b>Active faults</b> in red; <b>Dip &amp; strike</b> from zoom 12, with the dip angle; and <b>sheet outlines</b>. The 🪨 slider makes the geology see-through.'],
+      ['🗺 Map layers', 'The layers button (top right) chooses the background (offline map, street, topographic, satellite or none) and the layers on top: <b>Geology</b>, shown at 1:200,000 when zoomed out and at 1:50,000 when zoomed in (1:200,000 only where 1:50,000 is missing); <b>Faults</b> (dashed = concealed or inferred); <b>Active faults</b> in red; <b>Dip &amp; strike</b> from zoom 12, with the dip angle; <b>Hillshade</b> and <b>Contours</b> (from zoom 12; every 20 m, bold every 100 m), which show the terrain; and <b>sheet outlines</b>. The 🪨 slider makes the geology see-through.'],
       ['🌐 עברית / English', 'The <b>עב / EN</b> button at the top switches the whole app, formation descriptions included, and remembers your choice. The app starts in Hebrew on phones set to Hebrew.'],
-      ['📶 Offline', 'Always offline: geology, faults, dip &amp; strike, formation details, the column, elevation and GPS. Background maps only for areas you viewed online, per map; elsewhere the background is blank under the geology. The phone keeps about 3,000 map tiles (a few hiking areas); the oldest are dropped first.'],
+      ['📶 Offline', 'Always offline: geology, faults, dip &amp; strike, formation details, the column, place search, elevation, contours, hillshade and GPS. After <b>Download the offline map</b> you also have roads, towns and trails for the whole country. If you closed the bar, the download is at the bottom of the page, under <b>Data source</b>; the map can be deleted there too. On iPhone, download it inside the app opened from the Home Screen, not in Safari. The other backgrounds work offline only for areas you already viewed.'],
       ['🎯 Near a contact', 'If the GPS accuracy is low and you are close to the boundary between two formations, the card also lists the other formations within the error range.'],
       ['🔄 Updates', 'The app updates itself when it has reception. If a bar says a new version is ready, tap <b>Reload</b>.'],
+      ['🤖 Android app file (APK), optional', `The same app as one file, with the offline map already inside (115&nbsp;MB). Most people do not need it: the version above updates itself, the file does not. On the phone, open <b>${APK}</b>, tap the <b>.apk</b> file, and when Android asks, allow your browser to install unknown apps. To update, install the newer file over the old one.`],
     ],
     useTitle2: 'Using Geoformation (continued)',
     disclaimer: 'Data: Geological Survey of Israel (GSI), 1:50,000 geological map; 1:200,000 where 1:50,000 is not available. The sheets were compiled by different authors, with different approaches, over the last 50 years, and the map is updated from time to time. Check that you have current information before relying on it. Citation: Geological Survey of Israel. Geological map at 1:50,000, Israel. The app is not an official GSI product and is not for safety or navigation decisions.',
@@ -251,23 +253,24 @@ const T = {
       ['מאשרים מיקום', 'לוחצים על <b>📍 המיקום שלי</b> ובוחרים <b>בזמן הביקור באתר</b> (או <b>אישור</b>). אם נחסם: לחיצה ארוכה על סמל האפליקציה ← <i>פרטי האפליקציה ← הרשאות ← מיקום ← אישור</i>.'],
     ],
     firstRun: `<b>לפני טיול, ב-Wi-Fi:</b><ol>
-      <li>פותחים את האפליקציה ומחכים שהמפה תופיע. כך כל המפה הגיאולוגית ונתוני הגובה (כ-17&nbsp;MB) נשמרים בטלפון, ומאותו רגע עובדים גם בלי קליטה.</li>
-      <li>רוצים גם מפת רקע בלי קליטה? בוחרים אותה (רחובות, טופוגרפית או לוויין) ומזיזים ומגדילים את המפה על אזור הטיול. נשמרים רק אזורים שצפיתם בהם, ורק במפה שבחרתם.</li>
-      <li>פותחים את האפליקציה שוב ב-Wi-Fi זמן קצר לפני כל טיול, כדי שתתעדכן ותשמור על הנתונים.</li></ol>`,
+      <li>פותחים את האפליקציה ומחכים שהמפה תופיע. כך כל המפה הגיאולוגית ונתוני הגובה (כ-18&nbsp;MB) נשמרים בטלפון, ומאותו רגע עובדים גם בלי קליטה.</li>
+      <li>לוחצים על <b>⬇️ הורדת המפה ללא רשת (96&nbsp;MB)</b> מתחת למפה. כך יש כבישים, יישובים ושבילים בכל הארץ גם בלי קליטה. אם ההורדה נעצרה, לוחצים על <b>המשך</b>.</li>
+      <li>פותחים את האפליקציה שוב ב-Wi-Fi זמן קצר לפני כל טיול, כדי שתתעדכן, ובודקים שהמפה ללא רשת עדיין שמורה: טלפונים עלולים למחוק נתונים כשנגמר המקום.</li></ol>`,
     note: 'האיורים מפושטים; המסכים בטלפון שלכם עשויים להיראות מעט אחרת, בהתאם לדגם ולגרסת המערכת.',
     use: [
       ['📍 איפה אני?', 'לוחצים על <b>📍 המיקום שלי</b>. נקודה כחולה מסמנת את המיקום על המפה הגיאולוגית, והכרטיס למטה מציג את התצורה שעליה אתם עומדים. הכרטיס מתעדכן תוך כדי הליכה; לחיצה נוספת על הכפתור ממרכזת את המפה מחדש.'],
-      ['👆 כל נקודה אחרת', 'לוחצים על כל מקום במפה, או מקלידים קואורדינטות כמו <b dir="ltr">31.7683, 35.2137</b> (אפשר גם מעלות-דקות-שניות) ולוחצים <b>הצג</b>.'],
+      ['🔍 כל מקום אחר', 'לוחצים על כל מקום במפה, או מקלידים שם בתיבת החיפוש, בעברית או באנגלית: יישובים, פסגות, נחלים, שמורות טבע, אתרים ושבילים. החיפוש עובד גם בלי קליטה. אפשר גם להקליד קואורדינטות כמו <b dir="ltr">31.7683, 35.2137</b> (אפשר גם מעלות-דקות-שניות) ולוחצים <b>הצג</b>.'],
       ['🪨 מה מופיע בכרטיס', '<b>מיפוי המכון הגיאולוגי</b> הוא המידע הרשמי מהמפה של המכון הגיאולוגי לישראל: התצורה, הגיליון והציטוט. <b>העתקים בטווח</b> מציג את ההעתקים הקרובים (בטווח שבוחרים, 250 מ׳ עד 5 ק״מ) עם סוג, מרחק וכיוון; העתקים פעילים מופיעים ראשונים, באדום. <b>מדריך התצורה</b> מוסיף גיל, סוגי סלעים, מאובנים, עובי וסביבת שקיעה; הוא סיכום של הספרות המדעית, מסומן <b>לא מאומת</b> ולא נבדק על ידי גיאולוג.'],
       ['📚 עמודה סטרטיגרפית', 'הפס שליד הכרטיס מציג את התצורות של גיליון המפה שבו אתם נמצאים, הצעירות למעלה, לפי סדר המקרא של המכון הגיאולוגי. התצורה שלכם מודגשת. לחיצה על יחידה מציגה את התיאור שלה, ו<b>חזרה</b> מחזירה לתצורה שלכם. היכן שאין מפה בקנ״מ 1:50,000 מוצגות יחידות 1:200,000 של האזור לפי גיל.'],
       ['⛰ גובה', 'כל תוצאה מציגה את גובה הנקודה, ממודל פני שטח השמור בטלפון (רשת של כ-65 מ׳), ולכן עובד גם בלי קליטה. בפסגות חדות הגובה נמוך ב-10–30 מ׳. בזמן מעקב מוצג לידו גם גובה ה-GPS של הטלפון.'],
     ],
     use2: [
-      ['🗺 שכבות מפה', 'כפתור השכבות (בפינה העליונה) בוחר את הרקע (רחובות, טופוגרפית, לוויין או ללא) ואת השכבות שמעליו: <b>גיאולוגיה</b>, בקנ״מ 1:200,000 בתצוגה רחוקה ובקנ״מ 1:50,000 בהגדלה (1:200,000 רק היכן שאין 1:50,000); <b>העתקים</b> (קו מקווקו = מכוסה או משוער); <b>העתקים פעילים</b> באדום; <b>נטיית שכבות</b> מהגדלה 12, עם זווית הנטייה; ו<b>גבולות גיליונות</b>. המחוון 🪨 הופך את הגיאולוגיה לשקופה.'],
+      ['🗺 שכבות מפה', 'כפתור השכבות (בפינה העליונה) בוחר את הרקע (מפה ללא רשת, רחובות, טופוגרפית, לוויין או ללא) ואת השכבות שמעליו: <b>גיאולוגיה</b>, בקנ״מ 1:200,000 בתצוגה רחוקה ובקנ״מ 1:50,000 בהגדלה (1:200,000 רק היכן שאין 1:50,000); <b>העתקים</b> (קו מקווקו = מכוסה או משוער); <b>העתקים פעילים</b> באדום; <b>נטיית שכבות</b> מהגדלה 12, עם זווית הנטייה; <b>הצללת תבליט</b> ו<b>קווי גובה</b> (מהגדלה 12; כל 20 מ׳, קו עבה כל 100 מ׳) שמראים את פני השטח; ו<b>גבולות גיליונות</b>. המחוון 🪨 הופך את הגיאולוגיה לשקופה.'],
       ['🌐 עברית / English', 'הכפתור <b>EN / עב</b> בראש המסך מחליף את שפת האפליקציה כולה, כולל תיאורי התצורות, וזוכר את הבחירה. בטלפון בעברית האפליקציה נפתחת בעברית.'],
-      ['📶 בלי קליטה', 'זמינים תמיד: גיאולוגיה, העתקים, נטיית שכבות, פרטי התצורה, העמודה הסטרטיגרפית, גובה ו-GPS. מפות רקע: רק לאזורים שצפיתם בהם עם קליטה, ובנפרד לכל מפה; במקומות אחרים הרקע ריק מתחת לגיאולוגיה. הטלפון שומר כ-3,000 אריחי מפה (כמה אזורי טיול), והישנים נמחקים ראשונים.'],
+      ['📶 בלי קליטה', 'זמינים תמיד: גיאולוגיה, העתקים, נטיית שכבות, פרטי התצורה, העמודה הסטרטיגרפית, חיפוש מקומות, גובה, קווי גובה, הצללה ו-GPS. אחרי <b>הורדת המפה ללא רשת</b> יש גם כבישים, יישובים ושבילים בכל הארץ. אם סגרתם את הפס, ההורדה נמצאת בתחתית הדף, תחת <b>מקור הנתונים</b>, ושם אפשר גם למחוק את המפה. באייפון מורידים אותה מתוך האפליקציה שנפתחה ממסך הבית, ולא בספארי. שאר מפות הרקע עובדות בלי קליטה רק באזורים שכבר צפיתם בהם.'],
       ['🎯 ליד מגע בין תצורות', 'אם דיוק ה-GPS נמוך ואתם קרובים לגבול בין שתי תצורות, הכרטיס יציג גם את התצורות הנוספות שבטווח השגיאה.'],
       ['🔄 עדכונים', 'האפליקציה מתעדכנת לבד כשיש קליטה. אם מופיע פס שאומר שגרסה חדשה מוכנה, לוחצים <b>טעינה מחדש</b>.'],
+      ['🤖 קובץ התקנה לאנדרואיד (APK), לא חובה', `אותה אפליקציה בקובץ אחד, והמפה ללא רשת כבר בפנים (115&nbsp;MB). רוב האנשים לא צריכים אותו: הגרסה הרגילה מתעדכנת לבד, והקובץ לא. פותחים בטלפון את <b dir="ltr">${APK}</b>, לוחצים על קובץ ה-<b>apk</b>, וכשאנדרואיד שואל מאשרים לדפדפן להתקין אפליקציות לא מוכרות. לעדכון מתקינים את הקובץ החדש מעל הישן.`],
     ],
     useTitle2: 'שימוש באפליקציה (המשך)',
     disclaimer: 'מקור הנתונים: המכון הגיאולוגי לישראל, המפה הגיאולוגית בקנ״מ 1:50,000, ובקנ״מ 1:200,000 היכן שאין כיסוי של 1:50,000. גיליונות המפה הגיאולוגית בקנ״מ 1:50,000 של ישראל נוצרו בידי מחברים שונים, בגישות שונות, במהלך 50 השנים האחרונות. המפה מתעדכנת מעת לעת, ועל המשתמש לוודא שברשותו המידע העדכני. ציטוט: המכון הגיאולוגי לישראל. מפה גיאולוגית בקנ״מ 1:50,000, ישראל. האפליקציה אינה מוצר רשמי של המכון, ואין להסתמך עליה להחלטות בטיחות או ניווט.',
@@ -290,7 +293,7 @@ const platformPage = (L, which, n) => {
   ${footer(n, L)}</div>`;
 };
 const usePage = (L, n, part) => {
-  const shots = part === 1 ? [`gps-${L.lang}`, `column-${L.lang}`] : ['layers', L.lang === 'he' ? 'card-en' : 'card-he'];
+  const shots = part === 1 ? [`gps-${L.lang}`, `column-${L.lang}`] : [`download-${L.lang}`, `search-${L.lang}`, 'layers'];
   const items = part === 1 ? L.use : L.use2;
   return `<div class="page" dir="${L.dir}" lang="${L.lang}">
   ${header(part === 1 ? L.useTitle : L.useTitle2, `<span dir="ltr">${URL_}</span>`, L)}

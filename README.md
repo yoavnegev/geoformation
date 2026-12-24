@@ -36,6 +36,8 @@ node --test test/*.test.js      # unit + data-integrity tests
 Bump `VERSION` in `sw.js` after changing app files, so installed copies pick up the new version.
 
 ## Android app (APK)
+Download: [latest release](https://github.com/yoavnegev/geoformation/releases/latest).
+
 The same app, packaged with Capacitor (`android/`), with the data and an **offline map of Israel** inside, so the phone cannot evict them. Installed from the APK file directly, not from Google Play.
 
 - **Offline map:** OpenStreetMap data in the Protomaps basemap, cut to Israel (bbox 34.15,29.4,36.0,33.45) up to zoom 14, about 96 MB. Shown with `vendor/protomaps-leaflet`. The web version never downloads it: the layer appears only when `data/israel.pmtiles` exists. The map file is stored uncompressed in the APK, and `MapRangeClient.java` serves its byte ranges: the Android WebView skips a returned stream to the start of the range itself and then reads to the end of the stream, so the stream must look like the whole file yet stop after the last requested byte (see the comment there).
