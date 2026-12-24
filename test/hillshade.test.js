@@ -33,16 +33,18 @@ test('steeper means darker on the shadow side; no data stays empty and does not 
 });
 
 test('a tile at the grid zoom maps one pixel to one cell; outside the grid it is transparent', () => {
-  const dem = grid((c, r) => -(c + r) * 40, 300, 300);
+  const dem = grid((c, r) => -(c + r) * 10, 300, 300);
   dem.x0 = 256 * 1000; dem.y0 = 256 * 800; // aligned to tile 1000/800 at zoom 11
   const s = shadeGrid(dem);
   const px = renderTile(s, dem, 11, 1000, 800);
-  const at = (i, j) => px[(j * 256 + i) * 4];
-  assert.equal(at(100, 100), s[100 * dem.w + 100]);
-  assert.equal(px[(100 * 256 + 100) * 4 + 3], 255);
+  const pixel = [...px.subarray((100 * 256 + 100) * 4, (100 * 256 + 100) * 4 + 4)];
+  const shade = s[100 * dem.w + 100];
+  assert.ok(shade > 1 && shade < 250, `a real slope, got ${shade}`);
+  assert.deepEqual(pixel.slice(0, 3), [0, 0, 0], 'black: only the opacity carries the shade');
+  assert.ok(Math.abs(pixel[3] - (255 - shade) * 0.55) <= 1);
   const outside = renderTile(s, dem, 11, 990, 800);
   assert.ok(outside.every((v) => v === 0));
   const zoomedOut = renderTile(s, dem, 10, 500, 400); // grid covers the top-left quarter-ish of this tile
-  assert.equal(zoomedOut[(10 * 256 + 10) * 4 + 3], 255);
+  assert.ok(zoomedOut[(10 * 256 + 10) * 4 + 3] > 0);
   assert.equal(zoomedOut[(250 * 256 + 250) * 4 + 3], 0);
 });

@@ -161,7 +161,6 @@ function initMap(raw) {
     map.createPane(n).style.zIndex = z;
   });
   map.getPane('dips').style.pointerEvents = 'none';
-  map.getPane('hillshade').classList.add('hillshade-pane');
 
   // Base maps need a connection; tiles already viewed are cached by sw.js for offline use.
   const bases = {
