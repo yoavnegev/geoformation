@@ -9,6 +9,7 @@ import { decodeDem, elevationAt, demResolutionM } from './dem.js';
 import { renderTile } from './hillshade.js';
 import { contourTile, stepFor } from './contours.js';
 import { indexPlaces, searchPlaces, zoomFor } from './places.js';
+import { createMapStore } from './mapstore.js';
 
 const GSI = 'https://egozi.gsi.gov.il/arcgis/rest/services/Hosted';
 const LAYER_FILES = ['geo50k', 'geo200k', 'sheets', 'groups', 'litho', 'hydro', 'faults50k', 'faults200k', 'activeFaults', 'dips'];
@@ -66,6 +67,7 @@ function applyLanguage() {
   $('btn-lang').textContent = t.langToggle;
   $('btn-lang').title = t.langToggleTitle;
   $('footer-summary').textContent = t.footerSummary;
+  if (state.map) renderMapDownload();
   updateNet();
   setDataDate();
 }
@@ -176,12 +178,12 @@ function initMap(raw) {
     }),
     'No base map': L.layerGroup(),
   };
-  // Vector map of Israel from OpenStreetMap (Protomaps build), bundled in the app: works with no connection.
+  // Vector map of Israel from OpenStreetMap (Protomaps build), bundled in the Android app or downloaded: works with no connection.
   // Its place names follow the app language, so it is rebuilt when the language changes.
   const offlineMap = () => {
     const lang = prefs.lang === 'he' ? 'he' : 'en';
     const layer = protomapsL.leafletLayer({
-      url: OFFLINE_MAP, flavor: 'light', lang, maxDataZoom: 14,
+      url: state.offlineMap, flavor: 'light', lang, maxDataZoom: 14,
       attribution: '<a href="https://protomaps.com">Protomaps</a> © <a href="https://openstreetmap.org/copyright">OpenStreetMap</a>',
     });
     layer.geoLang = lang;
@@ -353,6 +355,20 @@ function initMap(raw) {
     state.layerControl = L.control.layers(tr(bases), tr(overlays), { collapsed: true }).addTo(map);
   };
   state.relabelLayers();
+  const switchBase = (id) => {
+    for (const layer of Object.values(bases)) map.removeLayer(layer);
+    bases[id].addTo(map);
+    prefs.base = id;
+    savePrefs();
+    state.relabelLayers();
+  };
+  state.showOfflineMap = () => { bases['Offline map (Israel)'] = offlineMap(); switchBase('Offline map (Israel)'); };
+  state.hideOfflineMap = () => {
+    const old = bases['Offline map (Israel)'];
+    const shown = old && map.hasLayer(old);
+    delete bases['Offline map (Israel)'];
+    if (shown) { map.removeLayer(old); switchBase('Street map'); } else state.relabelLayers();
+  };
 
   // Geology transparency + which scale is showing.
   let scaleLabel;
@@ -794,25 +810,127 @@ function registerServiceWorker() {
   });
 }
 
-// ---- offline base map: only where the file is bundled (the Android app), never downloaded on the web ----
+// ---- offline base map: bundled in the Android app; on the web, downloaded once with the button below the map ----
+// The chunks are published as a separate site next to this one, so the app's own repository stays small.
+const MAP_MB = 96;
+const mapStore = NATIVE || !window.caches ? null : createMapStore({ base: new URL('../geoformation-map/', document.baseURI).href });
+
+function loadScript(src) {
+  return new Promise((ok, fail) => {
+    const tag = document.createElement('script');
+    tag.src = src;
+    tag.onload = ok;
+    tag.onerror = () => fail(new Error(`${src} did not load`));
+    document.head.append(tag);
+  });
+}
+
+/** What the map renderer reads from: the bundled file's path, a reader of the saved chunks, or null when there is no offline map. */
 async function findOfflineMap() {
   try {
-    const res = await fetch(OFFLINE_MAP, { headers: { Range: 'bytes=0-6' } });
-    const head = res.ok ? new TextDecoder().decode((await res.arrayBuffer()).slice(0, 7)) : '';
-    if (head !== 'PMTiles') return false;
-    await new Promise((ok, fail) => {
-      const tag = document.createElement('script');
-      tag.src = 'vendor/protomaps-leaflet/protomaps-leaflet.js';
-      tag.onload = ok;
-      tag.onerror = () => fail(new Error('map renderer missing'));
-      document.head.append(tag);
-    });
-    console.info('[geoformation] offline map found', { ranges: res.status === 206 });
-    return true;
+    if (NATIVE) {
+      const res = await fetch(OFFLINE_MAP, { headers: { Range: 'bytes=0-6' } });
+      const head = res.ok ? new TextDecoder().decode((await res.arrayBuffer()).slice(0, 7)) : '';
+      if (head !== 'PMTiles') return null;
+      await loadScript('vendor/protomaps-leaflet/protomaps-leaflet.js');
+      console.info('[geoformation] offline map found', { ranges: res.status === 206 });
+      return OFFLINE_MAP;
+    }
+    const saved = await mapStore?.installed();
+    return saved ? await openSavedMap(saved) : null;
   } catch (err) {
     console.warn('[geoformation] offline map unavailable', err.message);
-    return false;
+    return null;
   }
+}
+
+async function openSavedMap(manifest) {
+  if (!window.protomapsL) await loadScript('vendor/protomaps-leaflet/protomaps-leaflet.js');
+  if (!window.pmtiles) await loadScript('vendor/pmtiles/pmtiles.js');
+  console.info('[geoformation] offline map opened', { version: manifest.version });
+  return new pmtiles.PMTiles(mapStore.source(manifest));
+}
+
+// mode: offer | progress | paused | failed | noSpace | done | iosFirst | hidden
+const mapDl = { mode: 'hidden', saved: 0, total: MAP_MB * 1e6, abort: null };
+const mb = (n) => Math.floor(n / 1e6);
+
+function initMapDownload() {
+  if (!mapStore) return;
+  const ios = /iPhone|iPad|iPod/.test(navigator.userAgent) || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
+  const standalone = navigator.standalone || matchMedia('(display-mode: standalone)').matches;
+  // On iOS the Home Screen app has its own storage: a map saved in Safari would not be there.
+  mapDl.start = ios && !standalone ? 'iosFirst' : 'offer';
+  if (!state.offlineMap && !prefs.mapDlDismissed) mapDl.mode = mapDl.start;
+  renderMapDownload();
+}
+
+function renderMapDownload() {
+  if (!mapStore) return;
+  const t = T().mapDl;
+  const { mode, saved, total } = mapDl;
+  const btn = (act, label, cls = '') => `<button type="button" data-act="${act}" class="${cls}">${esc(label)}</button>`;
+  const line = (text) => `<span>${esc(text)}</span>`;
+  const html = {
+    hidden: '',
+    offer: btn('download', `⬇️ ${t.offer(MAP_MB)}`, 'primary') + btn('later', t.later),
+    progress: line(t.progress(mb(saved), mb(total))) + `<progress max="${total}" value="${saved}"></progress>` + btn('pause', t.cancel),
+    paused: line(t.paused(mb(saved), mb(total))) + btn('download', t.resume, 'primary') + btn('later', t.later),
+    failed: line(t.failed(mb(saved), mb(total))) + btn('download', t.resume, 'primary') + btn('later', t.later),
+    noSpace: line(t.noSpace(MAP_MB)) + btn('later', t.ok),
+    done: line(`✓ ${t.done}`) + btn('later', t.ok),
+    iosFirst: line(t.iosFirst) + btn('later', t.ok),
+  }[mode];
+  $('map-dl').innerHTML = html;
+  $('map-dl').hidden = !html;
+  // The footer keeps the choice reachable after the bar is closed.
+  const manage = $('map-manage');
+  manage.hidden = false;
+  manage.innerHTML = state.offlineMap ? `${line(t.saved(MAP_MB))} ${btn('remove', t.remove)}` : btn('show', `⬇️ ${t.offer(MAP_MB)}`);
+}
+
+async function downloadMap() {
+  if (mapDl.abort) return;
+  const abort = new AbortController();
+  mapDl.abort = abort;
+  mapDl.mode = 'progress';
+  renderMapDownload();
+  // Asks the browser not to evict the map when the device runs low on space; it may refuse.
+  const persisted = await navigator.storage?.persist?.().catch(() => false);
+  console.info('[geoformation] offline map download started', { persisted });
+  try {
+    const manifest = await mapStore.download({
+      signal: abort.signal,
+      onProgress: (saved, total) => { Object.assign(mapDl, { saved, total }); if (!abort.signal.aborted) renderMapDownload(); },
+    });
+    state.offlineMap = await openSavedMap(manifest);
+    state.showOfflineMap?.();
+    mapDl.mode = 'done';
+    console.info('[geoformation] offline map saved', { bytes: manifest.size });
+  } catch (err) {
+    mapDl.mode = abort.signal.aborted ? 'paused' : err.name === 'QuotaExceededError' ? 'noSpace' : 'failed';
+    console.warn('[geoformation] offline map download stopped', mapDl.mode, err.message);
+  }
+  mapDl.abort = null;
+  renderMapDownload();
+}
+
+for (const id of ['map-dl', 'map-manage']) {
+  $(id).addEventListener('click', async (e) => {
+    const act = e.target.closest('[data-act]')?.dataset.act;
+    if (act === 'download') downloadMap();
+    else if (act === 'pause') mapDl.abort?.abort();
+    else if (act === 'show') { if (!mapDl.abort) mapDl.mode = mapDl.start; renderMapDownload(); }
+    else if (act === 'later') { mapDl.mode = 'hidden'; prefs.mapDlDismissed = true; savePrefs(); renderMapDownload(); }
+    else if (act === 'remove') {
+      await mapStore.remove();
+      console.info('[geoformation] offline map deleted');
+      state.offlineMap = null;
+      Object.assign(mapDl, { mode: 'hidden', saved: 0 });
+      state.hideOfflineMap?.();
+      renderMapDownload();
+    }
+  });
 }
 
 // ---- boot ----
@@ -829,6 +947,7 @@ async function main() {
     state.columns200k = new Map();
     state.offlineMap = await findOfflineMap();
     state.map = initMap(data.raw);
+    initMapDownload();
     setDataDate();
     showMessage(esc(T().hint));
     checkForGsiUpdate(data.meta);

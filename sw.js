@@ -2,7 +2,7 @@
 // at install and served only from its own cache: files from different versions are never mixed
 // (mixing an old app.js with a new index.html broke loading after the Hebrew release).
 // Viewed map tiles are cached separately, cache-first.
-const VERSION = 'v11';
+const VERSION = 'v12';
 const APP_CACHE = `geoformation-app-${VERSION}`;
 const TILE_CACHE = 'geoformation-tiles';
 const MAX_TILES = 3000; // shared by all base maps; oldest evicted first
@@ -10,7 +10,8 @@ const TILE_HOSTS = ['tile.openstreetmap.org', 'israelhiking.osm.org.il', 'server
 
 const PRECACHE = [
   './', 'index.html', 'manifest.webmanifest', 'icons/icon.svg', 'icons/icon-192.png', 'icons/icon-512.png',
-  'src/app.js', 'src/app.css', 'src/lookup.js', 'src/geo.js', 'src/render.js', 'src/compact.js', 'src/dem.js', 'src/i18n.js', 'src/column.js', 'src/hillshade.js', 'src/hillshade-worker.js', 'src/contours.js', 'src/places.js',
+  'src/app.js', 'src/app.css', 'src/lookup.js', 'src/geo.js', 'src/render.js', 'src/compact.js', 'src/dem.js', 'src/i18n.js', 'src/column.js', 'src/hillshade.js', 'src/hillshade-worker.js', 'src/contours.js', 'src/places.js', 'src/mapstore.js',
+  'vendor/protomaps-leaflet/protomaps-leaflet.js', 'vendor/pmtiles/pmtiles.js',
   'vendor/leaflet/leaflet.js', 'vendor/leaflet/leaflet.css',
   'vendor/leaflet/images/layers.png', 'vendor/leaflet/images/layers-2x.png',
   'vendor/leaflet/images/marker-icon.png', 'vendor/leaflet/images/marker-icon-2x.png', 'vendor/leaflet/images/marker-shadow.png',
