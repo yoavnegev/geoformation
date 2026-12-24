@@ -42,6 +42,7 @@ The same app, packaged with Capacitor (`android/`), with the data and an **offli
 - **Hillshade:** `src/hillshade.js` shades the elevation grid the app already has (no download), in a worker. On the web too.
 - **Contours:** `src/contours.js` draws 20 m contour lines (bold and labelled every 100 m; 50 m at zoom 12) from the same grid, per tile. The grid is ~65 m, so lines are general. On the web too.
 - **Place search:** `data/places.json` holds names (Hebrew and English) of towns, peaks, wadis, reserves, sites and trails, extracted from the offline map (OpenStreetMap data, ODbL). Rebuild with `node scripts/build-places.mjs` after replacing the map file. On the web too.
+- **Offline map on the web (iPhone too):** the bar under the map downloads the same map file in 4 MB parts into Cache Storage (`src/mapstore.js`), resumable and checked by SHA-256. The parts are served from the separate `geoformation-map` repository, at `../geoformation-map/` next to the app. After replacing the map file run `node scripts/build-map-chunks.mjs <geoformation-map checkout>` and push that repository. On iOS the map must be downloaded inside the Home Screen app, which has its own storage.
 - **Elevation file:** Android's build tools unpack `.gz` assets, so the app loads `data/dem.bin` where the web loads `data/dem.bin.gz`.
 - **Online badge:** `MainActivity` tells the WebView when the network comes and goes; without it `navigator.onLine` stays true in airplane mode.
 - **Build:**

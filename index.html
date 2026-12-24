@@ -36,13 +36,16 @@
     </section>
   </main>
 
+  <div id="map-dl" class="map-dl" hidden></div>
+
   <footer>
     <details>
       <summary id="footer-summary">Data source, disclaimer &amp; citation</summary>
+      <p id="map-manage" hidden></p>
       <div class="en-only" lang="en" dir="ltr">
         <p>Geology: <a href="https://egozi.gsi.gov.il/portal/apps/geologicalmapofisrael50000" target="_blank" rel="noopener">Geological Survey of Israel</a>, 1:50,000 map sheets; 1:200,000 map (2014) where 1:50,000 is missing. Data copy: <span class="data-date">…</span>.</p>
         <p>Faults and dip &amp; strike: GSI 1:50,000 map layers (1:200,000 faults where 1:50,000 is missing). Active faults: GSI active-faults map (2025); each listed fault shows its source.</p>
-        <p>Elevation: ~65 m terrain grid from <a href="https://registry.opendata.aws/terrain-tiles/" target="_blank" rel="noopener">AWS Terrain Tiles</a> (SRTM and other public DEMs), works offline; sharp peaks read 10–30 m low. GPS altitude, when shown, comes from your phone. Base maps (online; viewed areas are cached): OpenStreetMap, <a href="https://israelhiking.osm.org.il" target="_blank" rel="noopener">Israel Hiking Map</a>, Esri World Imagery.</p>
+        <p>Elevation: ~65 m terrain grid from <a href="https://registry.opendata.aws/terrain-tiles/" target="_blank" rel="noopener">AWS Terrain Tiles</a> (SRTM and other public DEMs), works offline; sharp peaks read 10–30 m low. GPS altitude, when shown, comes from your phone. Offline map and place names: <a href="https://protomaps.com" target="_blank" rel="noopener">Protomaps</a>, © OpenStreetMap contributors. Online base maps (viewed areas are cached): OpenStreetMap, <a href="https://israelhiking.osm.org.il" target="_blank" rel="noopener">Israel Hiking Map</a>, Esri World Imagery.</p>
         <p>The 1:50,000 sheets were compiled by different authors, with different approaches, over the last 50 years. The map is updated periodically; you must verify you have current information.</p>
         <p>Citation: Geological Survey of Israel. Geological map at 1:50,000, Israel. Each result also shows its own sheet citation. Citation rules: <a href="https://www.gov.il/BlobFolder/reports/sneh-et-al-17-2026/he/report_2026_GSI-17-2026.pdf" target="_blank" rel="noopener">GSI report 17/2026</a>.</p>
         <p>Formation descriptions (age details, fossils, thickness, environment) are an <strong>unverified</strong> summary of published stratigraphy, not GSI data.</p>
@@ -50,7 +53,7 @@
       <div class="he-only" lang="he" dir="rtl">
         <p>גיאולוגיה: <a href="https://egozi.gsi.gov.il/portal/apps/geologicalmapofisrael50000" target="_blank" rel="noopener">המכון הגיאולוגי לישראל</a>, גיליונות המפה בקנ״מ 1:50,000; המפה בקנ״מ 1:200,000 (2014) היכן שאין כיסוי של 1:50,000. עותק הנתונים: <span class="data-date">…</span>.</p>
         <p>העתקים ונטיית שכבות: שכבות המפה בקנ״מ 1:50,000 של המכון (העתקים מ-1:200,000 היכן שאין 1:50,000). העתקים פעילים: מפת ההעתקים הפעילים של המכון (2025); לכל העתק מוצג המקור שלו.</p>
-        <p>גובה: רשת פני שטח של כ-65 מ׳ מ-<a href="https://registry.opendata.aws/terrain-tiles/" target="_blank" rel="noopener">AWS Terrain Tiles</a> (SRTM ומודלי גובה ציבוריים נוספים), עובדת גם בלי קליטה; בפסגות חדות הגובה נמוך ב-10–30 מ׳. גובה ה-GPS, כשמוצג, מגיע מהטלפון. מפות רקע (דורשות קליטה; אזורים שנצפו נשמרים): OpenStreetMap, <a href="https://israelhiking.osm.org.il" target="_blank" rel="noopener">מפה לטיולים בישראל</a>, Esri World Imagery.</p>
+        <p>גובה: רשת פני שטח של כ-65 מ׳ מ-<a href="https://registry.opendata.aws/terrain-tiles/" target="_blank" rel="noopener">AWS Terrain Tiles</a> (SRTM ומודלי גובה ציבוריים נוספים), עובדת גם בלי קליטה; בפסגות חדות הגובה נמוך ב-10–30 מ׳. גובה ה-GPS, כשמוצג, מגיע מהטלפון. מפה ללא רשת ושמות מקומות: <a href="https://protomaps.com" target="_blank" rel="noopener">Protomaps</a>, © תורמי OpenStreetMap. מפות רקע מקוונות (אזורים שנצפו נשמרים): OpenStreetMap, <a href="https://israelhiking.osm.org.il" target="_blank" rel="noopener">מפה לטיולים בישראל</a>, Esri World Imagery.</p>
         <p>גיליונות המפה הגיאולוגית בקנ״מ 1:50,000 של ישראל נוצרו בידי מחברים שונים, בגישות שונות, במהלך 50 השנים האחרונות. המפה הגיאולוגית מתעדכנת מעת לעת ועל המשתמש לוודא שברשותו המידע העדכני.</p>
         <p>ציטוט: המכון הגיאולוגי לישראל. מפה גיאולוגית בקנ״מ 1:50,000, ישראל. לכל תוצאה מוצג גם הציטוט של הגיליון שלה. כללי הציטוט: <a href="https://www.gov.il/BlobFolder/reports/sneh-et-al-17-2026/he/report_2026_GSI-17-2026.pdf" target="_blank" rel="noopener">דוח המכון 17/2026</a>.</p>
         <p>תיאורי התצורות (גיל, מאובנים, עובי, סביבת שקיעה) הם סיכום <strong>לא מאומת</strong> של הספרות הסטרטיגרפית, ולא נתוני המכון הגיאולוגי. התרגום לעברית נעשה בעזרת בינה מלאכותית.</p>
