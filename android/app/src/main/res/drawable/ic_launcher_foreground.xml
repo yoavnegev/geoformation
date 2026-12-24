@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp" android:height="108dp" android:viewportWidth="768" android:viewportHeight="768">
+    <!-- icons/icon.svg is the middle 512 of 768: launchers crop the outer part -->
+    <group android:translateX="128" android:translateY="128">
+        <path android:fillColor="#ffffff" android:pathData="M256 70c-55 0-100 44-100 99 0 74 100 166 100 166s100-92 100-166c0-55-45-99-100-99z" />
+        <path android:fillColor="#5b3a1e" android:pathData="M218 168a38 38 0 1 0 76 0a38 38 0 1 0-76 0z" />
+    </group>
+</vector>
